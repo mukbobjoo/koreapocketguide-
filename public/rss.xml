@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Korea Pocket Guide</title>
+    <link>https://koreapocketguide.com/</link>
+    <atom:link href="https://koreapocketguide.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Practical English guides for traveling and living in South Korea — transport, money, apps, everyday tips.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>T-money Card vs Climate Card in Seoul: Which One Saves You More?</title>
+      <link>https://koreapocketguide.com/guides/tmoney-vs-climate-card/</link>
+      <guid isPermaLink="true">https://koreapocketguide.com/guides/tmoney-vs-climate-card/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>Transport &amp; Maps</category>
+      <description>T-money or Seoul&#x27;s Climate Card short-term pass? A 2026 comparison of fares, break-even rides, coverage limits, refunds and who each card suits.</description>
+    </item>
+    <item>
+      <title>Paying in South Korea as a Foreigner: Cards, Cash, WOWPASS &amp; Tax Refunds</title>
+      <link>https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/</link>
+      <guid isPermaLink="true">https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>Money &amp; Tax</category>
+      <description>How cards, cash, WOWPASS and tax refunds work in Korea in 2026: where foreign cards are accepted, what still needs cash, and how to get your VAT back.</description>
+    </item>
+    <item>
+      <title>Korean Convenience Store Guide: 7-Eleven, CU &amp; GS25 Essentials for First-Timers</title>
+      <link>https://koreapocketguide.com/guides/korean-convenience-store-guide/</link>
+      <guid isPermaLink="true">https://koreapocketguide.com/guides/korean-convenience-store-guide/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>Daily Life &amp; Culture</category>
+      <description>What to buy, how to pay, and the services you didn&#x27;t know Korean convenience stores offer — CU, GS25, 7-Eleven and emart24, checked for 2026.</description>
+    </item>
+    <item>
+      <title>How to Use KakaoMap &amp; Naver Map in English (Why Google Maps Doesn&#x27;t Work in Korea)</title>
+      <link>https://koreapocketguide.com/guides/kakaomap-naver-map-english/</link>
+      <guid isPermaLink="true">https://koreapocketguide.com/guides/kakaomap-naver-map-english/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>Apps &amp; Connectivity</category>
+      <description>Google Maps still can&#x27;t give walking or driving directions in Korea. Here&#x27;s why — and how to set up Naver Map and KakaoMap in English before you fly.</description>
+    </item>
+    <item>
+      <title>Incheon Airport to Seoul: AREX Express vs All-Stop Train vs Limousine Bus</title>
+      <link>https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/</link>
+      <guid isPermaLink="true">https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>Transport &amp; Maps</category>
+      <description>AREX Express, the all-stop train, the airport limousine bus and taxis compared with 2026 fares, journey times, last departures and where to board at Incheon Airport.</description>
+    </item>
+  </channel>
+</rss>
