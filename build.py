@@ -83,11 +83,14 @@ CAT_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
 
 SITE_WIDE_OG = "/assets/og/og-default.png"
 
+# Google AdSense (kodrenaline@gmail.com). Site ownership verification uses the
+# google-adsense-account meta tag; the async script is the standard AdSense loader.
+ADSENSE_CLIENT = "ca-pub-3132612903788948"
 HEAD_ADSENSE_SLOT = (
-    '<!-- ADSENSE_HEAD_SLOT: after AdSense approval, paste your AdSense verification script '
-    '(<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXX">) '
-    'and <meta name="google-adsense-account" content="ca-pub-XXXX"> here. -->'
+    f'<meta name="google-adsense-account" content="{ADSENSE_CLIENT}">\n'
+    f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>'
 )
+ADS_TXT = f"google.com, pub-3132612903788948, DIRECT, f08c47fec0942fa0\n"
 IN_ARTICLE_ADSENSE_SLOT = (
     "<!-- ADSENSE_IN_ARTICLE_SLOT: replace this comment with an AdSense responsive display unit after approval. -->"
 )
@@ -1115,6 +1118,10 @@ Sitemap: {SITE['url']}/sitemap.xml
 """
 
 
+def build_ads_txt():
+    return ADS_TXT
+
+
 def build_headers():
     return """/*
   X-Content-Type-Options: nosniff
@@ -1177,6 +1184,7 @@ def main():
     write_text("sitemap.xml", build_sitemap(posts, pages))
     write_text("rss.xml", build_rss(posts))
     write_text("robots.txt", build_robots())
+    write_text("ads.txt", build_ads_txt())
     write_text("_headers", build_headers())
 
     print("Korea Pocket Guide built ->", PUBLIC)

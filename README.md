@@ -34,6 +34,7 @@ koreapocketguide/
     ├── assets/
     ├── sitemap.xml
     ├── robots.txt
+    ├── ads.txt
     ├── rss.xml
     ├── 404.html
     └── _headers
@@ -184,12 +185,14 @@ CSS classes available: `.cta-box`, `.cta-eyebrow`, `.cta-title`, `.cta-text`, `.
 - Per-page `<title>`, meta description, canonical, robots directives
 - Open Graph + Twitter Card (1200×630 PNG per guide in `public/assets/og/`)
 - JSON-LD: `BlogPosting` (+ `FAQPage` when a guide has an FAQ section), `BreadcrumbList`, `WebSite`/`Organization` on the home page, `CollectionPage` on categories
-- `sitemap.xml`, `robots.txt` (with sitemap pointer), `rss.xml`
+- `sitemap.xml`, `robots.txt` (with sitemap pointer), `rss.xml`, `ads.txt` (AdSense publisher `pub-3132612903788948`)
+- Google AdSense: `google-adsense-account` verification meta tag + async `adsbygoogle.js` loader in every page's `<head>`
 - Semantic headings, breadcrumbs, visible "last checked" dates, tables, internal links between guides
 - Cloudflare `_headers` with sensible security headers and caching (no CSP, so AdSense/affiliate scripts will load later)
 
 ## Notes
 
-- The site uses system fonts only — no Google Fonts requests, no JavaScript, no trackers. Pages are tiny and fast.
+- The site uses system fonts only — no Google Fonts requests, no trackers. Pages are tiny and fast.
+- The only JavaScript is the Google AdSense loader (`adsbygoogle.js`, client `ca-pub-3132612903788948`) in `<head>`; in-article / below-article ad unit slots are still HTML comments until ad units are created in AdSense.
 - `public/` is generated — don't hand-edit files inside it; edit `content/`, `static/` or `build.py` and rebuild.
 - When a fare or schedule changes, update the article, bump `updated:` in its front matter, rebuild, push.
