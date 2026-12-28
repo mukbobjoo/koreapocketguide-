@@ -41,6 +41,28 @@ SITE = {
 
 KST = timezone(timedelta(hours=9))
 
+# Byline / author box. The avatar is a placeholder cafe still until a real photo is swapped in.
+AUTHOR = {
+    "name": "Mukbob Papa",
+    "role": "Seoul Local \u00b7 Dad & Guide",
+    "bio": (
+        "Living in Seoul as a local dad and writing down the honest, everyday Korea tips I wish "
+        "every first-time visitor had \u2014 from surviving subway transfers to finding the best "
+        "convenience-store snacks."
+    ),
+    "avatar": "/assets/images/site/author-avatar.webp",
+    "url": "/about/",
+}
+
+HERO_IMAGE = "/assets/images/site/hero-seoul.webp"
+HERO_IMAGE_ALT = (
+    "A quiet hanok-lined street in Seoul at golden hour, cafes and autumn trees along the lane, "
+    "with Namsan Tower rising in the distance"
+)
+HERO_CAPTION = (
+    "Golden hour on a hanok-lined lane in Seoul, with Namsan Tower rising behind the rooftops."
+)
+
 CATEGORIES = [
     {
         "slug": "transport-maps",
@@ -50,6 +72,8 @@ CATEGORIES = [
             "How to get from the airport into Seoul, which transit card pays off for your trip, "
             "and how to navigate with Naver Map and KakaoMap in English."
         ),
+        "image": "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp",
+        "image_alt": "An airport express train waiting at a sunlit platform at Incheon Airport",
     },
     {
         "slug": "money-tax",
@@ -59,6 +83,8 @@ CATEGORIES = [
             "Paying in Korea without surprises: foreign cards, cash, WOWPASS, ATMs, tipping "
             "and how to claim your VAT refund before you fly home."
         ),
+        "image": "/assets/images/guides/paying-in-south-korea-foreigner/cover.webp",
+        "image_alt": "A hand tapping a card on a cafe payment terminal beside a cup of coffee",
     },
     {
         "slug": "apps-connectivity",
@@ -68,6 +94,8 @@ CATEGORIES = [
             "The apps that make Korea click \u2014 starting with the two map apps every visitor "
             "should install before boarding the plane."
         ),
+        "image": "/assets/images/guides/kakaomap-naver-map-english/cover.webp",
+        "image_alt": "A traveler checking a map on her phone on a sunny Seoul street corner",
     },
     {
         "slug": "daily-life-culture",
@@ -77,6 +105,8 @@ CATEGORIES = [
             "Everyday life in Korea, explained for newcomers: convenience stores, food, "
             "small social rules and the habits locals don't even notice anymore."
         ),
+        "image": "/assets/images/guides/korean-convenience-store-guide/cover.webp",
+        "image_alt": "Shelves of snacks and instant ramyeon inside a Korean convenience store",
     },
 ]
 CAT_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
@@ -127,6 +157,65 @@ def pretty_date(iso: str) -> str:
 
 def iso_datetime(iso: str, hour: int = 9) -> str:
     return f"{iso[:10]}T{hour:02d}:00:00+09:00"
+
+
+def asset_path(src: str):
+    """Map a site path like /assets/images/x.webp to the file under static/."""
+    if src.startswith("/assets/"):
+        p = STATIC / src[len("/assets/"):]
+        if p.is_file():
+            return p
+    return None
+
+
+def image_size(src: str):
+    """Read (width, height) from the header of a WebP file using only the stdlib."""
+    p = asset_path(src)
+    if p is None:
+        return None
+    try:
+        with p.open("rb") as fh:
+            head = fh.read(40)
+    except OSError:
+        return None
+    if len(head) < 30 or head[:4] != b"RIFF" or head[8:12] != b"WEBP":
+        return None
+    chunk = head[12:16]
+    try:
+        if chunk == b"VP8 ":
+            w = int.from_bytes(head[26:28], "little") & 0x3FFF
+            h = int.from_bytes(head[28:30], "little") & 0x3FFF
+            return (w, h) if w and h else None
+        if chunk == b"VP8L":
+            bits = int.from_bytes(head[21:25], "little")
+            return ((bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1)
+        if chunk == b"VP8X":
+            w = int.from_bytes(head[24:27], "little") + 1
+            h = int.from_bytes(head[27:30], "little") + 1
+            return (w, h)
+    except IndexError:
+        return None
+    return None
+
+
+def dim_attrs(src: str) -> str:
+    size = image_size(src)
+    if not size:
+        return ""
+    return f' width="{size[0]}" height="{size[1]}"'
+
+
+def figure_html(alt: str, src: str, caption: str = "", *, css_class: str = "prose-figure",
+                loading: str = "lazy", fetchpriority: str = "") -> str:
+    cap = caption or alt
+    alt_attr = alt or cap
+    extra = f' fetchpriority="{fetchpriority}"' if fetchpriority else ""
+    figcap = f'<figcaption>{inline(cap)}</figcaption>' if cap else ""
+    return (
+        f'<figure class="{css_class}">'
+        f'<img src="{esc(src)}" alt="{esc(alt_attr)}"{dim_attrs(src)} loading="{loading}" decoding="async"{extra}>'
+        f'{figcap}</figure>'
+    )
 
 
 def jsonld_script(data) -> str:
@@ -205,6 +294,8 @@ def inline(text: str) -> str:
 HEADING_RE = re.compile(r"^(#{1,4})\s+(.+?)\s*#*\s*$")
 UL_RE = re.compile(r"^[-*+]\s+")
 OL_RE = re.compile(r"^\d+[.)]\s+")
+# Standalone image line: ![alt text](/assets/images/photo.webp "Optional caption")
+IMG_RE = re.compile(r'^!\[([^\]]*)\]\(([^)\s]+)(?:\s+["\u201c\u201d]([^"\u201c\u201d]*)["\u201c\u201d])?\)\s*$')
 
 
 def split_row(line: str):
@@ -316,6 +407,13 @@ def render_markdown(md: str):
             out.append("<pre><code>" + html.escape("\n".join(buf)) + "</code></pre>")
             continue
 
+        im = IMG_RE.match(stripped)
+        if im:
+            flush_para()
+            out.append(figure_html(im.group(1), im.group(2), im.group(3) or ""))
+            i += 1
+            continue
+
         m = HEADING_RE.match(stripped)
         if m:
             flush_para()
@@ -407,9 +505,13 @@ def load_posts():
             "date": str(meta.get("date", SITE["build_date"])),
             "updated": str(meta.get("updated", meta.get("date", SITE["build_date"]))),
             "category": cat,
+            "category_slug": cat,
             "category_name": CAT_BY_SLUG[cat]["name"],
             "keywords": str(meta.get("keywords", "")),
             "og": str(meta.get("og") or f"/assets/og/{slug}.png"),
+            "cover": str(meta.get("cover") or ""),
+            "cover_alt": str(meta.get("cover_alt") or meta["title"]),
+            "cover_caption": str(meta.get("cover_caption") or ""),
             "body": views,
             "headings": headings,
             "words": words,
@@ -482,6 +584,7 @@ def footer_html() -> str:
       <div class="footer-about">
         <p class="footer-brand">Korea Pocket Guide</p>
         <p>{esc(SITE["tagline"])}</p>
+        <p class="footer-byline">Written in Seoul by <a href="/about/">{esc(AUTHOR["name"])}</a> &middot; {esc(AUTHOR["role"])}</p>
       </div>
       <div>
         <h2 class="footer-heading">Guides</h2>
@@ -549,7 +652,7 @@ def page_shell(
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 <meta name="robots" content="{robots}">{canonical_tag}
-<meta name="theme-color" content="#0e1b33">
+<meta name="theme-color" content="#1f3a32">
 <meta property="og:site_name" content="{esc(SITE['name'])}">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="{og_type}">
@@ -584,13 +687,40 @@ def page_shell(
 # --------------------------------------------------------------------------
 # Cards, breadcrumbs and schema helpers
 # --------------------------------------------------------------------------
-def post_card(p, heading_tag="h3") -> str:
-    return f"""<article class="card">
-        <p class="card-tag">{esc(p['category_name'])}</p>
-        <{heading_tag} class="card-title"><a href="{p['url']}">{esc(p['title'])}</a></{heading_tag}>
-        <p class="card-desc">{esc(p['description'])}</p>
-        <p class="card-meta"><time datetime="{p['updated']}">{pretty_date(p['updated'])}</time> &middot; {p['read_min']} min read</p>
+def category_chip(slug: str, name: str) -> str:
+    return f'<span class="chip chip--{esc(slug)}">{esc(name)}</span>'
+
+
+def post_card(p, heading_tag="h3", featured=False) -> str:
+    cls = "card card--feature" if featured else "card"
+    media = ""
+    if p.get("cover"):
+        media = (
+            f'\n        <a class="card-media" href="{p["url"]}" tabindex="-1" aria-hidden="true">'
+            f'<img src="{esc(p["cover"])}" alt=""{dim_attrs(p["cover"])} loading="lazy" decoding="async"></a>'
+        )
+    body_open = '\n        <div class="card-body">' if media else '\n        <div class="card-body">'
+    tag_slug = p.get("category_slug") or p.get("category") or ""
+    return f"""<article class="{cls}">{media}{body_open}
+          <p class="card-tag">{category_chip(tag_slug, p['category_name'])}</p>
+          <{heading_tag} class="card-title"><a href="{p['url']}">{esc(p['title'])}</a></{heading_tag}>
+          <p class="card-desc">{esc(p['description'])}</p>
+          <p class="card-meta"><time datetime="{p['updated']}">{pretty_date(p['updated'])}</time> &middot; {p['read_min']} min read</p>
+        </div>
       </article>"""
+
+
+def author_box_html(extra_class: str = "", heading_tag: str = "p") -> str:
+    cls = f"author-box {extra_class}".strip()
+    return f"""<div class="{cls}">
+          <img class="author-avatar" src="{AUTHOR['avatar']}" alt="{esc(AUTHOR['name'])}" width="84" height="84" loading="lazy" decoding="async">
+          <div class="author-body">
+            <{heading_tag} class="author-name">{esc(AUTHOR['name'])}</{heading_tag}>
+            <p class="author-role">{esc(AUTHOR['role'])}</p>
+            <p class="author-bio">{esc(AUTHOR['bio'])}</p>
+            <p class="author-more"><a href="{AUTHOR['url']}">About {esc(AUTHOR['name'])} &rarr;</a></p>
+          </div>
+        </div>"""
 
 
 def breadcrumb_html(items) -> str:
@@ -724,36 +854,47 @@ def cta_box(
 # --------------------------------------------------------------------------
 def build_home(posts):
     featured = posts
-    cards = "\n      ".join(post_card(p) for p in featured)
+    cards = "\n      ".join(
+        post_card(p, heading_tag="h2" if i == 0 else "h3", featured=(i == 0))
+        for i, p in enumerate(featured)
+    )
     cat_tiles = "\n      ".join(
         f"""<a class="cat-tile" href="/category/{c['slug']}/">
-        <span class="cat-num">{i + 1:02d}</span>
-        <span class="cat-name">{esc(c['name'])}</span>
-        <span class="cat-desc">{esc(c['blurb'])}</span>
-        <span class="cat-more">{sum(1 for p in posts if p['category'] == c['slug'])} {('guide' if sum(1 for p in posts if p['category'] == c['slug']) == 1 else 'guides')} &rarr;</span>
+        <span class="cat-media"><img src="{esc(c['image'])}" alt=""{dim_attrs(c['image'])} loading="lazy" decoding="async"></span>
+        <span class="cat-body">
+          <span class="cat-num">{i + 1:02d} &middot; {sum(1 for p in posts if p['category'] == c['slug'])} {('guide' if sum(1 for p in posts if p['category'] == c['slug']) == 1 else 'guides')}</span>
+          <span class="cat-name">{esc(c['name'])}</span>
+          <span class="cat-desc">{esc(c['blurb'])}</span>
+          <span class="cat-more">Explore {esc(c['name'])} &rarr;</span>
+        </span>
       </a>"""
         for i, c in enumerate(CATEGORIES)
     )
-    body = f"""<section class="hero">
+    body = f"""<figure class="hero">
+    <div class="hero-media">
+      <img src="{HERO_IMAGE}" alt="{esc(HERO_IMAGE_ALT)}"{dim_attrs(HERO_IMAGE)} fetchpriority="high" decoding="async">
+    </div>
     <div class="wrap hero-inner">
       <p class="eyebrow">Seoul &middot; written for visitors and new residents</p>
       <h1>Korea, without<br>the guesswork.</h1>
-      <p class="hero-lede">{esc(SITE['tagline'])} No filler, no tourist-brochure fluff &mdash; just what works, what it costs, and where the catches are.</p>
+      <p class="hero-lede">Warm, honest notes from everyday life in Seoul &mdash; the trains, the cards, the convenience stores, and the small rules nobody mentions until you land. No filler, no tourist-brochure fluff; just what works, what it costs, and where the catches are.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/category/transport-maps/">Start with transport</a>
         <a class="btn btn-ghost" href="/guides/incheon-airport-to-seoul-arex-vs-bus/">Airport to Seoul: the 3 options</a>
       </div>
       <p class="hero-note">Fares, rules and app features checked against official sources in December 2026.</p>
     </div>
-  </section>
+    <figcaption class="hero-caption"><span class="wrap">{esc(HERO_CAPTION)}</span></figcaption>
+  </figure>
 
   <section class="section" aria-labelledby="featured-heading">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">The latest stories</p>
         <h2 id="featured-heading">Start here: our essential guides</h2>
         <p>Everything a first-time visitor needs for the first 48 hours &mdash; and a few things you will still be glad to know in week two.</p>
       </div>
-      <div class="post-grid">
+      <div class="post-grid post-grid--feature">
       {cards}
       </div>
     </div>
@@ -762,6 +903,7 @@ def build_home(posts):
   <section class="section section-tint" aria-labelledby="cats-heading">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">Browse the journal</p>
         <h2 id="cats-heading">Browse by category</h2>
         <p>Four areas cover almost every question we get asked about traveling and living in South Korea.</p>
       </div>
@@ -771,19 +913,30 @@ def build_home(posts):
     </div>
   </section>
 
-  <section class="section" aria-labelledby="why-heading">
+  <section class="section" aria-labelledby="author-heading">
+    <div class="wrap home-author">
+      <div class="home-author-intro">
+        <p class="eyebrow">Behind the notebook</p>
+        <h2 id="author-heading">Hi, I&rsquo;m {esc(AUTHOR['name'])}.</h2>
+        <p>These guides start from ordinary days in Seoul &mdash; a commute through Hongdae, a late-night run to the convenience store, a card that would not tap at the gate &mdash; and then get checked, number by number, against the official sources before they are published.</p>
+      </div>
+      {author_box_html("author-box--home")}
+    </div>
+  </section>
+
+  <section class="section section-tint" aria-labelledby="why-heading">
     <div class="wrap why-grid">
       <div class="why-intro">
-        <p class="eyebrow">How we work</p>
+        <p class="eyebrow">How I work</p>
         <h2 id="why-heading">Guides you can check.</h2>
-        <p>Korea changes its fares, apps and rules quickly. Every guide on this site is dated, written in plain English by people who live here, and checked against official sources &mdash; not copied from other blogs.</p>
+        <p>Korea changes its fares, apps and rules quickly. Every guide on this site is dated, written in plain English by someone who lives here, and checked against official sources &mdash; not copied from other blogs.</p>
         <p><a class="text-link" href="/about/">Read more about Korea Pocket Guide &rarr;</a></p>
       </div>
       <div class="why-points">
         <div class="why-point">
           <span class="why-num">01</span>
           <h3>Checked, then dated</h3>
-          <p>We list the date we last verified fares, times and rules, so you know how fresh the numbers are.</p>
+          <p>I list the date I last verified fares, times and rules, so you know how fresh the numbers are.</p>
         </div>
         <div class="why-point">
           <span class="why-num">02</span>
@@ -793,7 +946,7 @@ def build_home(posts):
         <div class="why-point">
           <span class="why-num">03</span>
           <h3>No sponsored picks</h3>
-          <p>We do not take payment to recommend a card, app or shop. When we compare options, we say who each one suits.</p>
+          <p>I do not take payment to recommend a card, app or shop. When I compare options, I say who each one suits.</p>
         </div>
       </div>
     </div>
@@ -845,11 +998,19 @@ def build_category(cat, posts):
     other = [c for c in CATEGORIES if c["slug"] != cat["slug"]]
     other_links = "".join(f'<li><a href="/category/{c["slug"]}/">{esc(c["name"])}</a></li>' for c in other)
     crumb = breadcrumb_html([("Home", "/"), (cat["name"], None)])
-    body = f"""<header class="wrap page-head">
-      {crumb}
-      <p class="eyebrow">Category</p>
-      <h1>{esc(cat['name'])}</h1>
-      <p class="lede">{esc(cat['desc'])}</p>
+    body = f"""<header class="page-head page-head--category">
+      <div class="wrap">
+        {crumb}
+        <p class="eyebrow">Category</p>
+        <h1>{esc(cat['name'])}</h1>
+        <p class="lede">{esc(cat['desc'])}</p>
+      </div>
+      <div class="wrap">
+        <figure class="category-banner">
+          <img src="{esc(cat['image'])}" alt="{esc(cat['image_alt'])}"{dim_attrs(cat['image'])} loading="eager" decoding="async">
+          <figcaption>{esc(cat['image_alt'])}.</figcaption>
+        </figure>
+      </div>
     </header>
     <section class="wrap section-tight">
       <div class="post-grid">
@@ -917,7 +1078,7 @@ def build_post(p, posts):
     related = related[:3]
     related_cards = "\n        ".join(post_card(r) for r in related)
 
-    meta_parts = [f'<span>By <a href="/about/">Korea Pocket Guide Editorial</a></span>']
+    meta_parts = [f'<span>By <a href="{AUTHOR["url"]}">{esc(AUTHOR["name"])}</a></span>']
     meta_parts.append(f'<span>Published <time datetime="{p["date"]}">{pretty_date(p["date"])}</time></span>')
     if p["updated"] != p["date"]:
         meta_parts.append(f'<span>Updated <time datetime="{p["updated"]}">{pretty_date(p["updated"])}</time></span>')
@@ -925,26 +1086,31 @@ def build_post(p, posts):
     meta_parts.append("<span>Facts checked December 2026</span>")
     meta_line = " ".join(meta_parts)
 
+    cover_html = ""
+    if p.get("cover"):
+        cover_cap = p.get("cover_caption") or p.get("cover_alt") or ""
+        cover_html = f"""<figure class="article-cover">
+      <div class="wrap">
+        <img src="{esc(p['cover'])}" alt="{esc(p['cover_alt'])}"{dim_attrs(p['cover'])} loading="eager" fetchpriority="high" decoding="async">
+        <figcaption>{inline(cover_cap)}</figcaption>
+      </div>
+    </figure>"""
+
     body = f"""<header class="article-head">
       <div class="wrap">
         {crumb}
-        <p class="eyebrow">{esc(cat['name'])}</p>
+        <p class="article-kicker"><a class="chip chip--{esc(cat['slug'])}" href="/category/{cat['slug']}/">{esc(cat['name'])}</a></p>
         <h1>{esc(p['title'])}</h1>
         <p class="lede">{esc(p['description'])}</p>
         <div class="article-meta">{meta_line}</div>
       </div>
     </header>
+    {cover_html}
     <div class="wrap article-grid">
       {toc}
       <article class="prose">
 {body_html}
-        <div class="author-box">
-          <img src="/assets/logo.svg" alt="" width="44" height="44" loading="lazy">
-          <div>
-            <p class="author-name">Korea Pocket Guide Editorial</p>
-            <p>Written in Seoul and checked against official operator and government sources. Fares, timetables and app features change &mdash; we date every guide so you know how fresh it is. <a href="/about/">How we write our guides</a>.</p>
-          </div>
-        </div>
+        {author_box_html("author-box--article")}
         {BELOW_ARTICLE_ADSENSE_SLOT}
       </article>
     </div>
@@ -960,13 +1126,14 @@ def build_post(p, posts):
         "@type": "BlogPosting",
         "headline": p["title"],
         "description": p["description"],
-        "image": [SITE["url"] + p["og"]],
+        "image": [SITE["url"] + p["og"]] + ([SITE["url"] + p["cover"]] if p.get("cover") else []),
         "datePublished": iso_datetime(p["date"]),
         "dateModified": iso_datetime(p["updated"]),
         "author": {
-            "@type": "Organization",
-            "name": "Korea Pocket Guide Editorial",
-            "url": SITE["url"] + "/about/",
+            "@type": "Person",
+            "name": AUTHOR["name"],
+            "jobTitle": AUTHOR["role"],
+            "url": SITE["url"] + AUTHOR["url"],
         },
         "publisher": organization_ref(),
         "mainEntityOfPage": {"@type": "WebPage", "@id": p["abs_url"]},

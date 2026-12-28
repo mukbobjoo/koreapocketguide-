@@ -23,9 +23,11 @@ koreapocketguide/
 │   ├── favicon.svg
 │   ├── logo.svg
 │   ├── logo-512.png
+│   ├── images/              # WebP editorial photos (site hero, author avatar, guide covers & body photos)
 │   └── og/                  # 1200×630 Open Graph images
 ├── tools/
-│   └── make_og.py           # regenerates OG images + logo-512.png (needs Pillow)
+│   ├── make_og.py           # regenerates OG images + logo-512.png (needs Pillow)
+│   └── verify_site.py       # post-build checks: links, images, JSON-LD, XML, AdSense tags, slots
 └── public/                  # ← Cloudflare Pages output directory (committed)
     ├── index.html
     ├── guides/<slug>/index.html
@@ -39,6 +41,13 @@ koreapocketguide/
     ├── 404.html
     └── _headers
 ```
+
+## Guide images, covers and author box
+
+- **Cover photo:** add `cover:`, `cover_alt:` and `cover_caption:` in a post's front matter (paths look like `/assets/images/guides/<slug>/cover.webp`, files live in `static/images/guides/<slug>/`).
+- **In-article photos:** put a standalone line in the Markdown — `![Alt text describing the photo](/assets/images/guides/<slug>/01.webp "Warm one-line caption")`. It renders as `<figure>` + `<figcaption>` with automatic WebP dimensions.
+- **Author:** name, role, bio and avatar are set once in `AUTHOR` at the top of `build.py` and used by the byline, the author box and the `BlogPosting` JSON-LD (`Person`).
+- **Verify after building:** `python3 build.py --clean && python3 tools/verify_site.py`.
 
 ## Build locally
 

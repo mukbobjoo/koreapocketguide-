@@ -6,9 +6,12 @@ updated: 2026-12-28
 category: money-tax
 slug: paying-in-south-korea-foreigner
 keywords: "paying in Korea, WOWPASS 2026, Korea tax refund, foreign credit card Korea, ATM Korea foreign card"
+cover: /assets/images/guides/paying-in-south-korea-foreigner/cover.webp
+cover_alt: "A hand tapping a terracotta card on a small cafe payment terminal on a wooden counter beside a latte"
+cover_caption: "A card tap at a café counter — it works almost everywhere in Korea, just not at the subway gate."
 ---
 
-South Korea is one of the easiest countries in the world to spend money in — and one of the most confusing for the first hour. Your credit card works at almost every café, convenience store and taxi, but not at the subway gate. You rarely need cash, but a few places absolutely require it. And a 10% VAT refund is waiting for you if you know the three numbers that control it. Here is how money actually works in Korea in 2026.
+The first thing I tell any friend before they fly to Seoul is this: bring your normal credit card, because it will work almost everywhere — cafés, convenience stores, taxis, even for a ₩1,100 bottle of water. The second thing I tell them is to also carry a little cash, because there are a few places where that card will quietly not work at all. Korea is one of the easiest countries in the world to spend money in, and one of the most confusing for the first hour. Here is how money actually works here in 2026.
 
 > **The 30-second version:** Use your normal credit card almost everywhere and always choose **Korean won (KRW)** if the terminal asks. Carry a little cash for T-money top-ups, markets and street stalls. Get a **T-money card** for transit — foreign cards cannot tap at subway gates. Consider **WOWPASS** only if your card charges high foreign-transaction fees or keeps getting declined. There is **no tipping**. For purchases of ₩15,000 or more at "Tax Free" shops, bring your passport and claim the VAT back.
 
@@ -36,7 +39,7 @@ VISITKOREA says most businesses accept cards "even for small purchases." The exc
 ## Two classic card mistakes
 
 1. **Always pay in Korean won.** If a terminal or ATM offers to charge you in your home currency, decline and choose KRW. That "dynamic currency conversion" uses a rate set by the merchant's bank, usually worse than your own bank's rate.
-2. **Carry a backup.** Foreign cards occasionally fail — a stubborn reader, a shop that only takes domestic networks, or a fraud block from your bank. A second card and about ₩30,000–₩50,000 in cash cover almost any hiccup.
+2. **Carry a backup.** Foreign cards occasionally fail — a stubborn reader, a shop that only takes domestic networks, or a fraud block from your bank. A second card and about ₩30,000–₩50,000 in cash cover almost any hiccup. I've been saved by that spare card more than once, usually at the least convenient moment.
 
 ## When you still need cash
 
@@ -44,6 +47,8 @@ VISITKOREA says most businesses accept cards "even for small purchases." The exc
 - **Traditional markets.** Many Namdaemun Market shops take only cash or a bank transfer. Gwangjang Market stalls started accepting cards in 2024, but some still ask for cash.
 - **Street food and small stalls.** Tteokbokki, hotteok and bindaetteok from a cart are often cash-only, as are street tent bars.
 - **Small notes matter.** Keep ₩1,000 and ₩10,000 bills handy; stalls may not have change for a ₩50,000 note. Korean banknotes come in ₩1,000, ₩5,000, ₩10,000 and ₩50,000, coins in ₩10, ₩50, ₩100 and ₩500.
+
+![A traditional Korean market stall at dusk with trays of golden street food and a vendor's hands taking a banknote from a customer](/assets/images/guides/paying-in-south-korea-foreigner/01.webp "At a market stall, cash still talks — keep a few small notes in your pocket.")
 
 ## ATMs that take foreign cards
 
@@ -94,6 +99,8 @@ Korea's VAT is 10%, and visitors can claim most of it back on goods taken out of
 2. **Instant refund:** show your passport at the till before paying. The cashier deducts the refund on the spot and gives you a slip.
 3. **Larger purchases:** keep the refund receipt and the unopened goods. At the airport, go to the tax refund counter or kiosk with your passport, receipt and goods. At Incheon Terminal 1, customs is on the 3rd floor near counters E and J and the refund counter is near Gate 28; at Terminal 2, the counters are near Gates 225, 249 and 274. Staffed counters run 07:00–22:00 and kiosks 24 hours; staffed counters pay won, US dollars, yuan or yen, while kiosks pay won, Alipay or WeChat Pay.
 4. **Leave time for it.** Queues grow before departure banks, and customs may need to see the goods before you check your bags.
+
+![A bright modern airport departure hall in warm morning light with a traveler holding a passport and shopping bag standing near a self-service kiosk](/assets/images/guides/paying-in-south-korea-foreigner/02.webp "Leave a little time before your flight for the tax-refund kiosks at the airport.")
 
 Services such as meals, haircuts and massages are not eligible, and duty-free items never carried tax. Opened or used goods can be refused — the slip you receive is the authoritative amount.
 

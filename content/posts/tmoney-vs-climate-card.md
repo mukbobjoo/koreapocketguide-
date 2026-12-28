@@ -6,9 +6,12 @@ updated: 2026-12-28
 category: transport-maps
 slug: tmoney-vs-climate-card
 keywords: "T-money vs Climate Card, Seoul subway fare 2026, Climate Card tourist pass, Seoul transit card, T-money refund"
+cover: /assets/images/guides/tmoney-vs-climate-card/cover.webp
+cover_alt: "A hand tapping a plain terracotta transit card on a Seoul subway turnstile reader"
+cover_caption: "Tapping in at a Seoul subway gate — one small habit that decides how much of your budget goes to getting around."
 ---
 
-Seoul has two very different ways to pay for the subway and buses: the pay-as-you-go **T-money card** that works everywhere in Korea, and the **Climate Card short-term pass** that gives you unlimited rides in Seoul for one to seven days. Which one saves you money depends almost entirely on how many times a day you plan to ride — and where you're going.
+Before I moved to Seoul, I assumed the subway worked like any other big city: buy a card, load it up, get on. It took me a solid month — and a few wasted deposits — to realise that Seoul actually offers two very different ways to pay. One is the pay-as-you-go **T-money card** that works everywhere in Korea, and the other is the **Climate Card short-term pass** that gives you unlimited rides in Seoul for one to seven days. Which one saves you money depends almost entirely on how many times a day you plan to ride — and where you're going.
 
 > **The short answer:** If you will take **three or more rides a day inside Seoul**, a Climate Card short-term pass is almost always cheaper. If you're a light rider, staying in one neighborhood, heading outside Seoul, or relying on the airport express train, **T-money** is the simpler and cheaper choice. For most three-to-five-day visitors, the 3-day or 5-day Climate Card wins.
 
@@ -27,7 +30,9 @@ Both cards run on the same distance-based fare system. Here is what you pay with
 
 Two rules surprise visitors. **Transfers are free** if you tap on again within 30 minutes of tapping off (60 minutes between 21:00 and 07:00), up to four transfers in one journey — but only with a transit card. And a **20% early-morning discount** applies to the first ride before 06:30, bringing the subway base fare down to ₩1,240.
 
-One habit to learn immediately: **tap out when you leave the subway or a bus.** Since March 7, 2026, failing to tap out at your destination station means the base fare is charged again on your next entry, and skipping the rear-door tap on a bus cancels your transfer discount.
+One habit to learn immediately: **tap out when you leave the subway or a bus.** Since March 7, 2026, failing to tap out at your destination station means the base fare is charged again on your next entry, and skipping the rear-door tap on a bus cancels your transfer discount. I learned this one the expensive way, on a rainy evening with a bus transfer that quietly never happened.
+
+![A Seoul subway train arriving at a sunlit above-ground platform with commuters waiting behind the safety line](/assets/images/guides/tmoney-vs-climate-card/01.webp "A train sliding into a sunlit Seoul platform — most rides take minutes, but the transfer rules decide what they cost.")
 
 ## How the Climate Card short-term passes work
 
@@ -71,6 +76,8 @@ T-money is Korea's all-purpose transit card. You tap it on buses, subways and ma
 - **Where to buy:** convenience stores (CU, GS25, 7-Eleven, emart24, MINISTOP), subway information centers and T-money Town at Seoul Station. Most station ticket machines only top up — they don't sell new cards.
 - **Top-up:** **cash only** at convenience stores and station machines, in ₩1,000 steps from ₩1,000 to ₩90,000 per top-up, with a balance ceiling of ₩500,000. You cannot load it with a foreign credit card at the counter.
 - **Coverage nationwide:** subways and buses across Korea, most taxis, and convenience store purchases. Keep it if you plan to visit Busan, Gyeongju, Gangwon or anywhere outside Seoul.
+
+![A small rack of colorful blank transit cards at a Korean convenience store counter beside the register, with a cashier's hands behind](/assets/images/guides/tmoney-vs-climate-card/02.webp "Picking up a card at the convenience store counter — cash only, and the card price is never refunded.")
 
 ## The break-even math: which one saves you money
 

@@ -6,9 +6,12 @@ updated: 2026-12-28
 category: apps-connectivity
 slug: kakaomap-naver-map-english
 keywords: "KakaoMap English, Naver Map English, Google Maps Korea, Korea map apps, Seoul navigation"
+cover: /assets/images/guides/kakaomap-naver-map-english/cover.webp
+cover_alt: "A traveler checking a map on her phone on a sunny Seoul street corner"
+cover_caption: "That exact moment on a Seoul corner: Google Maps draws the dotted line, then quietly stops guiding you."
 ---
 
-Travelers land in Seoul every day, open Google Maps, type their hotel, and get a message that the walking route is "outside our coverage area." It is one of the most common frustrations of a first trip to Korea — and it has nothing to do with your phone. In December 2026, Google Maps still does not offer turn-by-turn walking or driving directions in South Korea. Two homegrown apps do, and both speak English.
+I still remember the first time a visiting friend called me from a corner in Hongdae, slightly defeated. She had opened Google Maps, typed in the restaurant, and got a dotted walk from the station that ended at the mouth of an alley and went no further. "Why won't it just tell me where to go?" she asked. It had nothing to do with her phone. Anyone who lands in Seoul and opens Google Maps hits the same wall: walking routes show as "outside our coverage area." In December 2026, Google Maps still does not offer turn-by-turn walking or driving directions in South Korea. Two homegrown apps do, and both speak English.
 
 > **The short answer:** Install **Naver Map** as your main app and **KakaoMap** as your backup before you fly. Use Google Maps for reviews and saved places if you like, but not for walking directions. Both Korean apps work in English, and you do not need an account to search or get directions.
 
@@ -28,6 +31,8 @@ Google Maps is not useless in Korea. It handles the basics and then stops short 
 
 For transit, Google will show you which subway line to take and how often trains run. But look closely at the walking leg of the route: it is a dotted line with no turn-by-turn guidance. If you are trying to find a restaurant in a side alley in Seongsu-dong, that dotted line will not save you.
 
+![A narrow Seoul neighborhood alley in Seongsu-dong lined with low red-brick cafes, potted plants and a leaning bicycle in golden afternoon light](/assets/images/guides/kakaomap-naver-map-english/01.webp "The side alleys of Seongsu-dong are lovely to wander — and exactly where a dotted line on Google Maps stops being enough.")
+
 ## Why Google Maps doesn't work here — and what changed in 2026
 
 South Korea restricts the export of precise map data (maps at 1:5,000 scale), a legacy of security policy dating back to the 1950s. Google has long said it cannot build full navigation on the coarser data it is allowed to use, so it never switched on walking and driving directions here. Korea's own apps, built on domestic map data, have no such limit.
@@ -42,7 +47,7 @@ That may change, but not yet. On February 27, 2026, Korean authorities gave Goog
 
 **KakaoMap** is simpler but excellent for walking and live transit. You can watch subway trains and buses move on the map in real time, and walking routes are clear. The English translation is less thorough than Naver's — some road names, directions and reviews stay in Korean — but it makes a great second opinion when a route looks strange.
 
-**Google Maps** still wins on one thing: reviews and photos in your own language. Many travelers shortlist places on Google, then paste the name into Naver Map to actually get there.
+**Google Maps** still wins on one thing: reviews and photos in your own language. Many travelers shortlist places on Google, then paste the name into Naver Map to actually get there. That is exactly what I do when friends send me a list of places they found online.
 
 ## How to set up Naver Map and KakaoMap in English
 
@@ -70,7 +75,7 @@ If you do want to save places, KakaoMap's website works without a login from a l
 
 ## How to actually get from A to B
 
-Here is the workflow that works for most visitors:
+Here is the workflow that works for most visitors (and the one I walk friends through on their first day):
 
 1. **Find the place on Google or Instagram first**, then copy the name. If it's a small local spot, also grab the Korean spelling — many places don't show up under their romanized name.
 2. **Paste the name into Naver Map.** If nothing comes up, try the Korean name or the address from the hotel's confirmation email.
@@ -78,6 +83,8 @@ Here is the workflow that works for most visitors:
 4. **Check the exit number.** Korean subway stations have many exits, and the wrong one can add a ten-minute walk. Tap the route and Naver will often tell you which exit to take and how long the transfer walk is.
 5. **Follow yourself on the map.** Walking GPS in both apps is accurate. If a route tells you to cross a road at an underpass, take it seriously — Korean main roads can be wide and difficult to cross elsewhere.
 6. **Keep KakaoMap as a backup.** If Naver suggests something odd, checking Kakao takes ten seconds.
+
+![A Seoul subway station exit canopy on a city sidewalk at golden hour, people walking up the stairs out of the station](/assets/images/guides/kakaomap-naver-map-english/02.webp "Knowing your exit number before you leave the station saves a ten-minute walk — most Seoul directions online are written by exit.")
 
 ## Five habits that make Korean maps easier
 

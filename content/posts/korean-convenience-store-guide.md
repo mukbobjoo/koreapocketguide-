@@ -6,11 +6,14 @@ updated: 2026-12-28
 category: daily-life-culture
 slug: korean-convenience-store-guide
 keywords: "Korean convenience store, CU GS25 7-Eleven guide, Korea convenience store food, T-money top up, Korea travel tips"
+cover: /assets/images/guides/korean-convenience-store-guide/cover.webp
+cover_alt: "Shelves packed with colorful snacks, drinks and instant ramyeon inside a Korean convenience store"
+cover_caption: "The aisle I walk down almost every evening — a Korean convenience store is a kitchen, a post office and a corner shop all at once."
 ---
 
-Korean convenience stores are not just a place to grab a bottle of water. With more than 50,000 outlets across the four major chains, they are where locals grab breakfast, top up a transit card, heat a late-night dinner, take out a few hundred thousand won, send a parcel and pick up a district trash bag — often all under one fluorescent-lit roof.
+It's 11 p.m. on a Tuesday, I've just got home with a sleeping baby, the fridge is empty and every restaurant kitchen in the neighborhood is closing. Where do I go? The same place nearly every Seoul local goes: the fluorescent-lit convenience store two minutes from our front door. It's where locals grab breakfast, top up a transit card, heat a late-night dinner, take out a few hundred thousand won, send a parcel and pick up a district trash bag — often all under one roof.
 
-For a visitor, understanding the convenience store makes everything else easier. Here is what you need to know before your first visit.
+For a visitor, understanding the convenience store makes everything else easier. With more than 50,000 outlets across the four major chains, they are not just a place to grab a bottle of water. Here is what I think you need to know before your first visit.
 
 ## Why Korean convenience stores are a big deal
 
@@ -34,7 +37,7 @@ Products overlap heavily — the rule of thumb is to go to whichever one is clos
 1. **Pick up what you want** and take it to the counter, or use the self-checkout if there is one. (Self-checkout screens are usually in Korean only.)
 2. **Pay with card or cash.** Foreign Visa and Mastercard are generally accepted at the big chains, even for a ₩1,100 bottle of water. Tap first, insert the chip if the tap fails. Cash is always fine. Alipay and WeChat Pay work at many branches in tourist areas such as Myeongdong, Hongdae and Gangnam, though not everywhere.
 3. **If you're eating in**, use the microwave or hot water at the side counter. Seating, toilets and eating space depend on the branch — there is no chain-wide guarantee.
-4. **Deal with your trash.** If you eat in, use the store's bins. If you buy a snack on the go, note that Korean streets have very few public trash cans, and Seoul's subway has no eating or drinking. Many visitors carry a small bag until they find a bin at the next convenience store.
+4. **Deal with your trash.** If you eat in, use the store's bins. If you buy a snack on the go, note that Korean streets have very few public trash cans, and Seoul's subway has no eating or drinking. Many visitors carry a small bag until they find a bin at the next convenience store. I keep a folded paper bag in my jacket pocket for exactly this reason.
 
 **First-visit checklist:**
 
@@ -62,6 +65,8 @@ These are the classics, with typical Seoul shelf prices checked in late 2026. Pr
 | Beer and soju | 맥주 / 소주 | ₩2,000–₩5,000 | Passport required; you must be 19 or older |
 
 My advice if you only have one meal: a tuna-mayo triangle kimbap, a Shin Ramyun cup and a banana milk. It costs under ₩5,000 and covers all the convenience store bases.
+
+![A tuna-mayo triangle kimbap, a steaming cup of instant ramyeon and a barrel-shaped banana milk on a warm wooden table beside a window](/assets/images/guides/korean-convenience-store-guide/01.webp "The under-₩5,000 first-timer's meal: triangle kimbap, cup ramyeon and a banana milk.")
 
 ## How to read the deals: 1+1 and 2+1
 
@@ -99,7 +104,11 @@ Every chain has its own budget coffee brand: Café25 at GS25, get coffee at CU, 
 
 At night, some branches switch to an unstaffed hybrid model: the lights stay on and the door is locked, so you need a Korean-issued credit card or a membership code to get in. In those hours, alcohol and tobacco are not sold. If the door doesn't open for you after 10 p.m., look for the next lit-up store — there will be one nearby.
 
+![A steaming cup of ramyeon with chopsticks on a wooden window counter at night, city lights blurred outside](/assets/images/guides/korean-convenience-store-guide/02.webp "A late-night cup of ramyeon at the window counter — the part of a Korean convenience store no guidebook photo quite captures.")
+
 Alcohol sales require proof that you are 19 or older. Your passport is the safest ID to carry. Drinking outdoors is legal and common, but drinking on public transport is not.
+
+![The glowing exterior of a small neighborhood convenience store on a quiet Seoul street after dark, warm light spilling onto the pavement](/assets/images/guides/korean-convenience-store-guide/03.webp "A neighborhood store glowing on a quiet street after dark — if the door won't open for you after 10 p.m., the next lit-up one is rarely far.")
 
 ## Useful phrases for the counter
 

@@ -28,12 +28,12 @@ SERIF_BOLD = FONT_DIR / "LiberationSerif-Bold.ttf"
 SANS = FONT_DIR / "LiberationSans-Regular.ttf"
 SANS_BOLD = FONT_DIR / "LiberationSans-Bold.ttf"
 
-NAVY = (14, 27, 51)
-INK = (24, 35, 59)
-MUTED = (91, 102, 121)
-PAPER = (251, 250, 247)
-ACCENT = (196, 68, 44)
-LINE = (226, 229, 236)
+NAVY = (31, 58, 50)        # forest green
+INK = (44, 38, 32)        # warm charcoal
+MUTED = (111, 100, 87)     # warm muted brown
+PAPER = (246, 240, 228)    # cream paper
+ACCENT = (191, 90, 55)     # terracotta
+LINE = (226, 215, 195)     # warm line
 
 W, H = 1200, 630
 
@@ -94,7 +94,7 @@ def make_post_og(slug: str, title: str, category_name: str, updated: str):
 
     # left navy bar + subtle bottom band
     d.rectangle([0, 0, 16, H], fill=NAVY)
-    d.rectangle([16, H - 92, W, H], fill=(243, 244, 247))
+    d.rectangle([16, H - 92, W, H], fill=(236, 226, 208))
     d.line([(16, H - 92), (W, H - 92)], fill=LINE, width=2)
 
     # brand row
@@ -152,7 +152,7 @@ def make_default_og():
     lines = wrap(d, "Practical English guides for traveling and living in South Korea \u2014 transport, money, apps, everyday tips.", sub, W - 128)
     y = 444
     for ln in lines[:3]:
-        d.text((64, y), ln, font=sub, fill=(201, 210, 224))
+        d.text((64, y), ln, font=sub, fill=(216, 208, 190))
         y += 36
 
     d.text((64, H - 54), "koreapocketguide.com", font=font(SANS_BOLD, 21), fill="white")

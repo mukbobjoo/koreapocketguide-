@@ -1,6 +1,6 @@
 ---
 title: "About Korea Pocket Guide"
-description: "Korea Pocket Guide is an independent English-language guide to traveling and living in South Korea, written in Seoul and checked against official sources."
+description: "Korea Pocket Guide is an independent English-language guide to traveling and living in South Korea, written in Seoul by Mukbob Papa and checked against official sources."
 slug: about
 updated: 2026-12-28
 ---
@@ -11,7 +11,13 @@ Our slogan is simple: *Practical English guides for traveling and living in Sout
 
 ## Who writes this site
 
-Korea Pocket Guide is written in Seoul by a small editorial team that lives, works and travels in Korea. We are not a tourism board, not a booking agency, and not a collection of AI-spun listicles. The guides here are written from everyday experience — buying a T-money card at a convenience store, waiting for an airport train, arguing with a card reader at a subway gate — and then checked against official sources before they are published.
+![A cafe window seat in Seoul with a latte and an open notebook](/assets/images/site/author-avatar.webp "A quiet corner of a Seoul cafe — where most of these guides get written.")
+
+Korea Pocket Guide is written by **Mukbob Papa** — a local dad living in Seoul. *Seoul Local · Dad & Guide* is the short version of the job: living here, raising a little one, and writing down the honest, everyday Korea tips I wish every first-time visitor had — from surviving subway transfers to finding the best convenience-store snacks.
+
+("Mukbob" is the family nickname of my baby son, a little rice-lover whose name ended up on the site before it ended up anywhere else.)
+
+I am not a tourism board, not a booking agency, and not a collection of AI-spun listicles. The guides here are written from everyday experience — buying a T-money card at a convenience store, waiting for an airport train, arguing with a card reader at a subway gate — and then checked against official sources before they are published.
 
 We are English-first, but we don't pretend Korean isn't everywhere. Where a Korean word, sign or app label helps you get things done, we include it, with a romanization and a plain explanation.
 
