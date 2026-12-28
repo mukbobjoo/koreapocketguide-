@@ -80,28 +80,36 @@ def rounded_pill(draw: ImageDraw.ImageDraw, xy, text: str, fnt, fill):
 
 
 def make_logo_png(path: Path, size: int = 512):
-    """Coral rounded square with a white K and a sky-blue dot (matches logo.svg)."""
+    """Line-style pocket notebook with a small taegeuk (matches logo.svg)."""
     img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     s = size / 64.0
-    d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(16 * s), fill=CORAL)
-    # K strokes (rounded line caps)
-    w = max(3, int(5.2 * s))
+    ink = SLATE + (255,)
+    white = (255, 255, 255, 255)
+    w = max(3, int(round(3.2 * s)))
     r = w / 2.0
-    strokes = [
-        ((22.5 * s, 18.5 * s), (22.5 * s, 45.5 * s)),
-        ((22.5 * s, 32.5 * s), (38.0 * s, 19.0 * s)),
-        ((29.5 * s, 25.5 * s), (40.5 * s, 45.5 * s)),
-    ]
-    for (x1, y1), (x2, y2) in strokes:
-        d.line([(x1, y1), (x2, y2)], fill=WHITE, width=w)
-        for cx, cy in ((x1, y1), (x2, y2)):
-            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=WHITE)
-    # sky dot with white ring
-    cx, cy = 44.5 * s, 18.5 * s
-    outer, inner = 6.6 * s, 4.6 * s
-    d.ellipse([cx - outer, cy - outer, cx + outer, cy + outer], fill=WHITE)
-    d.ellipse([cx - inner, cy - inner, cx + inner, cy + inner], fill=SKY)
+
+    # Pocket notebook body
+    x0, y0, x1, y1 = 11 * s, 19 * s, 53 * s, 56 * s
+    d.rounded_rectangle([x0, y0, x1, y1], radius=6.5 * s, fill=white, outline=ink, width=w)
+
+    # Folded top page / cover flap
+    flap = [(11 * s, 19 * s), (41 * s, 8.3 * s), (45.5 * s, 11.7 * s), (45.5 * s, 19 * s)]
+    d.polygon(flap, fill=white)
+    d.line(flap + [flap[0]], fill=ink, width=w, joint="curve")
+    for cx, cy in flap:
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=ink)
+
+    # Taegeuk: red top, blue bottom
+    cx, cy, rad = 32 * s, 38.5 * s, 7.2 * s
+    d.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], fill=(232, 69, 76, 255))
+    d.pieslice([cx - rad, cy - rad, cx + rad, cy + rad], start=0, end=180, fill=(29, 91, 216, 255))
+
+    # Four small trigram marks around the taegeuk
+    for mx, my in ((21, 31.5), (43, 31.5), (21, 45.5), (43, 45.5)):
+        px, py, k = mx * s, my * s, 3.0 * s
+        d.polygon([(px, py - k), (px + k, py), (px, py + k), (px - k, py)], fill=ink)
+
     img.save(path)
 
 

@@ -134,6 +134,15 @@ TRAVELPAYOUTS_DRIVE_SLOT = """<script nowprocket data-noptimize="1" data-cfasync
       document.head.appendChild(script);
   })();
 </script>"""
+GOOGLE_FONTS_SLOT = """<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">"""
+
+SEARCH_ICON_SVG = (
+    '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" '
+    'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+    '<circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>'
+)
 IN_ARTICLE_ADSENSE_SLOT = (
     "<!-- ADSENSE_IN_ARTICLE_SLOT: replace this comment with an AdSense responsive display unit after approval. -->"
 )
@@ -568,22 +577,25 @@ def nav_html(current_path: str = "") -> str:
         href = f"/category/{c['slug']}/"
         cur = ' aria-current="page"' if current_path == href else ""
         links.append(f'<a href="{href}"{cur}>{esc(c["name"])}</a>')
-    about_cur = ' aria-current="page"' if current_path == "/about/" else ""
-    links.append(f'<a class="nav-cta" href="/about/"{about_cur}>About</a>')
     return "\n        ".join(links)
 
 
 def header_html(current_path: str = "") -> str:
+    about_cur = ' aria-current="page"' if current_path == "/about/" else ""
     return f"""<a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="Korea Pocket Guide home">
-        <img class="brand-mark" src="/assets/logo.svg" alt="" width="34" height="34">
+        <img class="brand-mark" src="/assets/logo.svg" alt="" width="36" height="36">
         <span class="brand-text">Korea Pocket Guide</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
         {nav_html(current_path)}
       </nav>
+      <div class="header-actions">
+        <a class="header-search" href="/#hero-search" data-header-search aria-label="Search guides">{SEARCH_ICON_SVG}</a>
+        <a class="nav-cta" href="/about/"{about_cur}>About</a>
+      </div>
     </div>
   </header>"""
 
@@ -681,6 +693,7 @@ def page_shell(
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{esc(og_img_abs)}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+{GOOGLE_FONTS_SLOT}
 <link rel="stylesheet" href="/assets/styles.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])} RSS" href="/rss.xml">
 {HEAD_ADSENSE_SLOT}
@@ -866,52 +879,245 @@ def cta_box(
 # --------------------------------------------------------------------------
 # Page builders
 # --------------------------------------------------------------------------
-def build_home(posts):
-    featured = posts
-    cards = "\n      ".join(
-        post_card(p, heading_tag="h2" if i == 0 else "h3", featured=(i == 0))
-        for i, p in enumerate(featured)
-    )
+def guide_card(p) -> str:
+    """Compact horizontal card used in the home 'Featured Guides' grid."""
+    media = ""
+    if p.get("cover"):
+        media = (
+            f'<a class="gcard-thumb" href="{p["url"]}" tabindex="-1" aria-hidden="true">'
+            f'<img src="{esc(p["cover"])}" alt=""{dim_attrs(p["cover"])} loading="lazy" decoding="async"></a>'
+        )
+    return f"""<article class="gcard" data-category="{esc(p['category_slug'])}">
+        {media}
+        <div class="gcard-body">
+          <p class="gcard-cat">{esc(p['category_name'])}</p>
+          <h3 class="gcard-title"><a href="{p['url']}">{esc(p['title'])}</a></h3>
+          <p class="gcard-meta"><time datetime="{p['updated']}">{pretty_date(p['updated'])}</time> &middot; {p['read_min']} min read</p>
+        </div>
+      </article>"""
 
-    # Hero 2x2 photo tiles: one per category, with coral/sky pill badges.
-    HERO_TILES = {
-        "transport-maps": ("TRANSIT", "pill--coral", "Airport to Seoul, subway & maps"),
-        "money-tax": ("MONEY", "pill--sky", "Cards, cash, ATMs & tax refunds"),
-        "apps-connectivity": ("APPS", "pill--coral", "KakaoMap & Naver Map in English"),
-        "daily-life-culture": ("DAILY LIFE", "pill--sky", "Convenience stores & Korean daily life"),
+
+HOME_JS = """<script>
+(function () {
+  "use strict";
+  var indexEl = document.getElementById("search-index");
+  var posts = [];
+  try { posts = JSON.parse(indexEl ? indexEl.textContent : "[]"); } catch (e) { posts = []; }
+
+  /* ---------- Hero search (instant dropdown) ---------- */
+  var form = document.getElementById("hero-search");
+  var input = document.getElementById("hero-search-input");
+  var panel = document.getElementById("search-results");
+
+  function resultNode(p) {
+    var a = document.createElement("a");
+    a.className = "search-result";
+    a.href = p.url;
+    a.setAttribute("role", "option");
+    var t = document.createElement("span");
+    t.className = "search-result-title";
+    t.textContent = p.title;
+    a.appendChild(t);
+    var m = document.createElement("span");
+    m.className = "search-result-meta";
+    m.textContent = p.category;
+    a.appendChild(m);
+    var d = document.createElement("span");
+    d.className = "search-result-desc";
+    d.textContent = p.desc;
+    a.appendChild(d);
+    return a;
+  }
+
+  function closePanel() {
+    if (!panel) return;
+    panel.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+  }
+
+  function runSearch(raw) {
+    if (!panel) return;
+    var q = (raw || "").trim().toLowerCase();
+    if (!q) { closePanel(); return; }
+    var terms = q.split(/\\s+/);
+    var hits = posts.filter(function (p) {
+      var hay = (p.title + " " + p.desc + " " + p.category + " " + (p.keys || "")).toLowerCase();
+      return terms.every(function (t) { return hay.indexOf(t) !== -1; });
+    }).slice(0, 6);
+    while (panel.firstChild) panel.removeChild(panel.firstChild);
+    if (!hits.length) {
+      var empty = document.createElement("p");
+      empty.className = "search-empty";
+      empty.textContent = "No guides match \u201c" + raw.trim() + "\u201d. Try \u201cairport\u201d, \u201ccard\u201d or \u201cconvenience\u201d.";
+      panel.appendChild(empty);
+    } else {
+      hits.forEach(function (p) { panel.appendChild(resultNode(p)); });
     }
+    panel.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+  }
+
+  function openFirst() {
+    if (panel && !panel.hidden) {
+      var first = panel.querySelector("a.search-result");
+      if (first) { window.location.href = first.getAttribute("href"); return true; }
+    }
+    return false;
+  }
+
+  if (form && input && panel) {
+    input.addEventListener("input", function () { runSearch(input.value); });
+    input.addEventListener("focus", function () { if (input.value.trim()) runSearch(input.value); });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { closePanel(); input.blur(); }
+      if (e.key === "Enter") {
+        if (openFirst()) e.preventDefault();
+      }
+    });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!openFirst()) runSearch(input.value);
+    });
+    document.addEventListener("click", function (e) {
+      if (form && !form.contains(e.target)) closePanel();
+    });
+    try {
+      var q0 = new URLSearchParams(window.location.search).get("q");
+      if (q0) { input.value = q0; runSearch(q0); }
+    } catch (e2) {}
+
+    /* Header magnifier icon: jump to and focus this search box */
+    var headSearch = document.querySelector("[data-header-search]");
+    if (headSearch) {
+      headSearch.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (form.scrollIntoView) form.scrollIntoView({ behavior: "smooth", block: "center" });
+        window.setTimeout(function () { input.focus(); input.select(); }, 260);
+      });
+    }
+  }
+
+  /* ---------- Featured guides category tabs ---------- */
+  var tablist = document.querySelector(".filter-tabs");
+  var grid = document.getElementById("featured-grid");
+  if (tablist && grid) {
+    var tabs = Array.prototype.slice.call(tablist.querySelectorAll(".filter-tab"));
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".gcard"));
+    var emptyMsg = document.getElementById("filter-empty");
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        var f = tab.getAttribute("data-filter");
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.classList.toggle("is-active", on);
+          t.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        var shown = 0;
+        cards.forEach(function (c) {
+          var on = (f === "all") || c.getAttribute("data-category") === f;
+          c.hidden = !on;
+          if (on) shown++;
+        });
+        if (emptyMsg) emptyMsg.hidden = shown !== 0;
+      });
+    });
+  }
+})();
+</script>"""
+
+
+def build_home(posts):
+    # Hero 2x2 photo grid: perfectly aligned, equal-height tiles. Two full-bleed
+    # tiles (top-left, bottom-right) and two boxed tiles (top-right, bottom-left),
+    # following concept 1 ("clean modern") exactly.
+    HERO_TILES = [
+        {
+            "kind": "full",
+            "href": "#featured",
+            "image": HERO_IMAGE,
+            "alt": HERO_IMAGE_ALT,
+            "pills": [("SEOUL \u00b7 5 GUIDES", "pill--coral"), ("RECOMMENDED", "pill--sky")],
+        },
+        {
+            "kind": "boxed",
+            "href": "/guides/kakaomap-naver-map-english/",
+            "image": "/assets/images/guides/kakaomap-naver-map-english/cover.webp",
+            "alt": "A traveler checking a map on her phone on a sunny Seoul street corner",
+            "pills": [("APPS & MAPS", "pill--sky")],
+            "title": "KakaoMap & Naver Map in English",
+        },
+        {
+            "kind": "boxed",
+            "href": "/guides/tmoney-vs-climate-card/",
+            "image": "/assets/images/guides/tmoney-vs-climate-card/cover.webp",
+            "alt": "A hand tapping a transit card on a Seoul subway turnstile reader",
+            "pills": [("TRANSIT GUIDE", "pill--coral")],
+            "title": "T-money vs Climate Card: Which Saves More?",
+        },
+        {
+            "kind": "full",
+            "href": "/guides/korean-convenience-store-guide/",
+            "image": "/assets/images/guides/korean-convenience-store-guide/cover.webp",
+            "alt": "Shelves packed with colorful snacks, drinks and instant ramyeon inside a Korean convenience store",
+            "pills": [("DAILY LIFE", "pill--coral")],
+        },
+    ]
     tiles = []
-    for i, c in enumerate(CATEGORIES):
-        pill_label, pill_cls, tile_title = HERO_TILES[c["slug"]]
-        n = sum(1 for p in posts if p["category"] == c["slug"])
+    for i, t in enumerate(HERO_TILES):
         loading = "eager" if i < 2 else "lazy"
-        tiles.append(
-            f"""<a class="hero-tile" href="/category/{c['slug']}/">
+        badges = "".join(f'<span class="pill {cls}">{esc(label)}</span>' for label, cls in t["pills"])
+        if t["kind"] == "full":
+            tiles.append(
+                f"""<a class="hero-tile hero-tile--full" href="{t['href']}">
+        <img class="tile-img" src="{esc(t['image'])}" alt="{esc(t['alt'])}"{dim_attrs(t['image'])} loading="{loading}" decoding="async">
+        <span class="tile-badges">{badges}</span>
+      </a>"""
+            )
+        else:
+            tiles.append(
+                f"""<a class="hero-tile hero-tile--boxed" href="{t['href']}">
         <span class="tile-media">
-          <img src="{esc(c['image'])}" alt="{esc(c['image_alt'])}"{dim_attrs(c['image'])} loading="{loading}" decoding="async">
-          <span class="tile-badges"><span class="pill {pill_cls}">{esc(pill_label)}</span></span>
+          <img src="{esc(t['image'])}" alt="{esc(t['alt'])}"{dim_attrs(t['image'])} loading="{loading}" decoding="async">
+          <span class="tile-badges">{badges}</span>
         </span>
         <span class="tile-body">
-          <span class="tile-title">{esc(tile_title)}</span>
-          <span class="tile-meta">{esc(c['name'])} &middot; {n} {('guide' if n == 1 else 'guides')}</span>
+          <span class="tile-title">{esc(t['title'])}</span>
         </span>
       </a>"""
-        )
+            )
     hero_tiles = "\n      ".join(tiles)
 
     POPULAR_TAGS = [
-        ("Airport to Seoul", "/guides/incheon-airport-to-seoul-arex-vs-bus/", ""),
-        ("T-money vs Climate Card", "/guides/tmoney-vs-climate-card/", "tag-chip--coral"),
-        ("Subway & Maps", "/category/transport-maps/", ""),
-        ("KakaoMap & Naver Map", "/guides/kakaomap-naver-map-english/", ""),
-        ("Paying in Korea", "/guides/paying-in-south-korea-foreigner/", "tag-chip--coral"),
-        ("Convenience Stores", "/guides/korean-convenience-store-guide/", ""),
-        ("Money & Tax", "/category/money-tax/", "tag-chip--coral"),
+        ("Airport to Seoul", "/guides/incheon-airport-to-seoul-arex-vs-bus/"),
+        ("T-money vs Climate Card", "/guides/tmoney-vs-climate-card/"),
+        ("Subway & Maps", "/category/transport-maps/"),
+        ("KakaoMap & Naver Map", "/guides/kakaomap-naver-map-english/"),
+        ("Paying in Korea", "/guides/paying-in-south-korea-foreigner/"),
+        ("Convenience Stores", "/guides/korean-convenience-store-guide/"),
     ]
     tag_chips = "\n          ".join(
-        f'<li><a class="tag-chip{" " + cls if cls else ""}" href="{url}">{esc(label)}</a></li>'
-        for label, url, cls in POPULAR_TAGS
+        f'<li><a class="tag-chip" href="{url}">{esc(label)}</a></li>' for label, url in POPULAR_TAGS
     )
+
+    search_index = [
+        {
+            "title": p["title"],
+            "url": p["url"],
+            "category": p["category_name"],
+            "desc": p["description"],
+            "keys": p["keywords"],
+        }
+        for p in posts
+    ]
+    search_json = json.dumps(search_index, ensure_ascii=False).replace("</", "<\\/")
+
+    featured_cards = "\n      ".join(guide_card(p) for p in posts)
+    tabs = ['<button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>']
+    for c in CATEGORIES:
+        tabs.append(
+            f'<button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="{esc(c["slug"])}">{esc(c["name"])}</button>'
+        )
+    tabs_html = "\n          ".join(tabs)
 
     cat_tiles = "\n      ".join(
         f"""<a class="cat-tile" href="/category/{c['slug']}/">
@@ -928,14 +1134,18 @@ def build_home(posts):
     body = f"""<section class="home-hero" aria-labelledby="hero-heading">
     <div class="wrap home-hero-inner">
       <div class="hero-copy">
-        <p class="hero-kicker">Seoul &middot; for visitors &amp; new residents</p>
         <h1 class="hero-title" id="hero-heading">South Korea,<br>in your pocket.</h1>
-        <p class="hero-lede">Practical guides to getting around, paying, and living in South Korea &mdash; written in Seoul, checked against official sources, and dated so you know how fresh the numbers are.</p>
+        <p class="hero-lede">Practical guides, hidden tips, and transit hacks for exploring Korea like a local.</p>
+        <form class="hero-search" id="hero-search" role="search" action="/" method="get" autocomplete="off">
+          <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+          <label class="sr-only" for="hero-search-input">Search guides</label>
+          <input id="hero-search-input" name="q" type="search" placeholder="Search destinations, cafes, subway lines..." autocomplete="off" spellcheck="false" aria-controls="search-results" aria-expanded="false">
+          <div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+        </form>
         <p class="hero-tags-label">Popular tags:</p>
         <ul class="tag-list">
           {tag_chips}
         </ul>
-        <p class="hero-note">Fares, rules and app features checked against official sources in December 2026.</p>
       </div>
       <div class="hero-grid" role="group" aria-label="Browse guides by topic">
       {hero_tiles}
@@ -943,33 +1153,22 @@ def build_home(posts):
     </div>
   </section>
 
-  <section class="section" aria-labelledby="featured-heading">
+  <section class="section section-featured" id="featured" aria-labelledby="featured-heading">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Featured guides</p>
-        <h2 id="featured-heading">Start here: our essential guides</h2>
-        <p>Everything a first-time visitor needs for the first 48 hours &mdash; and a few things you will still be glad to know in week two.</p>
+      <div class="featured-head">
+        <h2 id="featured-heading">Featured Guides for 2026</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Filter guides by category">
+          {tabs_html}
+        </div>
       </div>
-      <div class="post-grid post-grid--feature">
-      {cards}
+      <div class="post-grid post-grid--feature" id="featured-grid" aria-live="polite">
+      {featured_cards}
       </div>
+      <p class="filter-empty" id="filter-empty" hidden>No guides in this category yet.</p>
     </div>
   </section>
 
-  <section class="section section-soft" aria-labelledby="cats-heading">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Browse by category</p>
-        <h2 id="cats-heading">Find your topic</h2>
-        <p>Four areas cover almost every question we get asked about traveling and living in South Korea.</p>
-      </div>
-      <div class="cat-grid">
-      {cat_tiles}
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="author-heading">
+  <section class="section section-soft" aria-labelledby="author-heading">
     <div class="wrap home-author">
       <figure class="home-photo">
         <img src="{HERO_IMAGE}" alt="{esc(HERO_IMAGE_ALT)}"{dim_attrs(HERO_IMAGE)} loading="lazy" decoding="async">
@@ -980,6 +1179,19 @@ def build_home(posts):
         <h2 id="author-heading">Hi, I&rsquo;m {esc(AUTHOR['name'])}.</h2>
         <p>These guides start from ordinary days in Seoul &mdash; a commute through Hongdae, a late-night run to the convenience store, a card that would not tap at the gate &mdash; and then get checked, number by number, against the official sources before they are published.</p>
         {author_box_html("author-box--home")}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cats-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Browse by category</p>
+        <h2 id="cats-heading">Find your topic</h2>
+        <p>Four areas cover almost every question we get asked about traveling and living in South Korea.</p>
+      </div>
+      <div class="cat-grid">
+      {cat_tiles}
       </div>
     </div>
   </section>
@@ -1016,7 +1228,9 @@ def build_home(posts):
         </div>
       </div>
     </div>
-  </section>"""
+  </section>
+  <script type="application/json" id="search-index">{search_json}</script>
+  {HOME_JS}"""
 
     jsonld = [
         {
@@ -1044,7 +1258,7 @@ def build_home(posts):
             "@type": "ItemList",
             "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "url": p["abs_url"], "name": p["title"]}
-                for i, p in enumerate(featured)
+                for i, p in enumerate(posts)
             ],
         },
     ]
