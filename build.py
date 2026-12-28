@@ -165,6 +165,18 @@ def asset_url(rel: str) -> str:
     return f"/assets/{rel}?v={v}"
 
 
+def img_url(src: str) -> str:
+    """Image URL with a content hash so swapped photos bypass the 24h asset cache."""
+    if src.startswith("/assets/images/"):
+        path = STATIC / src[len("/assets/"):]
+        try:
+            v = hashlib.sha256(path.read_bytes()).hexdigest()[:8]
+            return f"{src}?v={v}"
+        except OSError:
+            return src
+    return src
+
+
 def esc(s: str) -> str:
     return html.escape(str(s), quote=True)
 
@@ -246,7 +258,7 @@ def figure_html(alt: str, src: str, caption: str = "", *, css_class: str = "pros
     figcap = f'<figcaption>{inline(cap)}</figcaption>' if cap else ""
     return (
         f'<figure class="{css_class}">'
-        f'<img src="{esc(src)}" alt="{esc(alt_attr)}"{dim_attrs(src)} loading="{loading}" decoding="async"{extra}>'
+        f'<img src="{esc(img_url(src))}" alt="{esc(alt_attr)}"{dim_attrs(src)} loading="{loading}" decoding="async"{extra}>'
         f'{figcap}</figure>'
     )
 
@@ -735,7 +747,7 @@ def post_card(p, heading_tag="h3", featured=False) -> str:
     if p.get("cover"):
         media = (
             f'\n        <a class="card-media" href="{p["url"]}" tabindex="-1" aria-hidden="true">'
-            f'<img src="{esc(p["cover"])}" alt=""{dim_attrs(p["cover"])} loading="lazy" decoding="async"></a>'
+            f'<img src="{esc(img_url(p["cover"]))}" alt=""{dim_attrs(p["cover"])} loading="lazy" decoding="async"></a>'
         )
     body_open = '\n        <div class="card-body">' if media else '\n        <div class="card-body">'
     tag_slug = p.get("category_slug") or p.get("category") or ""
@@ -896,7 +908,7 @@ def guide_card(p) -> str:
     if p.get("cover"):
         media = (
             f'<a class="gcard-thumb" href="{p["url"]}" tabindex="-1" aria-hidden="true">'
-            f'<img src="{esc(p["cover"])}" alt=""{dim_attrs(p["cover"])} loading="lazy" decoding="async"></a>'
+            f'<img src="{esc(img_url(p["cover"]))}" alt=""{dim_attrs(p["cover"])} loading="lazy" decoding="async"></a>'
         )
     return f"""<article class="gcard" data-category="{esc(p['category_slug'])}">
         {media}
@@ -1080,7 +1092,7 @@ def build_home(posts):
         if t["kind"] == "full":
             tiles.append(
                 f"""<a class="hero-tile hero-tile--full" href="{t['href']}">
-        <img class="tile-img" src="{esc(t['image'])}" alt="{esc(t['alt'])}"{dim_attrs(t['image'])} loading="{loading}" decoding="async">
+        <img class="tile-img" src="{esc(img_url(t['image']))}" alt="{esc(t['alt'])}"{dim_attrs(t['image'])} loading="{loading}" decoding="async">
         <span class="tile-badges">{badges}</span>
       </a>"""
             )
@@ -1088,7 +1100,7 @@ def build_home(posts):
             tiles.append(
                 f"""<a class="hero-tile hero-tile--boxed" href="{t['href']}">
         <span class="tile-media">
-          <img src="{esc(t['image'])}" alt="{esc(t['alt'])}"{dim_attrs(t['image'])} loading="{loading}" decoding="async">
+          <img src="{esc(img_url(t['image']))}" alt="{esc(t['alt'])}"{dim_attrs(t['image'])} loading="{loading}" decoding="async">
           <span class="tile-badges">{badges}</span>
         </span>
         <span class="tile-body">
@@ -1132,7 +1144,7 @@ def build_home(posts):
 
     cat_tiles = "\n      ".join(
         f"""<a class="cat-tile" href="/category/{c['slug']}/">
-        <span class="cat-media"><img src="{esc(c['image'])}" alt=""{dim_attrs(c['image'])} loading="lazy" decoding="async"></span>
+        <span class="cat-media"><img src="{esc(img_url(c['image']))}" alt=""{dim_attrs(c['image'])} loading="lazy" decoding="async"></span>
         <span class="cat-body">
           <span class="cat-num">{i + 1:02d} &middot; {sum(1 for p in posts if p['category'] == c['slug'])} {('guide' if sum(1 for p in posts if p['category'] == c['slug']) == 1 else 'guides')}</span>
           <span class="cat-name">{esc(c['name'])}</span>
@@ -1182,7 +1194,7 @@ def build_home(posts):
   <section class="section section-soft" aria-labelledby="author-heading">
     <div class="wrap home-author">
       <figure class="home-photo">
-        <img src="{HERO_IMAGE}" alt="{esc(HERO_IMAGE_ALT)}"{dim_attrs(HERO_IMAGE)} loading="lazy" decoding="async">
+        <img src="{esc(img_url(HERO_IMAGE))}" alt="{esc(HERO_IMAGE_ALT)}"{dim_attrs(HERO_IMAGE)} loading="lazy" decoding="async">
         <figcaption>{esc(HERO_CAPTION)}</figcaption>
       </figure>
       <div class="home-author-intro">
@@ -1298,7 +1310,7 @@ def build_category(cat, posts):
       </div>
       <div class="wrap">
         <figure class="category-banner">
-          <img src="{esc(cat['image'])}" alt="{esc(cat['image_alt'])}"{dim_attrs(cat['image'])} loading="eager" decoding="async">
+          <img src="{esc(img_url(cat['image']))}" alt="{esc(cat['image_alt'])}"{dim_attrs(cat['image'])} loading="eager" decoding="async">
           <figcaption>{esc(cat['image_alt'])}.</figcaption>
         </figure>
       </div>
@@ -1382,7 +1394,7 @@ def build_post(p, posts):
         cover_cap = p.get("cover_caption") or p.get("cover_alt") or ""
         cover_html = f"""<figure class="article-cover">
       <div class="wrap">
-        <img src="{esc(p['cover'])}" alt="{esc(p['cover_alt'])}"{dim_attrs(p['cover'])} loading="eager" fetchpriority="high" decoding="async">
+        <img src="{esc(img_url(p['cover']))}" alt="{esc(p['cover_alt'])}"{dim_attrs(p['cover'])} loading="eager" fetchpriority="high" decoding="async">
         <figcaption>{inline(cover_cap)}</figcaption>
       </div>
     </figure>"""
