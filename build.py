@@ -12,6 +12,7 @@ can be rebuilt anywhere in well under a second.
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -154,6 +155,16 @@ BELOW_ARTICLE_ADSENSE_SLOT = (
 # --------------------------------------------------------------------------
 # Small utilities
 # --------------------------------------------------------------------------
+def asset_url(rel: str) -> str:
+    """Static asset URL with a content hash so browsers pick up redesigns at once."""
+    path = STATIC / rel
+    try:
+        v = hashlib.sha256(path.read_bytes()).hexdigest()[:8]
+    except OSError:
+        v = SITE["build_date"].replace("-", "")
+    return f"/assets/{rel}?v={v}"
+
+
 def esc(s: str) -> str:
     return html.escape(str(s), quote=True)
 
@@ -586,7 +597,7 @@ def header_html(current_path: str = "") -> str:
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="Korea Pocket Guide home">
-        <img class="brand-mark" src="/assets/logo.svg" alt="" width="36" height="36">
+        <img class="brand-mark" src="{asset_url('logo.svg')}" alt="" width="36" height="36">
         <span class="brand-text">Korea Pocket Guide</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
@@ -692,9 +703,9 @@ def page_shell(
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{esc(og_img_abs)}">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{asset_url('favicon.svg')}" type="image/svg+xml">
 {GOOGLE_FONTS_SLOT}
-<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="{asset_url('styles.css')}">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])} RSS" href="/rss.xml">
 {HEAD_ADSENSE_SLOT}
 {TRAVELPAYOUTS_DRIVE_SLOT}
