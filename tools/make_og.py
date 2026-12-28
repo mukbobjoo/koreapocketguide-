@@ -2,6 +2,9 @@
 """
 Generate Open Graph images (1200x630) and the 512px logo for Korea Pocket Guide.
 
+Clean modern palette: white / soft cool grey / coral #FF5A5F / sky #0EA5E9
+on deep slate #0F172A, geometric sans-serif type.
+
 Run once whenever a post is added or its title changes:
     python3 tools/make_og.py
 
@@ -24,16 +27,16 @@ OG_DIR = STATIC / "og"
 OG_DIR.mkdir(parents=True, exist_ok=True)
 
 FONT_DIR = Path("/usr/share/fonts/truetype/liberation")
-SERIF_BOLD = FONT_DIR / "LiberationSerif-Bold.ttf"
 SANS = FONT_DIR / "LiberationSans-Regular.ttf"
 SANS_BOLD = FONT_DIR / "LiberationSans-Bold.ttf"
 
-NAVY = (31, 58, 50)        # forest green
-INK = (44, 38, 32)        # warm charcoal
-MUTED = (111, 100, 87)     # warm muted brown
-PAPER = (246, 240, 228)    # cream paper
-ACCENT = (191, 90, 55)     # terracotta
-LINE = (226, 215, 195)     # warm line
+SLATE = (15, 23, 42)       # deep slate ink  #0F172A
+MUTED = (71, 85, 105)      # slate 600       #475569
+WHITE = (255, 255, 255)    # crisp white     #FFFFFF
+SOFT = (247, 248, 250)     # cool grey       #F7F8FA
+CORAL = (255, 90, 95)      # coral           #FF5A5F
+SKY = (14, 165, 233)       # sky blue        #0EA5E9
+LINE = (229, 231, 235)     # border          #E5E7EB
 
 W, H = 1200, 630
 
@@ -66,68 +69,86 @@ def wrap(draw: ImageDraw.ImageDraw, text: str, fnt, max_width: int):
     return lines
 
 
+def rounded_pill(draw: ImageDraw.ImageDraw, xy, text: str, fnt, fill):
+    x, y = xy
+    tw = draw.textlength(text, font=fnt)
+    pad_x, pad_y = 20, 10
+    box = [x, y, x + tw + pad_x * 2, y + fnt.size + pad_y * 2 + 4]
+    draw.rounded_rectangle(box, radius=999, fill=fill)
+    draw.text((x + pad_x, y + pad_y - 1), text, font=fnt, fill=WHITE)
+    return box
+
+
 def make_logo_png(path: Path, size: int = 512):
+    """Coral rounded square with a white K and a sky-blue dot (matches logo.svg)."""
     img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     s = size / 64.0
-    d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(12 * s), fill=NAVY)
-    # frame
-    d.rounded_rectangle(
-        [11 * s, 11 * s, 53 * s, 53 * s], radius=int(3 * s),
-        outline=(255, 255, 255, 72), width=max(2, int(2 * s)),
-    )
-    # K strokes
-    w = max(3, int(5 * s))
-    d.line([(22.5 * s, 19.5 * s), (22.5 * s, 44.5 * s)], fill="white", width=w)
-    d.line([(22.5 * s, 32.5 * s), (38 * s, 19.5 * s)], fill="white", width=w)
-    d.line([(29.5 * s, 26.5 * s), (40.5 * s, 44.5 * s)], fill="white", width=w)
-    # accent dot
-    r = 3.6 * s
-    cx, cy = 43.5 * s, 20.5 * s
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=ACCENT)
+    d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(16 * s), fill=CORAL)
+    # K strokes (rounded line caps)
+    w = max(3, int(5.2 * s))
+    r = w / 2.0
+    strokes = [
+        ((22.5 * s, 18.5 * s), (22.5 * s, 45.5 * s)),
+        ((22.5 * s, 32.5 * s), (38.0 * s, 19.0 * s)),
+        ((29.5 * s, 25.5 * s), (40.5 * s, 45.5 * s)),
+    ]
+    for (x1, y1), (x2, y2) in strokes:
+        d.line([(x1, y1), (x2, y2)], fill=WHITE, width=w)
+        for cx, cy in ((x1, y1), (x2, y2)):
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=WHITE)
+    # sky dot with white ring
+    cx, cy = 44.5 * s, 18.5 * s
+    outer, inner = 6.6 * s, 4.6 * s
+    d.ellipse([cx - outer, cy - outer, cx + outer, cy + outer], fill=WHITE)
+    d.ellipse([cx - inner, cy - inner, cx + inner, cy + inner], fill=SKY)
     img.save(path)
 
 
 def make_post_og(slug: str, title: str, category_name: str, updated: str):
-    img = Image.new("RGB", (W, H), PAPER)
+    img = Image.new("RGB", (W, H), WHITE)
     d = ImageDraw.Draw(img)
 
-    # left navy bar + subtle bottom band
-    d.rectangle([0, 0, 16, H], fill=NAVY)
-    d.rectangle([16, H - 92, W, H], fill=(236, 226, 208))
-    d.line([(16, H - 92), (W, H - 92)], fill=LINE, width=2)
+    # top coral hairline + soft grey footer band
+    d.rectangle([0, 0, W, 10], fill=CORAL)
+    d.rectangle([0, H - 96, W, H], fill=SOFT)
+    d.line([(0, H - 96), (W, H - 96)], fill=LINE, width=2)
 
-    # brand row
-    d.rectangle([64, 62, 78, 76], fill=ACCENT)
-    draw_spaced(d, (92, 57), "KOREA POCKET GUIDE", font(SANS_BOLD, 21), NAVY, spacing=3)
+    # brand row: logo mark + wordmark
+    logo = Image.open(STATIC / "logo-512.png").convert("RGBA").resize((56, 56), Image.LANCZOS)
+    img.paste(logo, (64, 52), logo)
+    d.text((132, 65), "Korea Pocket Guide", font=font(SANS_BOLD, 26), fill=SLATE)
 
-    # logo mark top right
-    logo = Image.open(STATIC / "logo-512.png").convert("RGBA").resize((64, 64), Image.LANCZOS)
-    img.paste(logo, (W - 64 - 64, 44), logo)
-
-    # category label
-    d.text((64, 126), category_name.upper(), font=font(SANS_BOLD, 22), fill=ACCENT)
+    # category pill top right
+    cf = font(SANS_BOLD, 20)
+    label = category_name.upper()
+    tw = d.textlength(label, font=cf)
+    pill_fill = SKY if "money" in category_name.lower() or "daily" in category_name.lower() else CORAL
+    rounded_pill(d, (W - 64 - tw - 40, 62), label, cf, pill_fill)
 
     # title, auto-fit
     max_w = W - 64 - 64
-    size = 64
+    size = 66
     while size >= 40:
-        f = font(SERIF_BOLD, size)
+        f = font(SANS_BOLD, size)
         lines = wrap(d, title, f, max_w)
-        line_h = int(size * 1.16)
-        if len(lines) <= 4 and len(lines) * line_h <= 300:
+        line_h = int(size * 1.14)
+        if len(lines) <= 4 and len(lines) * line_h <= 320:
             break
         size -= 2
-    y = 172
+    y = 186
     for ln in lines[:5]:
-        d.text((64, y), ln, font=f, fill=NAVY)
+        d.text((64, y), ln, font=f, fill=SLATE)
         y += line_h
 
+    # underline accent
+    d.rounded_rectangle([64, y + 10, 64 + 92, y + 18], radius=4, fill=CORAL)
+
     # bottom row
-    d.text((64, H - 62), "koreapocketguide.com", font=font(SANS_BOLD, 21), fill=NAVY)
+    d.text((64, H - 64), "koreapocketguide.com", font=font(SANS_BOLD, 22), fill=SLATE)
     right = f"Checked {build.pretty_date(updated)}"
     rw = d.textlength(right, font=font(SANS, 20))
-    d.text((W - 64 - rw, H - 60), right, font=font(SANS, 20), fill=MUTED)
+    d.text((W - 64 - rw, H - 62), right, font=font(SANS, 20), fill=MUTED)
 
     out = OG_DIR / f"{slug}.png"
     img.save(out, optimize=True)
@@ -135,27 +156,39 @@ def make_post_og(slug: str, title: str, category_name: str, updated: str):
 
 
 def make_default_og():
-    img = Image.new("RGB", (W, H), NAVY)
+    img = Image.new("RGB", (W, H), WHITE)
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, 18, H], fill=ACCENT)
 
-    logo = Image.open(STATIC / "logo-512.png").convert("RGBA").resize((76, 76), Image.LANCZOS)
-    img.paste(logo, (64, 58), logo)
-    draw_spaced(d, (158, 78), "KOREA POCKET GUIDE", font(SANS_BOLD, 23), (255, 255, 255), spacing=3)
+    # coral top bar + soft grey diagonal-ish footer band
+    d.rectangle([0, 0, W, 10], fill=CORAL)
+    d.rectangle([0, H - 108, W, H], fill=SOFT)
+    d.line([(0, H - 108), (W, H - 108)], fill=LINE, width=2)
 
-    f = font(SERIF_BOLD, 88)
-    d.text((64, 190), "Korea, without", font=f, fill="white")
-    d.text((64, 292), "the guesswork.", font=f, fill="white")
+    logo = Image.open(STATIC / "logo-512.png").convert("RGBA").resize((60, 60), Image.LANCZOS)
+    img.paste(logo, (64, 52), logo)
+    d.text((138, 66), "Korea Pocket Guide", font=font(SANS_BOLD, 28), fill=SLATE)
 
-    d.line([(64, 416), (160, 416)], fill=ACCENT, width=5)
+    # two-tone badge
+    rounded_pill(d, (W - 64 - 176, 60), "SEOUL  \u00b7  ENGLISH", font(SANS_BOLD, 18), SKY)
+
+    f = font(SANS_BOLD, 84)
+    d.text((64, 188), "South Korea,", font=f, fill=SLATE)
+    d.text((64, 282), "in your pocket.", font=f, fill=SLATE)
+    d.rounded_rectangle([64, 396, 64 + 96, 404], radius=4, fill=CORAL)
+
     sub = font(SANS, 26)
-    lines = wrap(d, "Practical English guides for traveling and living in South Korea \u2014 transport, money, apps, everyday tips.", sub, W - 128)
-    y = 444
-    for ln in lines[:3]:
-        d.text((64, y), ln, font=sub, fill=(216, 208, 190))
+    lines = wrap(
+        d,
+        "Practical English guides for traveling and living in South Korea \u2014 transport, money, apps, everyday tips.",
+        sub,
+        W - 128,
+    )
+    y = 430
+    for ln in lines[:2]:
+        d.text((64, y), ln, font=sub, fill=MUTED)
         y += 36
 
-    d.text((64, H - 54), "koreapocketguide.com", font=font(SANS_BOLD, 21), fill="white")
+    d.text((64, H - 66), "koreapocketguide.com", font=font(SANS_BOLD, 22), fill=SLATE)
     out = OG_DIR / "og-default.png"
     img.save(out, optimize=True)
     return out

@@ -569,7 +569,7 @@ def nav_html(current_path: str = "") -> str:
         cur = ' aria-current="page"' if current_path == href else ""
         links.append(f'<a href="{href}"{cur}>{esc(c["name"])}</a>')
     about_cur = ' aria-current="page"' if current_path == "/about/" else ""
-    links.append(f'<a href="/about/"{about_cur}>About</a>')
+    links.append(f'<a class="nav-cta" href="/about/"{about_cur}>About</a>')
     return "\n        ".join(links)
 
 
@@ -665,7 +665,7 @@ def page_shell(
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 <meta name="robots" content="{robots}">{canonical_tag}
-<meta name="theme-color" content="#1f3a32">
+<meta name="theme-color" content="#0F172A">
 <meta property="og:site_name" content="{esc(SITE['name'])}">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="{og_type}">
@@ -872,6 +872,47 @@ def build_home(posts):
         post_card(p, heading_tag="h2" if i == 0 else "h3", featured=(i == 0))
         for i, p in enumerate(featured)
     )
+
+    # Hero 2x2 photo tiles: one per category, with coral/sky pill badges.
+    HERO_TILES = {
+        "transport-maps": ("TRANSIT", "pill--coral", "Airport to Seoul, subway & maps"),
+        "money-tax": ("MONEY", "pill--sky", "Cards, cash, ATMs & tax refunds"),
+        "apps-connectivity": ("APPS", "pill--coral", "KakaoMap & Naver Map in English"),
+        "daily-life-culture": ("DAILY LIFE", "pill--sky", "Convenience stores & Korean daily life"),
+    }
+    tiles = []
+    for i, c in enumerate(CATEGORIES):
+        pill_label, pill_cls, tile_title = HERO_TILES[c["slug"]]
+        n = sum(1 for p in posts if p["category"] == c["slug"])
+        loading = "eager" if i < 2 else "lazy"
+        tiles.append(
+            f"""<a class="hero-tile" href="/category/{c['slug']}/">
+        <span class="tile-media">
+          <img src="{esc(c['image'])}" alt="{esc(c['image_alt'])}"{dim_attrs(c['image'])} loading="{loading}" decoding="async">
+          <span class="tile-badges"><span class="pill {pill_cls}">{esc(pill_label)}</span></span>
+        </span>
+        <span class="tile-body">
+          <span class="tile-title">{esc(tile_title)}</span>
+          <span class="tile-meta">{esc(c['name'])} &middot; {n} {('guide' if n == 1 else 'guides')}</span>
+        </span>
+      </a>"""
+        )
+    hero_tiles = "\n      ".join(tiles)
+
+    POPULAR_TAGS = [
+        ("Airport to Seoul", "/guides/incheon-airport-to-seoul-arex-vs-bus/", ""),
+        ("T-money vs Climate Card", "/guides/tmoney-vs-climate-card/", "tag-chip--coral"),
+        ("Subway & Maps", "/category/transport-maps/", ""),
+        ("KakaoMap & Naver Map", "/guides/kakaomap-naver-map-english/", ""),
+        ("Paying in Korea", "/guides/paying-in-south-korea-foreigner/", "tag-chip--coral"),
+        ("Convenience Stores", "/guides/korean-convenience-store-guide/", ""),
+        ("Money & Tax", "/category/money-tax/", "tag-chip--coral"),
+    ]
+    tag_chips = "\n          ".join(
+        f'<li><a class="tag-chip{" " + cls if cls else ""}" href="{url}">{esc(label)}</a></li>'
+        for label, url, cls in POPULAR_TAGS
+    )
+
     cat_tiles = "\n      ".join(
         f"""<a class="cat-tile" href="/category/{c['slug']}/">
         <span class="cat-media"><img src="{esc(c['image'])}" alt=""{dim_attrs(c['image'])} loading="lazy" decoding="async"></span>
@@ -884,27 +925,28 @@ def build_home(posts):
       </a>"""
         for i, c in enumerate(CATEGORIES)
     )
-    body = f"""<figure class="hero">
-    <div class="hero-media">
-      <img src="{HERO_IMAGE}" alt="{esc(HERO_IMAGE_ALT)}"{dim_attrs(HERO_IMAGE)} fetchpriority="high" decoding="async">
-    </div>
-    <div class="wrap hero-inner">
-      <p class="eyebrow">Seoul &middot; written for visitors and new residents</p>
-      <h1>Korea, without<br>the guesswork.</h1>
-      <p class="hero-lede">Warm, honest notes from everyday life in Seoul &mdash; the trains, the cards, the convenience stores, and the small rules nobody mentions until you land. No filler, no tourist-brochure fluff; just what works, what it costs, and where the catches are.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="/category/transport-maps/">Start with transport</a>
-        <a class="btn btn-ghost" href="/guides/incheon-airport-to-seoul-arex-vs-bus/">Airport to Seoul: the 3 options</a>
+    body = f"""<section class="home-hero" aria-labelledby="hero-heading">
+    <div class="wrap home-hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">Seoul &middot; for visitors &amp; new residents</p>
+        <h1 class="hero-title" id="hero-heading">South Korea,<br>in your pocket.</h1>
+        <p class="hero-lede">Practical guides to getting around, paying, and living in South Korea &mdash; written in Seoul, checked against official sources, and dated so you know how fresh the numbers are.</p>
+        <p class="hero-tags-label">Popular tags:</p>
+        <ul class="tag-list">
+          {tag_chips}
+        </ul>
+        <p class="hero-note">Fares, rules and app features checked against official sources in December 2026.</p>
       </div>
-      <p class="hero-note">Fares, rules and app features checked against official sources in December 2026.</p>
+      <div class="hero-grid" role="group" aria-label="Browse guides by topic">
+      {hero_tiles}
+      </div>
     </div>
-    <figcaption class="hero-caption"><span class="wrap">{esc(HERO_CAPTION)}</span></figcaption>
-  </figure>
+  </section>
 
   <section class="section" aria-labelledby="featured-heading">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">The latest stories</p>
+        <p class="eyebrow">Featured guides</p>
         <h2 id="featured-heading">Start here: our essential guides</h2>
         <p>Everything a first-time visitor needs for the first 48 hours &mdash; and a few things you will still be glad to know in week two.</p>
       </div>
@@ -914,11 +956,11 @@ def build_home(posts):
     </div>
   </section>
 
-  <section class="section section-tint" aria-labelledby="cats-heading">
+  <section class="section section-soft" aria-labelledby="cats-heading">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Browse the journal</p>
-        <h2 id="cats-heading">Browse by category</h2>
+        <p class="eyebrow">Browse by category</p>
+        <h2 id="cats-heading">Find your topic</h2>
         <p>Four areas cover almost every question we get asked about traveling and living in South Korea.</p>
       </div>
       <div class="cat-grid">
@@ -929,16 +971,20 @@ def build_home(posts):
 
   <section class="section" aria-labelledby="author-heading">
     <div class="wrap home-author">
+      <figure class="home-photo">
+        <img src="{HERO_IMAGE}" alt="{esc(HERO_IMAGE_ALT)}"{dim_attrs(HERO_IMAGE)} loading="lazy" decoding="async">
+        <figcaption>{esc(HERO_CAPTION)}</figcaption>
+      </figure>
       <div class="home-author-intro">
         <p class="eyebrow">Behind the notebook</p>
         <h2 id="author-heading">Hi, I&rsquo;m {esc(AUTHOR['name'])}.</h2>
         <p>These guides start from ordinary days in Seoul &mdash; a commute through Hongdae, a late-night run to the convenience store, a card that would not tap at the gate &mdash; and then get checked, number by number, against the official sources before they are published.</p>
+        {author_box_html("author-box--home")}
       </div>
-      {author_box_html("author-box--home")}
     </div>
   </section>
 
-  <section class="section section-tint" aria-labelledby="why-heading">
+  <section class="section section-soft" aria-labelledby="why-heading">
     <div class="wrap why-grid">
       <div class="why-intro">
         <p class="eyebrow">How I work</p>
@@ -949,18 +995,24 @@ def build_home(posts):
       <div class="why-points">
         <div class="why-point">
           <span class="why-num">01</span>
-          <h3>Checked, then dated</h3>
-          <p>I list the date I last verified fares, times and rules, so you know how fresh the numbers are.</p>
+          <div>
+            <h3>Checked, then dated</h3>
+            <p>I list the date I last verified fares, times and rules, so you know how fresh the numbers are.</p>
+          </div>
         </div>
         <div class="why-point">
           <span class="why-num">02</span>
-          <h3>Written in Seoul</h3>
-          <p>Practical, on-the-ground advice &mdash; not a listicle rewritten from a press release.</p>
+          <div>
+            <h3>Written in Seoul</h3>
+            <p>Practical, on-the-ground advice &mdash; not a listicle rewritten from a press release.</p>
+          </div>
         </div>
         <div class="why-point">
           <span class="why-num">03</span>
-          <h3>No sponsored picks</h3>
-          <p>I do not take payment to recommend a card, app or shop. When I compare options, I say who each one suits.</p>
+          <div>
+            <h3>No sponsored picks</h3>
+            <p>I do not take payment to recommend a card, app or shop. When I compare options, I say who each one suits.</p>
+          </div>
         </div>
       </div>
     </div>
