@@ -7,7 +7,7 @@ category: transport-maps
 slug: incheon-airport-to-seoul-arex-vs-bus
 keywords: "Incheon airport to Seoul, AREX Express fare 2026, airport limousine bus fare, AREX all-stop, Incheon airport taxi"
 cover: /assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp
-cover_alt: "An airport express train waiting at a sunlit platform at Incheon Airport with a traveler and suitcase boarding"
+cover_alt: "An airport express train waiting at the platform at Incheon Airport with a traveler and suitcase boarding"
 cover_caption: "First stop after the jet bridge: the airport train waiting at Incheon, morning sun pouring through the platform windows."
 ---
 
@@ -30,7 +30,7 @@ AREX figures are official fares and timetables checked in December 2026. Both tr
 
 The AREX Express (직통열차) runs non-stop from Incheon Airport to Seoul Station with **reserved seats** and free Wi-Fi. It takes **43 minutes from Terminal 1** and **51 minutes from Terminal 2** — 16 and 15 minutes faster than the all-stop train. After a long flight, that reserved seat is the part I appreciate most: you drop your bag, you sit down, and nobody asks you to move.
 
-![Rows of reserved seats inside the AREX airport express train with warm sunlight coming through the windows](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/01.webp "Reserved seats on the AREX Express — the quietest way into the city if you've just flown eleven hours.")
+![Rows of reserved seats inside the AREX airport express train with soft daylight coming through the windows](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/01.webp "Reserved seats on the AREX Express — the quietest way into the city if you've just flown eleven hours.")
 
 - **Fare:** ₩13,000 for adults from either terminal. This is actually a discounted fare — AREX's published standard fare is ₩18,500 from T1 and ₩19,100 from T2 — so confirm the price shown for your departure before paying. Children aged 6–12 pay ₩9,500.
 - **How to buy:** Buy a **QR ticket before boarding** — at the Express counter on B1 of the Transportation Center at either terminal, or in the AREX Express app. Then scan the QR code at the gate. You cannot board the Express by tapping T-money.

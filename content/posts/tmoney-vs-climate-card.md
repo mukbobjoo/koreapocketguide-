@@ -32,7 +32,7 @@ Two rules surprise visitors. **Transfers are free** if you tap on again within 3
 
 One habit to learn immediately: **tap out when you leave the subway or a bus.** Since March 7, 2026, failing to tap out at your destination station means the base fare is charged again on your next entry, and skipping the rear-door tap on a bus cancels your transfer discount. I learned this one the expensive way, on a rainy evening with a bus transfer that quietly never happened.
 
-![A Seoul subway train arriving at a sunlit above-ground platform with commuters waiting behind the safety line](/assets/images/guides/tmoney-vs-climate-card/01.webp "A train sliding into a sunlit Seoul platform — most rides take minutes, but the transfer rules decide what they cost.")
+![A Seoul subway train arriving at an above-ground platform with commuters waiting behind the safety line](/assets/images/guides/tmoney-vs-climate-card/01.webp "A train sliding into a Seoul platform — most rides take minutes, but the transfer rules decide what they cost.")
 
 ## How the Climate Card short-term passes work
 

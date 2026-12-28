@@ -7,7 +7,7 @@ category: apps-connectivity
 slug: kakaomap-naver-map-english
 keywords: "KakaoMap English, Naver Map English, Google Maps Korea, Korea map apps, Seoul navigation"
 cover: /assets/images/guides/kakaomap-naver-map-english/cover.webp
-cover_alt: "A traveler checking a map on her phone on a sunny Seoul street corner"
+cover_alt: "A traveler checking a map on her phone on a busy Seoul street corner"
 cover_caption: "That exact moment on a Seoul corner: Google Maps draws the dotted line, then quietly stops guiding you."
 ---
 
@@ -31,7 +31,7 @@ Google Maps is not useless in Korea. It handles the basics and then stops short 
 
 For transit, Google will show you which subway line to take and how often trains run. But look closely at the walking leg of the route: it is a dotted line with no turn-by-turn guidance. If you are trying to find a restaurant in a side alley in Seongsu-dong, that dotted line will not save you.
 
-![A narrow Seoul neighborhood alley in Seongsu-dong lined with low red-brick cafes, potted plants and a leaning bicycle in golden afternoon light](/assets/images/guides/kakaomap-naver-map-english/01.webp "The side alleys of Seongsu-dong are lovely to wander — and exactly where a dotted line on Google Maps stops being enough.")
+![A narrow Seoul neighborhood alley in Seongsu-dong lined with low red-brick cafes, potted plants and a leaning bicycle in soft overcast daylight](/assets/images/guides/kakaomap-naver-map-english/01.webp "The side alleys of Seongsu-dong are lovely to wander — and exactly where a dotted line on Google Maps stops being enough.")
 
 ## Why Google Maps doesn't work here — and what changed in 2026
 
@@ -84,7 +84,7 @@ Here is the workflow that works for most visitors (and the one I walk friends th
 5. **Follow yourself on the map.** Walking GPS in both apps is accurate. If a route tells you to cross a road at an underpass, take it seriously — Korean main roads can be wide and difficult to cross elsewhere.
 6. **Keep KakaoMap as a backup.** If Naver suggests something odd, checking Kakao takes ten seconds.
 
-![A Seoul subway station exit canopy on a city sidewalk at golden hour, people walking up the stairs out of the station](/assets/images/guides/kakaomap-naver-map-english/02.webp "Knowing your exit number before you leave the station saves a ten-minute walk — most Seoul directions online are written by exit.")
+![A Seoul subway station exit canopy on a city sidewalk on an overcast afternoon, people walking up the stairs out of the station](/assets/images/guides/kakaomap-naver-map-english/02.webp "Knowing your exit number before you leave the station saves a ten-minute walk — most Seoul directions online are written by exit.")
 
 ## Five habits that make Korean maps easier
 

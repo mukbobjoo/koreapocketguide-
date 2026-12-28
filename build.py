@@ -57,11 +57,11 @@ AUTHOR = {
 
 HERO_IMAGE = "/assets/images/site/hero-seoul.webp"
 HERO_IMAGE_ALT = (
-    "A quiet hanok-lined street in Seoul at golden hour, cafes and autumn trees along the lane, "
-    "with Namsan Tower rising in the distance"
+    "A quiet hanok-lined lane in Seoul on an overcast autumn afternoon, with Namsan Tower "
+    "rising in the distance"
 )
 HERO_CAPTION = (
-    "Golden hour on a hanok-lined lane in Seoul, with Namsan Tower rising behind the rooftops."
+    "An overcast autumn afternoon on a hanok-lined lane in Seoul, with Namsan Tower rising behind the rooftops."
 )
 
 CATEGORIES = [
@@ -74,7 +74,7 @@ CATEGORIES = [
             "and how to navigate with Naver Map and KakaoMap in English."
         ),
         "image": "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp",
-        "image_alt": "An airport express train waiting at a sunlit platform at Incheon Airport",
+        "image_alt": "An airport express train waiting at the platform at Incheon Airport",
     },
     {
         "slug": "money-tax",
@@ -96,7 +96,7 @@ CATEGORIES = [
             "should install before boarding the plane."
         ),
         "image": "/assets/images/guides/kakaomap-naver-map-english/cover.webp",
-        "image_alt": "A traveler checking a map on her phone on a sunny Seoul street corner",
+        "image_alt": "A traveler checking a map on her phone on a busy Seoul street corner",
     },
     {
         "slug": "daily-life-culture",
@@ -1065,7 +1065,7 @@ def build_home(posts):
             "kind": "boxed",
             "href": "/guides/kakaomap-naver-map-english/",
             "image": "/assets/images/guides/kakaomap-naver-map-english/cover.webp",
-            "alt": "A traveler checking a map on her phone on a sunny Seoul street corner",
+            "alt": "A traveler checking a map on her phone on a busy Seoul street corner",
             "pills": [("APPS & MAPS", "pill--sky")],
             "title": "KakaoMap & Naver Map in English",
         },
