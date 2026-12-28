@@ -121,6 +121,19 @@ HEAD_ADSENSE_SLOT = (
     f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>'
 )
 ADS_TXT = f"google.com, pub-3132612903788948, DIRECT, f08c47fec0942fa0\n"
+
+# Travelpayouts Drive (account: kodrenaline@gmail.com via Google, partner ID 627177).
+# Manual install snippet from app.travelpayouts.com onboarding: confirms site
+# ownership and lets Drive place Travelpayouts affiliate offers on the site.
+TRAVELPAYOUTS_DRIVE_SLOT = """<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldtp.cc/NjI3MTc3.js?t=627177';
+      document.head.appendChild(script);
+  })();
+</script>"""
 IN_ARTICLE_ADSENSE_SLOT = (
     "<!-- ADSENSE_IN_ARTICLE_SLOT: replace this comment with an AdSense responsive display unit after approval. -->"
 )
@@ -671,6 +684,7 @@ def page_shell(
 <link rel="stylesheet" href="/assets/styles.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])} RSS" href="/rss.xml">
 {HEAD_ADSENSE_SLOT}
+{TRAVELPAYOUTS_DRIVE_SLOT}
 {ld}
 </head>
 <body class="{body_class}">
