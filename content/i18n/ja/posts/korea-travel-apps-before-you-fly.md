@@ -7,8 +7,8 @@ category: apps-connectivity
 slug: korea-travel-apps-before-you-fly
 keywords: "韓国 旅行 アプリ, 韓国の電話番号なしで使えるアプリ, Naver Map パスポート認証, Kakao T 海外番号, k.ride タクシーアプリ, CatchTable Global, Papago オフライン, KORAIL+, Subway Korea, 韓国 eSIM SMS"
 cover: /assets/images/guides/korea-travel-apps-before-you-fly/cover.webp
-cover_alt: "仁川空港の到着ロビーでダウンジャケットを着て、心配そうな表情でスマホを見下ろす旅行者"
-cover_caption: "仁川空港の到着ロビー。自分の電話番号がオフになっていて、タクシーアプリがSMSコードを求めていると気づく瞬間。"
+cover_alt: "仁川空港第2ターミナルで出発案内板を確認する旅行者たち"
+cover_caption: "仁川空港第2ターミナルの出発ロビー。アプリは空港に着いてからではなく、飛ぶ前に設定しておきましょう。"
 ---
 
 毎年12月、私のKakaoTalkには同じメッセージが届きます。友達の友達が来月ソウルに来るので、どのアプリを入れればいいか知りたいというものです。先週は従兄弟からでした。「金曜の夜に仁川に着くんだけど、このアプリ全部本当に必要？Naver Mapだけでいい？」
@@ -83,7 +83,7 @@ k.rideは韓国観光公社が紹介している外国人に優しいタクシ�
 
 普段からUberを使っているなら、既存のアカウントが設定を変えずに韓国でも使え、**対面支払い** も選べます。SMSコードがどうしても届かないとき、Uberは車を確保するいちばんストレスの少ない方法です。
 
-![夕暮れの横断歩道で止まったオレンジ色のソウルのタクシーと銀色のタクシーに、リュックを背負った旅行者が手を挙げている](/assets/images/guides/korea-travel-apps-before-you-fly/02.webp "ブルーアワーのソウルのタクシー。オレンジ色の車をよく見かけますが、どれも車内でカードかT-moneyが使えます。")
+![夜の明洞近く、南大門路を走るオレンジ色のタクシー](/assets/images/guides/korea-travel-apps-before-you-fly/02.webp "夜のソウルのタクシー。オレンジ色の車はよく見かけ、車内でカードかT-moneyが使えます。")
 
 ## 5. CatchTable Global：010番号なしで席を予約
 

@@ -48,7 +48,7 @@ VISITKOREA says most businesses accept cards "even for small purchases." The exc
 - **Street food and small stalls.** Tteokbokki, hotteok and bindaetteok from a cart are often cash-only, as are street tent bars.
 - **Small notes matter.** Keep ₩1,000 and ₩10,000 bills handy; stalls may not have change for a ₩50,000 note. Korean banknotes come in ₩1,000, ₩5,000, ₩10,000 and ₩50,000, coins in ₩10, ₩50, ₩100 and ₩500.
 
-![A traditional Korean market stall at dusk with trays of golden street food and a vendor's hands taking a banknote from a customer](/assets/images/guides/paying-in-south-korea-foreigner/01.webp "At a market stall, cash still talks — keep a few small notes in your pocket.")
+![A vendor preparing food at Gwangjang Market, Seoul](/assets/images/guides/paying-in-south-korea-foreigner/01.webp "At a market stall, cash still talks — keep a few small notes in your pocket.")
 
 ## ATMs that take foreign cards
 

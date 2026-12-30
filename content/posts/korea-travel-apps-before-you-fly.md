@@ -7,8 +7,8 @@ category: apps-connectivity
 slug: korea-travel-apps-before-you-fly
 keywords: "Korea travel apps, Korea apps without Korean number, Naver Map passport verification, Kakao T foreign number, k.ride taxi app, CatchTable Global, Papago offline, KORAIL+, Subway Korea, Korea eSIM SMS"
 cover: /assets/images/guides/korea-travel-apps-before-you-fly/cover.webp
-cover_alt: "A traveler in a puffy winter coat standing in Incheon Airport arrivals hall, looking down at her phone with a worried expression"
-cover_caption: "Incheon Airport arrivals hall — the moment most visitors realise their home number is off and the taxi app is asking for a text code."
+cover_alt: "Travelers checking the departure board at Incheon Airport Terminal 2"
+cover_caption: "Departures at Incheon Airport Terminal 2. Set up your apps before you fly, not at the airport."
 ---
 
 Every December, the same message lands in my KakaoTalk. A friend of a friend is coming to Seoul next month and wants to know which apps to install. Last week it was my cousin: "I land at Incheon on Friday night — do I actually need all these apps, or just Naver Map?"
@@ -83,7 +83,7 @@ k.ride is the visitor-friendly taxi app promoted by the Korea Tourism Organizati
 
 If you use Uber at home, your existing account works in Korea with no setting changes, and **in-person payment** is available. When an SMS code just will not arrive, Uber is the least stressful way to get a car.
 
-![An orange Seoul taxi and a silver taxi stopped at a crosswalk at dusk while a traveler with a backpack hails them](/assets/images/guides/korea-travel-apps-before-you-fly/02.webp "Seoul taxis at blue hour — the orange cabs are the ones you'll see most, and every one of them takes cards or T-money in the car.")
+![Orange taxis in night traffic on Namdaemun-ro near Myeongdong, Seoul](/assets/images/guides/korea-travel-apps-before-you-fly/02.webp "Seoul taxis at night. The orange cabs are a common sight, and they take cards or T-money in the car.")
 
 ## 5. CatchTable Global — book tables without a 010 number
 

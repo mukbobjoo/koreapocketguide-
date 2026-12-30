@@ -75,7 +75,7 @@ Do this at home on Wi-Fi, not on airport or roaming data. The offline pack is ab
 
 One check on the phone itself: offline text and voice translation need **4GB of RAM or more** on both iPhone and Android. On Android, offline *voice* adds the Android 14+ and voice-pack requirements on top. If your phone is older than that, plan on data instead.
 
-![A market vendor at a steaming food stall talking with a traveler who is pointing at the trays of food](/assets/images/guides/papago-translation-app-korea/02.webp "Market stalls move fast and loud — push-to-talk beats tapping the mic.")
+![A food stall with a Korean menu board at Gwangjang Market, Seoul, 2022](/assets/images/guides/papago-translation-app-korea/02.webp "Market stalls move fast and loud — push-to-talk beats tapping the mic.")
 
 ## The part nobody mentions: Papago needs data to be useful
 

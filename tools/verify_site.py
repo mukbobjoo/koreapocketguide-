@@ -10,6 +10,7 @@ affiliate rel attributes and the multilingual sitemap.
 Run after `python3 build.py --clean`:
     python3 tools/verify_site.py
 """
+import hashlib
 import json
 import re
 import sys
@@ -303,6 +304,42 @@ def main():
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{home.relative_to(PUB)}: bad search index JSON: {e}")
 
+    # credited photos (batch-1 Wikimedia Commons replacements): every figure that
+    # shows one carries the author + license link + source link + modification note,
+    # the homepage hero has its own credit line, and the HTML references the new
+    # file by its content-hash ?v= so the CDN cache is bypassed.
+    credited = [
+        "/assets/images/site/hero-seoul.webp",
+        "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/01.webp",
+        "/assets/images/guides/kakaomap-naver-map-english/cover.webp",
+        "/assets/images/guides/korea-travel-apps-before-you-fly/cover.webp",
+        "/assets/images/guides/korea-travel-apps-before-you-fly/02.webp",
+        "/assets/images/guides/korean-convenience-store-guide/cover.webp",
+        "/assets/images/guides/korean-convenience-store-guide/03.webp",
+        "/assets/images/guides/papago-translation-app-korea/02.webp",
+        "/assets/images/guides/paying-in-south-korea-foreigner/01.webp",
+    ]
+    for f in html_files:
+        s = f.read_text(encoding="utf-8")
+        rel = f.relative_to(PUB)
+        for fig in re.findall(r"<figure\b.*?</figure>", s, re.S):
+            if any(path + "?v=" in fig for path in credited):
+                if 'class="photo-credit"' not in fig:
+                    errors.append(f"{rel}: credited photo figure without photo-credit line")
+                if "creativecommons.org" not in fig or "commons.wikimedia.org" not in fig:
+                    errors.append(f"{rel}: photo credit missing license or source link")
+        if rel.as_posix() in ("index.html", "es/index.html", "ja/index.html"):
+            if 'class="hero-credit"' not in s or "hero-seoul.webp" not in s:
+                errors.append(f"{rel}: missing homepage hero photo credit")
+    for path in credited:
+        fp = PUB / "assets" / path[len("/assets/"):]
+        if not fp.exists():
+            errors.append(f"missing credited image {path}")
+            continue
+        h = hashlib.sha256(fp.read_bytes()).hexdigest()[:8]
+        if f"{path}?v={h}" not in all_html:
+            errors.append(f"{path}: HTML does not reference current content hash ?v={h}")
+
     # CSS hooks
     css = (PUB / "assets/styles.css").read_text(encoding="utf-8")
     for cls in [
@@ -310,6 +347,7 @@ def main():
         ".cta-btn--ghost", ".cta-note", ".pick-grid", ".pick-card", ".pick-name", ".pick-desc",
         ".pick-link", ".affiliate-disclosure-line", ".author-box", ".callout", ".table-wrap",
         ".checklist", ".prose-figure", ".chip", ".lang-switch",
+        ".photo-credit", ".hero-credit-row", ".hero-credit",
     ]:
         if cls not in css:
             errors.append(f"styles.css missing {cls}")

@@ -7,8 +7,8 @@ category: daily-life-culture
 slug: korean-convenience-store-guide
 keywords: "Korean convenience store, CU GS25 7-Eleven guide, Korea convenience store food, T-money top up, Korea travel tips"
 cover: /assets/images/guides/korean-convenience-store-guide/cover.webp
-cover_alt: "Shelves packed with colorful snacks, drinks and instant ramyeon inside a Korean convenience store"
-cover_caption: "The aisle I walk down almost every evening — a Korean convenience store is a kitchen, a post office and a corner shop all at once."
+cover_alt: "A GS25 convenience store lit up at night in Wonju, South Korea"
+cover_caption: "A Korean convenience store is a kitchen, a post office and a corner shop all at once. (GS25 in Wonju)"
 ---
 
 It's 11 p.m. on a Tuesday, I've just got home with a sleeping baby, the fridge is empty and every restaurant kitchen in the neighborhood is closing. Where do I go? The same place nearly every Seoul local goes: the fluorescent-lit convenience store two minutes from our front door. It's where locals grab breakfast, top up a transit card, heat a late-night dinner, take out a few hundred thousand won, send a parcel and pick up a district trash bag — often all under one roof.
@@ -108,7 +108,7 @@ At night, some branches switch to an unstaffed hybrid model: the lights stay on 
 
 Alcohol sales require proof that you are 19 or older. Your passport is the safest ID to carry. Drinking outdoors is legal and common, but drinking on public transport is not.
 
-![The glowing exterior of a small neighborhood convenience store on a quiet Seoul street after dark, warm light spilling onto the pavement](/assets/images/guides/korean-convenience-store-guide/03.webp "A neighborhood store glowing on a quiet street after dark — if the door won't open for you after 10 p.m., the next lit-up one is rarely far.")
+![A corner GS25 convenience store lit up at night in Wonju, South Korea](/assets/images/guides/korean-convenience-store-guide/03.webp "A neighborhood store glowing on a quiet street after dark — if the door won't open for you after 10 p.m., the next lit-up one is rarely far.")
 
 ## Useful phrases for the counter
 

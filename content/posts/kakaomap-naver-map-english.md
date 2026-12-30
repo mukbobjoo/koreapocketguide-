@@ -7,8 +7,8 @@ category: apps-connectivity
 slug: kakaomap-naver-map-english
 keywords: "KakaoMap English, Naver Map English, Google Maps Korea, Korea map apps, Seoul navigation"
 cover: /assets/images/guides/kakaomap-naver-map-english/cover.webp
-cover_alt: "A traveler checking a map on her phone on a busy Seoul street corner"
-cover_caption: "That exact moment on a Seoul corner: Google Maps draws the dotted line, then quietly stops guiding you."
+cover_alt: "Street-name sign for Bukchon-ro 11da-gil in Korean, English, Chinese and Japanese"
+cover_caption: "Seoul street signs carry romanised names, handy when you search a map app."
 ---
 
 I still remember the first time a visiting friend called me from a corner in Hongdae, slightly defeated. She had opened Google Maps, typed in the restaurant, and got a dotted walk from the station that ended at the mouth of an alley and went no further. "Why won't it just tell me where to go?" she asked. It had nothing to do with her phone. Anyone who lands in Seoul and opens Google Maps hits the same wall: walking routes show as "outside our coverage area." In December 2026, Google Maps still does not offer turn-by-turn walking or driving directions in South Korea. Two homegrown apps do, and both speak English.

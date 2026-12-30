@@ -30,7 +30,7 @@ Las cifras del AREX son tarifas y horarios oficiales comprobados en diciembre de
 
 El AREX Express (직통열차) va sin paradas del Aeropuerto de Incheon a la Estación de Seúl con **asientos reservados** y Wi-Fi gratis. Tarda **43 minutos desde la Terminal 1** y **51 minutos desde la Terminal 2**, 16 y 15 minutos menos que el tren con paradas. Después de un vuelo largo, ese asiento reservado es lo que más agradezco: dejas la mochila, te sientas y nadie te pide que te muevas.
 
-![Filas de asientos reservados dentro del tren exprés AREX del aeropuerto con luz suave entrando por las ventanas](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/01.webp "Asientos reservados en el AREX Express: la forma más tranquila de entrar en la ciudad si acabas de volar once horas.")
+![Asientos dentro de un tren de Airport Railroad (AREX), fotografiado en 2015](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/01.webp "Asientos dentro de un tren de Airport Railroad (AREX), fotografiado en 2015.")
 
 - **Tarifa:** ₩13,000 para adultos desde cualquier terminal. En realidad es una tarifa con descuento: la tarifa estándar publicada del AREX es de ₩18,500 desde la T1 y ₩19,100 desde la T2, así que confirma el precio que aparece para tu salida antes de pagar. Los niños de 6 a 12 años pagan ₩9,500.
 - **Cómo comprar:** compra un **billete con código QR antes de embarcar**, en el mostrador del Express en el B1 del Centro de Transporte de cualquiera de las terminales, o en la app del AREX Express. Luego escanea el código QR en el torniquete. No puedes subir al Express pasando T-money.

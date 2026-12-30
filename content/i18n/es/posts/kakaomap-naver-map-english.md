@@ -7,8 +7,8 @@ category: apps-connectivity
 slug: kakaomap-naver-map-english
 keywords: "KakaoMap en inglés, Naver Map en inglés, Google Maps Corea, apps de mapas Corea, navegación Seúl"
 cover: /assets/images/guides/kakaomap-naver-map-english/cover.webp
-cover_alt: "Una viajera consultando un mapa en su móvil en una concurrida esquina de Seúl"
-cover_caption: "Ese momento exacto en una esquina de Seúl: Google Maps dibuja la línea punteada y luego deja de guiarte en silencio."
+cover_alt: "Placa con el nombre de la calle Bukchon-ro 11da-gil en coreano, inglés, chino y japonés"
+cover_caption: "Las placas de calle de Seúl llevan el nombre romanizado, muy útil cuando buscas en una app de mapas."
 ---
 
 Todavía me acuerdo de la primera vez que una amiga de visita me llamó desde una esquina de Hongdae, un poco derrotada. Había abierto Google Maps, había escrito el nombre del restaurante y le había salido una caminata punteada desde la estación que terminaba en la boca de un callejón y no seguía más allá. «¿Por qué no me dice simplemente por dónde ir?», preguntó. No tenía nada que ver con su teléfono. Cualquiera que aterrice en Seúl y abra Google Maps se topa con el mismo muro: las rutas a pie aparecen como «fuera de nuestra zona de cobertura». En diciembre de 2026, Google Maps sigue sin ofrecer indicaciones paso a paso para caminar o conducir en Corea del Sur. Hay dos apps locales que sí lo hacen, y ambas hablan inglés.

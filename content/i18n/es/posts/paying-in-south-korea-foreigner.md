@@ -48,7 +48,7 @@ VISITKOREA dice que la mayoría de los comercios aceptan tarjetas «incluso para
 - **Comida callejera y puestos pequeños.** El tteokbokki, el hotteok y el bindaetteok de un carrito suelen ser solo en efectivo, igual que los puestos de tienda con toldo.
 - **Los billetes pequeños importan.** Lleva a mano billetes de ₩1,000 y ₩10,000; los puestos pueden no tener cambio para un billete de ₩50,000. Los billetes coreanos son de ₩1,000, ₩5,000, ₩10,000 y ₩50,000, y las monedas de ₩10, ₩50, ₩100 y ₩500.
 
-![Un puesto de mercado tradicional coreano al atardecer con bandejas de comida callejera dorada y las manos de un vendedor recibiendo un billete de un cliente](/assets/images/guides/paying-in-south-korea-foreigner/01.webp "En un puesto de mercado, el efectivo todavía manda: lleva unos cuantos billetes pequeños en el bolsillo.")
+![Una vendedora preparando comida en el Mercado de Gwangjang, Seúl](/assets/images/guides/paying-in-south-korea-foreigner/01.webp "En un puesto de mercado, el efectivo todavía manda: lleva unos cuantos billetes pequeños en el bolsillo.")
 
 ## Cajeros que aceptan tarjetas extranjeras
 

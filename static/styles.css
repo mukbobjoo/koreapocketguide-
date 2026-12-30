@@ -923,6 +923,28 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
   border-left: 2px solid var(--sky);
 }
 
+/* Wikimedia Commons photo credit line (batch-1 real photos, 2026-12-31) */
+.photo-credit {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--muted-2);
+}
+.photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.photo-credit a:hover { color: var(--sky-dark); }
+.hero-credit-row { display: flex; justify-content: flex-end; margin-top: 10px; }
+.hero-credit {
+  margin: 0;
+  max-width: 720px;
+  text-align: right;
+  font-size: 0.68rem;
+  line-height: 1.4;
+  color: var(--muted-2);
+}
+.hero-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.hero-credit a:hover { color: var(--sky-dark); }
+
 .article-grid {
   display: grid;
   grid-template-columns: minmax(0, var(--measure)) 230px;

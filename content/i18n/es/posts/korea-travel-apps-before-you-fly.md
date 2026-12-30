@@ -7,8 +7,8 @@ category: apps-connectivity
 slug: korea-travel-apps-before-you-fly
 keywords: "apps de viaje Corea, apps para Corea sin número coreano, verificación pasaporte Naver Map, Kakao T número extranjero, app taxi k.ride, CatchTable Global, Papago sin conexión, KORAIL+, Subway Korea, SMS eSIM Corea"
 cover: /assets/images/guides/korea-travel-apps-before-you-fly/cover.webp
-cover_alt: "Una viajera con abrigo acolchado de invierno en la sala de llegadas del Aeropuerto de Incheon, mirando su móvil con expresión preocupada"
-cover_caption: "Sala de llegadas del Aeropuerto de Incheon: el momento en que la mayoría de los visitantes se da cuenta de que su número de casa está apagado y la app de taxi pide un código por SMS."
+cover_alt: "Viajeros consultando el panel de salidas en la Terminal 2 del Aeropuerto de Incheon"
+cover_caption: "Salidas en la Terminal 2 del Aeropuerto de Incheon. Configura tus apps antes de volar, no en el aeropuerto."
 ---
 
 Cada diciembre me llega el mismo mensaje a KakaoTalk. Un amigo de un amigo viene a Seúl el mes que viene y quiere saber qué apps instalar. La semana pasada fue mi primo: «Aterrizo en Incheon el viernes por la noche. ¿De verdad necesito todas estas apps o solo Naver Map?».
@@ -83,7 +83,7 @@ k.ride es la app de taxis orientada a visitantes promovida por la Organización 
 
 Si usas Uber en casa, tu cuenta existente funciona en Corea sin cambiar ningún ajuste, y el **pago en persona** está disponible. Cuando un código SMS simplemente no llega, Uber es la forma menos estresante de conseguir un coche.
 
-![Un taxi naranja y un taxi plateado de Seúl detenidos en un paso de cebra al atardecer mientras una viajera con mochila les hace señas](/assets/images/guides/korea-travel-apps-before-you-fly/02.webp "Taxis de Seúl en la hora azul: los naranjas son los que más verás, y todos aceptan tarjeta o T-money en el coche.")
+![Taxis naranjas en el tráfico nocturno de Namdaemun-ro, cerca de Myeongdong, Seúl](/assets/images/guides/korea-travel-apps-before-you-fly/02.webp "Taxis de Seúl de noche. Los naranjas son habituales y aceptan tarjeta o T-money dentro del coche.")
 
 ## 5. CatchTable Global: reserva mesas sin número 010
 

@@ -57,12 +57,82 @@ AUTHOR = {
 
 HERO_IMAGE = "/assets/images/site/hero-seoul.webp"
 HERO_IMAGE_ALT = (
-    "A quiet hanok-lined lane in Seoul on an overcast autumn afternoon, with Namsan Tower "
-    "rising in the distance"
+    "Hanok houses along Bukchon-ro 11-gil in Seoul in early-morning light"
 )
 HERO_CAPTION = (
-    "An overcast autumn afternoon on a hanok-lined lane in Seoul, with Namsan Tower rising behind the rooftops."
+    "Early-morning light on Bukchon-ro 11-gil, a hanok-lined lane in Seoul."
 )
+
+# Photo credits for the Wikimedia Commons photographs that replaced AI images
+# in batch 1 (2026-12-31, Codex-reviewed #51/#52). Keys are the site image paths
+# used in Markdown / front matter / build.py. Each renders as:
+#   Photo: <author>, <license link>, <modification notes> · <source link>
+# BY-SA adaptations carry the same licence as the original.
+PHOTO_CREDITS = {
+    "/assets/images/site/hero-seoul.webp": {
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_sunrise_in_Bukchon_Hanok_Village_Seoul.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/01.webp": {
+        "author": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Wongwt_%E9%A6%96%E7%88%BE%E6%A9%9F%E5%A0%B4%E5%BF%AB%E9%90%B5_(16508689563).jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/kakaomap-naver-map-english/cover.webp": {
+        "author": "Bgag",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_07.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/korea-travel-apps-before-you-fly/cover.webp": {
+        "author": "Narubaru7",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%ADT2_%EC%B2%B4%ED%81%AC%EC%9D%B8F_2024.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/korea-travel-apps-before-you-fly/02.webp": {
+        "author": "Tristan Surtel",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Namdaemun-ro_and_Aloft_Seoul_Myeongdong_by_night.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/korean-convenience-store-guide/cover.webp": {
+        "author": "Choi Kwang-mo",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:2020-07-06_things_places_in_south_korea_IMG_2734.jpg",
+        "notes": ["cropped", "plate"],
+    },
+    "/assets/images/guides/korean-convenience-store-guide/03.webp": {
+        "author": "Choi Kwang-mo",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:20200710_023814_things_places_in_south_korea_IMG_3177.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/papago-translation-app-korea/02.webp": {
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/paying-in-south-korea-foreigner/01.webp": {
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_4.jpg",
+        "notes": ["cropped"],
+    },
+}
 
 CATEGORIES = [
     {
@@ -96,7 +166,7 @@ CATEGORIES = [
             "should install before boarding the plane."
         ),
         "image": "/assets/images/guides/kakaomap-naver-map-english/cover.webp",
-        "image_alt": "A traveler checking a map on her phone on a busy Seoul street corner",
+        "image_alt": "Street-name sign for Bukchon-ro 11da-gil in Korean, English, Chinese and Japanese",
     },
     {
         "slug": "daily-life-culture",
@@ -107,7 +177,7 @@ CATEGORIES = [
             "small social rules and the habits locals don't even notice anymore."
         ),
         "image": "/assets/images/guides/korean-convenience-store-guide/cover.webp",
-        "image_alt": "Shelves of snacks and instant ramyeon inside a Korean convenience store",
+        "image_alt": "A GS25 convenience store lit up at night in Wonju, South Korea",
     },
 ]
 CAT_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
@@ -154,13 +224,13 @@ CAT_I18N = {
             "name": "Apps y conectividad",
             "blurb": "Kakao, Naver, mapas, taxis, SIM y las apps que vale la pena instalar antes de aterrizar.",
             "desc": "Las apps que hacen que Corea funcione, empezando por las dos apps de mapas que todo visitante deber\u00eda instalar antes de subir al avi\u00f3n.",
-            "image_alt": "Una viajera consultando un mapa en su m\u00f3vil en una concurrida esquina de Se\u00fal",
+            "image_alt": "Placa con el nombre de la calle Bukchon-ro 11da-gil en coreano, ingl\u00e9s, chino y japon\u00e9s",
         },
         "daily-life-culture": {
             "name": "Vida diaria y cultura",
             "blurb": "Tiendas de conveniencia, cafeter\u00edas, etiqueta y h\u00e1bitos cotidianos que hacen que Corea tenga sentido.",
             "desc": "La vida cotidiana en Corea, explicada para reci\u00e9n llegados: tiendas de conveniencia, comida, peque\u00f1as normas sociales y h\u00e1bitos que los locales ya ni notan.",
-            "image_alt": "Estantes llenos de aperitivos, bebidas y ramyeon instant\u00e1neo dentro de una tienda de conveniencia coreana",
+            "image_alt": "Una tienda de conveniencia GS25 iluminada de noche en Wonju, Corea del Sur",
         },
     },
     "ja": {
@@ -180,13 +250,13 @@ CAT_I18N = {
             "name": "\u30a2\u30d7\u30ea\u30fb\u901a\u4fe1",
             "blurb": "Kakao\u3001Naver\u3001\u5730\u56f3\u3001\u30bf\u30af\u30b7\u30fc\u3001SIM\u2014\u2014\u642d\u4e57\u524d\u306b\u30a4\u30f3\u30b9\u30c8\u30fc\u30eb\u3057\u3066\u304a\u304d\u305f\u3044\u30a2\u30d7\u30ea\u3002",
             "desc": "\u97d3\u56fd\u3092\u30b9\u30e0\u30fc\u30ba\u306b\u3059\u308b\u30a2\u30d7\u30ea\u305f\u3061\u3002\u307e\u305a\u306f\u642d\u4e57\u524d\u306b\u5fc5\u305a\u5165\u308c\u3066\u304a\u304d\u305f\u3044 2\u3064\u306e\u5730\u56f3\u30a2\u30d7\u30ea\u304b\u3089\u3002",
-            "image_alt": "ソウルの賑やかな街角でスマホの地図を確認する旅行者",
+            "image_alt": "韓国語・英語・中国語・日本語で書かれた北村路11ダギルの道路名表示板",
         },
         "daily-life-culture": {
             "name": "\u65e5\u5e38\u30fb\u6587\u5316",
             "blurb": "\u30b3\u30f3\u30d3\u30cb\u3001\u30ab\u30d5\u30a7\u3001\u30de\u30ca\u30fc\u3001\u305d\u3057\u3066\u97d3\u56fd\u3092\u7406\u89e3\u3059\u308b\u305f\u3081\u306e\u65e5\u3005\u306e\u7fd2\u6163\u3002",
             "desc": "\u97d3\u56fd\u306e\u65e5\u5e38\u751f\u6d3b\u3092\u65b0\u751f\u6d3b\u8005\u5411\u3051\u306b\u89e3\u8aac\uff1a\u30b3\u30f3\u30d3\u30cb\u3001\u98df\u3079\u7269\u3001\u3061\u3087\u3063\u3068\u3057\u305f\u30de\u30ca\u30fc\u3001\u5730\u5143\u306e\u4eba\u304c\u5f53\u305f\u308a\u524d\u306b\u3057\u3066\u3044\u308b\u7fd2\u6163\u3002",
-            "image_alt": "\u97d3\u56fd\u306e\u30b3\u30f3\u30d3\u30cb\u5e97\u5185\u306b\u4e26\u3076\u30ab\u30e9\u30d5\u30eb\u306a\u304a\u83d3\u5b50\u3001\u98f2\u307f\u7269\u3001\u30a4\u30f3\u30b9\u30bf\u30f3\u30c8\u30e9\u30fc\u30e1\u30f3\u306e\u68da",
+            "image_alt": "夜に明るく灯る韓国・原州（ウォンジュ）のGS25コンビニ",
         },
     },
 }
@@ -284,9 +354,12 @@ UI = {
         "why3_text": "I do not take payment to recommend a card, app or shop. When I compare options, I say who each one suits.",
         "hero_alt": HERO_IMAGE_ALT,
         "hero_caption": HERO_CAPTION,
-        "tile_kakao_alt": "A traveler checking a map on her phone on a busy Seoul street corner",
+        "credit_photo": "Photo:",
+        "credit_notes": {"cropped": "cropped and resized", "plate": "licence plate blurred"},
+        "credit_source": "Wikimedia Commons",
+        "tile_kakao_alt": "Street-name sign for Bukchon-ro 11da-gil in Korean, English, Chinese and Japanese",
         "tile_tmoney_alt": "A hand tapping a transit card on a Seoul subway turnstile reader",
-        "tile_daily_alt": "Shelves packed with colorful snacks, drinks and instant ramyeon inside a Korean convenience store",
+        "tile_daily_alt": "A GS25 convenience store lit up at night in Wonju, South Korea",
         "hero_tags": [
             ("Airport to Seoul", "/guides/incheon-airport-to-seoul-arex-vs-bus/"),
             ("T-money vs Climate Card", "/guides/tmoney-vs-climate-card/"),
@@ -366,11 +439,14 @@ UI = {
         "why2_text": "Consejos pr\u00e1cticos y de primera mano &mdash; no una lista reescrita a partir de un comunicado de prensa.",
         "why3_title": "Sin recomendaciones pagadas",
         "why3_text": "No cobro por recomendar una tarjeta, app o tienda. Cuando comparo opciones, digo a qui\u00e9n le conviene cada una.",
-        "hero_alt": "Un tranquilo callej\u00f3n con casas hanok en Se\u00fal en una tarde oto\u00f1al nublada, con la Torre Namsan al fondo",
-        "hero_caption": "Una tarde oto\u00f1al nublada en un callej\u00f3n de hanok en Se\u00fal, con la Torre Namsan asomando tras los tejados.",
-        "tile_kakao_alt": "Una viajera consultando un mapa en su m\u00f3vil en una concurrida esquina de Se\u00fal",
+        "hero_alt": "Casas hanok a lo largo de Bukchon-ro 11-gil en Se\u00fal con la luz de primera hora de la ma\u00f1ana",
+        "hero_caption": "Luz de primera hora de la ma\u00f1ana en Bukchon-ro 11-gil, un callej\u00f3n de hanok en Se\u00fal.",
+        "credit_photo": "Foto:",
+        "credit_notes": {"cropped": "recortada y redimensionada", "plate": "matr\u00edcula difuminada"},
+        "credit_source": "Wikimedia Commons",
+        "tile_kakao_alt": "Placa con el nombre de la calle Bukchon-ro 11da-gil en coreano, ingl\u00e9s, chino y japon\u00e9s",
         "tile_tmoney_alt": "Una mano pasando una tarjeta de transporte por un lector de torniquete del metro de Se\u00fal",
-        "tile_daily_alt": "Estantes llenos de aperitivos, bebidas y ramyeon instant\u00e1neo dentro de una tienda de conveniencia coreana",
+        "tile_daily_alt": "Una tienda de conveniencia GS25 iluminada de noche en Wonju, Corea del Sur",
         "hero_tags": [
             ("Aeropuerto a Se\u00fal", "/guides/incheon-airport-to-seoul-arex-vs-bus/"),
             ("T-money o Climate Card", "/guides/tmoney-vs-climate-card/"),
@@ -450,11 +526,14 @@ UI = {
         "why2_text": "\u30d7\u30ec\u30b9\u30ea\u30ea\u30fc\u30b9\u3092\u66f8\u304d\u76f4\u3057\u305f\u307e\u3068\u3081\u8a18\u4e8b\u3067\u306f\u306a\u304f\u3001\u73fe\u5730\u3067\u5b9f\u969b\u306b\u5f79\u7acb\u3064\u30a2\u30c9\u30d0\u30a4\u30b9\u3002",
         "why3_title": "\u30b9\u30dd\u30f3\u30b5\u30fc\u67a0\u306f\u3042\u308a\u307e\u305b\u3093",
         "why3_text": "\u30ab\u30fc\u30c9\u3084\u30a2\u30d7\u30ea\u3001\u304a\u5e97\u3092\u7d39\u4ecb\u3059\u308b\u5bfe\u4fa1\u306f\u53d7\u3051\u53d6\u308a\u307e\u305b\u3093\u3002\u6bd4\u8f03\u3059\u308b\u3068\u304d\u306f\u3001\u305d\u308c\u305e\u308c\u8ab0\u306b\u5411\u3044\u3066\u3044\u308b\u304b\u3092\u6b63\u76f4\u306b\u66f8\u304d\u307e\u3059\u3002",
-        "hero_alt": "曇り空の秋の午後、ソウルの韓屋（ハノク）が並ぶ路地から望む南山（ナムサン）ソウルタワー",
-        "hero_caption": "秋の曇った午後、韓屋の路地の向こうに南山ソウルタワーが見える。",
-        "tile_kakao_alt": "ソウルの賑やかな街角でスマホの地図を確認する旅行者",
+        "hero_alt": "早朝の光に照らされたソウル・北村路11ギル沿いの韓屋",
+        "hero_caption": "早朝の光が差すソウルの北村路11ギル。韓屋が並ぶ路地です。",
+        "credit_photo": "写真:",
+        "credit_notes": {"cropped": "トリミング・リサイズあり", "plate": "ナンバープレート加工あり"},
+        "credit_source": "ウィキメディア・コモンズ",
+        "tile_kakao_alt": "韓国語・英語・中国語・日本語で書かれた北村路11ダギルの道路名表示板",
         "tile_tmoney_alt": "\u30bd\u30a6\u30eb\u306e\u5730\u4e0b\u9244\u6539\u672d\u306e\u8aad\u307f\u53d6\u308a\u90e8\u306b\u4ea4\u901a\u30ab\u30fc\u30c9\u3092\u304b\u3056\u3059\u624b",
-        "tile_daily_alt": "\u97d3\u56fd\u306e\u30b3\u30f3\u30d3\u30cb\u5e97\u5185\u306b\u4e26\u3076\u30ab\u30e9\u30d5\u30eb\u306a\u304a\u83d3\u5b50\u3001\u98f2\u307f\u7269\u3001\u30a4\u30f3\u30b9\u30bf\u30f3\u30c8\u30e9\u30fc\u30e1\u30f3\u306e\u68da",
+        "tile_daily_alt": "夜に明るく灯る韓国・原州（ウォンジュ）のGS25コンビニ",
         "hero_tags": [
             ("\u7a7a\u6e2f\u304b\u3089\u30bd\u30a6\u30eb\u3078", "/guides/incheon-airport-to-seoul-arex-vs-bus/"),
             ("T-money\u3068Climate Card", "/guides/tmoney-vs-climate-card/"),
@@ -678,12 +757,31 @@ def dim_attrs(src: str) -> str:
     return f' width="{size[0]}" height="{size[1]}"'
 
 
+def credit_html(src: str, lang: str = "en") -> str:
+    """Attribution line for a credited photo: author, license link, modification
+    note and source link. Rendered inside the figure's figcaption (and under the
+    homepage hero / category banner) so it stays with the photo."""
+    c = PHOTO_CREDITS.get(src)
+    if not c:
+        return ""
+    t = UI[lang]
+    notes = [t["credit_notes"][n] for n in c.get("notes", ()) if n in t["credit_notes"]]
+    tail = ", " + ", ".join(notes) if notes else ""
+    return (
+        f'<span class="photo-credit">{esc(t["credit_photo"])} {esc(c["author"])}, '
+        f'<a href="{esc(c["license_url"])}" target="_blank" rel="noopener license">{esc(c["license"])}</a>'
+        f'{esc(tail)} &middot; '
+        f'<a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(t["credit_source"])}</a></span>'
+    )
+
+
 def figure_html(alt: str, src: str, caption: str = "", *, css_class: str = "prose-figure",
-                loading: str = "lazy", fetchpriority: str = "") -> str:
+                loading: str = "lazy", fetchpriority: str = "", lang: str = "en") -> str:
     cap = caption or alt
     alt_attr = alt or cap
     extra = f' fetchpriority="{fetchpriority}"' if fetchpriority else ""
-    figcap = f'<figcaption>{inline(cap)}</figcaption>' if cap else ""
+    credit = credit_html(src, lang)
+    figcap = f'<figcaption>{inline(cap)}{credit}</figcaption>' if (cap or credit) else ""
     return (
         f'<figure class="{css_class}">'
         f'<img src="{esc(img_url(src))}" alt="{esc(alt_attr)}"{dim_attrs(src)} loading="{loading}" decoding="async"{extra}>'
@@ -839,7 +937,7 @@ def parse_list(lines, i):
     return f"<{tag}>{lis}</{tag}>", i
 
 
-def render_markdown(md: str):
+def render_markdown(md: str, lang: str = "en"):
     lines = md.replace("\r\n", "\n").split("\n")
     out: list[str] = []
     headings: list[tuple[int, str, str]] = []
@@ -896,7 +994,7 @@ def render_markdown(md: str):
         im = IMG_RE.match(stripped)
         if im:
             flush_para()
-            out.append(figure_html(im.group(1), im.group(2), im.group(3) or ""))
+            out.append(figure_html(im.group(1), im.group(2), im.group(3) or "", lang=lang))
             i += 1
             continue
 
@@ -1002,7 +1100,7 @@ def load_posts(lang: str = "en"):
                 if v is not None and str(v).strip():
                     src_meta[k] = v
             src_body = tbody
-        views, headings = render_markdown(src_body)
+        views, headings = render_markdown(src_body, lang=lang)
         views = localize_html(views, lang)
         plain_text = html.unescape(re.sub(r"<[^>]+>", " ", views))
         words = len(plain_text.split())
@@ -1059,7 +1157,7 @@ def load_pages(lang: str = "en"):
                 if v is not None and str(v).strip():
                     src_meta[k] = v
             src_body = tbody
-        views, headings = render_markdown(src_body)
+        views, headings = render_markdown(src_body, lang=lang)
         views = localize_html(views, lang)
         pages.append({
             "slug": slug,
@@ -1703,6 +1801,9 @@ def build_home(posts, lang="en"):
       {hero_tiles}
       </div>
     </div>
+    <div class="wrap hero-credit-row">
+      <p class="hero-credit">{credit_html(HERO_IMAGE, lang)}</p>
+    </div>
   </section>
 
   <section class="section section-featured" id="featured" aria-labelledby="featured-heading">
@@ -1724,7 +1825,7 @@ def build_home(posts, lang="en"):
     <div class="wrap home-author">
       <figure class="home-photo">
         <img src="{esc(img_url(HERO_IMAGE))}" alt="{esc(t['hero_alt'])}"{dim_attrs(HERO_IMAGE)} loading="lazy" decoding="async">
-        <figcaption>{esc(t['hero_caption'])}</figcaption>
+        <figcaption>{esc(t['hero_caption'])}{credit_html(HERO_IMAGE, lang)}</figcaption>
       </figure>
       <div class="home-author-intro">
         <p class="eyebrow">{esc(t['behind_eyebrow'])}</p>
@@ -1849,7 +1950,7 @@ def build_category(cat, posts, lang="en"):
       <div class="wrap">
         <figure class="category-banner">
           <img src="{esc(img_url(cl['image']))}" alt="{esc(cl['image_alt'])}"{dim_attrs(cl['image'])} loading="eager" decoding="async">
-          <figcaption>{esc(cl['image_alt'])}.</figcaption>
+          <figcaption>{esc(cl['image_alt'])}.{credit_html(cl['image'], lang)}</figcaption>
         </figure>
       </div>
     </header>
@@ -1937,10 +2038,11 @@ def build_post(p, posts, lang="en"):
     cover_html = ""
     if p.get("cover"):
         cover_cap = p.get("cover_caption") or p.get("cover_alt") or ""
+        cover_credit = credit_html(p["cover"], lang)
         cover_html = f"""<figure class="article-cover">
       <div class="wrap">
         <img src="{esc(img_url(p['cover']))}" alt="{esc(p['cover_alt'])}"{dim_attrs(p['cover'])} loading="eager" fetchpriority="high" decoding="async">
-        <figcaption>{inline(cover_cap)}</figcaption>
+        <figcaption>{inline(cover_cap)}{cover_credit}</figcaption>
       </div>
     </figure>"""
 

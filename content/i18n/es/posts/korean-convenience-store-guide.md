@@ -7,8 +7,8 @@ category: daily-life-culture
 slug: korean-convenience-store-guide
 keywords: "tienda de conveniencia coreana, guía CU GS25 7-Eleven, comida tienda conveniencia Corea, recargar T-money, consejos viaje Corea"
 cover: /assets/images/guides/korean-convenience-store-guide/cover.webp
-cover_alt: "Estantes llenos de aperitivos, bebidas y ramyeon instantáneo dentro de una tienda de conveniencia coreana"
-cover_caption: "El pasillo por el que paso casi cada noche: una tienda de conveniencia coreana es cocina, oficina de correos y tienda de barrio a la vez."
+cover_alt: "Una tienda de conveniencia GS25 iluminada de noche en Wonju, Corea del Sur"
+cover_caption: "Una tienda de conveniencia coreana es cocina, oficina de correos y tienda de barrio a la vez. (GS25 en Wonju)"
 ---
 
 Son las 11 de la noche de un martes, acabo de llegar a casa con el bebé dormido, la nevera está vacía y todas las cocinas de los restaurantes del barrio están cerrando. ¿A dónde voy? Al mismo sitio al que va casi todo seoulita: la tienda de conveniencia iluminada con luces fluorescentes a dos minutos de nuestra puerta. Es donde los locales desayunan, recargan la tarjeta de transporte, calientan una cena de madrugada, sacan unos cientos de miles de wones, envían un paquete y recogen una bolsa de basura del distrito, muchas veces todo bajo el mismo techo.
@@ -108,7 +108,7 @@ Por la noche, algunas sucursales pasan a un modelo híbrido sin personal: las lu
 
 La venta de alcohol exige prueba de que tienes 19 años o más. Tu pasaporte es el documento de identidad más seguro para llevar. Beber al aire libre es legal y habitual, pero beber en el transporte público no lo es.
 
-![El exterior iluminado de una pequeña tienda de conveniencia de barrio en una calle tranquila de Seúl después de anochecer, con luz cálida derramándose sobre la acera](/assets/images/guides/korean-convenience-store-guide/03.webp "Una tienda de barrio brillando en una calle tranquila al caer la noche: si la puerta no se abre después de las 22:00, la siguiente iluminada rara vez está lejos.")
+![Una tienda de conveniencia GS25 de esquina iluminada de noche en Wonju, Corea del Sur](/assets/images/guides/korean-convenience-store-guide/03.webp "Una tienda de barrio brillando en una calle tranquila al caer la noche: si la puerta no se abre después de las 22:00, la siguiente iluminada rara vez está lejos.")
 
 ## Frases útiles para el mostrador
 

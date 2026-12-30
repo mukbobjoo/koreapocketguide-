@@ -75,7 +75,7 @@ Hazlo en casa con Wi-Fi, no con datos del aeropuerto ni de roaming. El paquete s
 
 Una comprobación en el propio móvil: la traducción de texto y voz sin conexión necesita **4 GB de RAM o más**, tanto en iPhone como en Android. En Android, la voz sin conexión añade encima los requisitos de Android 14 o posterior y del paquete de voz. Si tu móvil es más antiguo, cuenta con datos.
 
-![Un vendedor de mercado en un puesto de comida humeante hablando con una viajera que señala las bandejas de comida](/assets/images/guides/papago-translation-app-korea/02.webp "En los puestos de mercado todo va rápido y con ruido: mantener pulsado para hablar gana a tocar el micrófono.")
+![Un puesto de comida con un cartel de menú en coreano en el Mercado de Gwangjang, Seúl, 2022](/assets/images/guides/papago-translation-app-korea/02.webp "En los puestos de mercado todo va rápido y con ruido: mantener pulsado para hablar gana a tocar el micrófono.")
 
 ## La parte que nadie menciona: Papago necesita datos para ser útil
 
