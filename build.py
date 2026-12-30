@@ -336,7 +336,7 @@ UI = {
         "search_empty": "Ninguna gu\u00eda coincide con \u201c{q}\u201d. Prueba con \u201caeropuerto\u201d, \u201ctarjeta\u201d o \u201cconveniencia\u201d.",
         "hero_tags_label": "Etiquetas populares:",
         "hero_grid_label": "Explorar gu\u00edas por tema",
-        "pill_seoul": "SE\u00dal \u00b7 {n} GU\u00cdAS",
+        "pill_seoul": "SE\u00daL \u00b7 {n} GU\u00cdAS",
         "pill_rec": "RECOMENDADO",
         "pill_apps": "APPS Y MAPAS",
         "pill_transit": "GU\u00cdA DE TRANSPORTE",
