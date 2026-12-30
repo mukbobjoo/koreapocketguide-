@@ -12,3 +12,9 @@
 
 /category/*
   Cache-Control: public, max-age=300, must-revalidate
+
+/es/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/ja/*
+  Cache-Control: public, max-age=300, must-revalidate

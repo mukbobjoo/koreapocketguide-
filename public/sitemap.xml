@@ -1,71 +1,411 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://koreapocketguide.com/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/category/transport-maps/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/transport-maps/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/category/transport-maps/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/transport-maps/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/category/transport-maps/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/transport-maps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/transport-maps/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/category/money-tax/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/money-tax/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/category/money-tax/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/money-tax/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/category/money-tax/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/money-tax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/money-tax/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/category/apps-connectivity/</loc>
     <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/apps-connectivity/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/category/apps-connectivity/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/apps-connectivity/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/category/apps-connectivity/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/apps-connectivity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/apps-connectivity/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/category/daily-life-culture/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/daily-life-culture/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/category/daily-life-culture/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/daily-life-culture/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/category/daily-life-culture/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/category/daily-life-culture/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/category/daily-life-culture/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/guides/papago-translation-app-korea/</loc>
     <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/papago-translation-app-korea/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/guides/papago-translation-app-korea/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/papago-translation-app-korea/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/guides/papago-translation-app-korea/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/papago-translation-app-korea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/papago-translation-app-korea/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/guides/korea-travel-apps-before-you-fly/</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/korea-travel-apps-before-you-fly/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/guides/korea-travel-apps-before-you-fly/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/korea-travel-apps-before-you-fly/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/guides/korea-travel-apps-before-you-fly/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/korea-travel-apps-before-you-fly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/korea-travel-apps-before-you-fly/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/guides/tmoney-vs-climate-card/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/tmoney-vs-climate-card/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/guides/tmoney-vs-climate-card/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/tmoney-vs-climate-card/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/guides/tmoney-vs-climate-card/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/tmoney-vs-climate-card/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/tmoney-vs-climate-card/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/guides/paying-in-south-korea-foreigner/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/guides/paying-in-south-korea-foreigner/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/paying-in-south-korea-foreigner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/paying-in-south-korea-foreigner/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/guides/korean-convenience-store-guide/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/korean-convenience-store-guide/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/guides/korean-convenience-store-guide/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/korean-convenience-store-guide/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/guides/korean-convenience-store-guide/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/korean-convenience-store-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/korean-convenience-store-guide/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/guides/kakaomap-naver-map-english/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/kakaomap-naver-map-english/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/guides/kakaomap-naver-map-english/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/kakaomap-naver-map-english/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/guides/kakaomap-naver-map-english/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/kakaomap-naver-map-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/kakaomap-naver-map-english/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/guides/incheon-airport-to-seoul-arex-vs-bus/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/guides/incheon-airport-to-seoul-arex-vs-bus/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/guides/incheon-airport-to-seoul-arex-vs-bus/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/about/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/about/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/about/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/about/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/about/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/about/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/affiliate-disclosure/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/affiliate-disclosure/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/affiliate-disclosure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/affiliate-disclosure/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/affiliate-disclosure/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/affiliate-disclosure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/affiliate-disclosure/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/contact/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/contact/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/contact/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/contact/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/privacy-policy/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/privacy-policy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/privacy-policy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/privacy-policy/"/>
   </url>
   <url>
     <loc>https://koreapocketguide.com/terms/</loc>
     <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/es/terms/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://koreapocketguide.com/ja/terms/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreapocketguide.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreapocketguide.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreapocketguide.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreapocketguide.com/terms/"/>
   </url>
 </urlset>

@@ -199,6 +199,52 @@ p { margin: 0 0 1em; }
 .nav-cta:hover,
 .nav-cta[aria-current="page"] { background: var(--coral); border-color: var(--coral); color: #fff; }
 
+/* Language switcher (EN | ES | JA) */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg-soft);
+}
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  color: var(--muted);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.lang-switch a:hover { color: var(--ink); }
+.lang-switch a[aria-current="true"] { background: var(--ink); color: #fff; }
+
+/* Japanese typography: Plus Jakarta Sans first, then readable Japanese system fonts */
+html[lang="ja"] body,
+html[lang="ja"] button,
+html[lang="ja"] input {
+  font-family: "Plus Jakarta Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Yu Gothic UI", "Noto Sans JP", "Noto Sans CJK JP", Meiryo, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+html[lang="ja"] body { line-height: 1.85; }
+html[lang="ja"] .eyebrow,
+html[lang="ja"] .pill { letter-spacing: 0.06em; }
+html[lang="ja"] .hero-title { letter-spacing: -0.01em; line-height: 1.28; }
+html[lang="ja"] .brand-text { letter-spacing: -0.01em; }
+html[lang="ja"] .toc-title,
+html[lang="ja"] .card-title,
+html[lang="ja"] .gcard-title,
+html[lang="ja"] .prose h2,
+html[lang="ja"] .prose h3 { letter-spacing: 0; }
+
 /* ---------- Shared type ---------- */
 .eyebrow {
   display: inline-block;
@@ -1291,6 +1337,8 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
   .site-nav { gap: 18px; }
   .site-nav a { font-size: 0.82rem; }
   .header-actions { gap: 8px; }
+  .lang-switch { padding: 1px; }
+  .lang-switch a { min-width: 26px; padding: 2px 6px; font-size: 0.68rem; }
   .header-search { width: 34px; height: 34px; }
   .header-search svg { width: 19px; height: 19px; }
   .nav-cta { padding: 6px 14px; font-size: 0.8rem; }

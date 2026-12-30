@@ -16,8 +16,11 @@ This is a pure static site. There is no framework, no npm, no CI. `build.py` tur
 koreapocketguide/
 ├── build.py                 # static site generator (Python 3 standard library only)
 ├── content/
-│   ├── posts/               # one Markdown file per guide (with front matter)
-│   └── pages/               # static pages: about, contact, privacy, terms, affiliate disclosure
+│   ├── posts/               # one Markdown file per guide (with front matter) — English source
+│   ├── pages/               # static pages: about, contact, privacy, terms, affiliate disclosure
+│   └── i18n/                # translations (same slug as the English source)
+│       ├── es/posts/  es/pages/   # Spanish (served under /es/...)
+│       └── ja/posts/  ja/pages/   # Japanese (served under /ja/...)
 ├── static/                  # copied to public/assets/ by the build
 │   ├── styles.css
 │   ├── favicon.svg
@@ -63,6 +66,31 @@ python3 -m http.server 8000 --directory public
 ```
 
 `build.py` uses only the Python standard library. `tools/make_og.py` needs Pillow and is only needed when you add a new post or change a title.
+
+## Multilingual site (English / Español / 日本語)
+
+The site is built in three languages from one English source:
+
+| Language | URL | Source body |
+|---|---|---|
+| English (default) | `/`, `/guides/<slug>/`, `/category/<cat>/`, `/about/` … | `content/posts/`, `content/pages/` |
+| Spanish | `/es/`, `/es/guides/<slug>/`, `/es/category/<cat>/`, `/es/about/` … | `content/i18n/es/posts/`, `content/i18n/es/pages/` |
+| Japanese | `/ja/`, `/ja/guides/<slug>/`, `/ja/category/<cat>/`, `/ja/about/` … | `content/i18n/ja/posts/`, `content/i18n/ja/pages/` |
+
+- **A translation file** uses the same filename/slug as the English file and has front matter overriding `title`, `description`, `keywords`, `cover_alt`, `cover_caption` (and optionally `date` / `updated`). Everything else — `category`, `slug`, `cover`, `og`, published date — is read from the English source, so images and OG cards are shared across languages (no duplicated assets).
+- **Internal links stay English-style** in translated Markdown: write `[text](/guides/<slug>/)`, `/category/<cat>/`, `/about/` etc. The builder rewrites them to `/es/...` or `/ja/...` at render time (`localize_html`). Links to `/assets/`, `/rss.xml` are left untouched.
+- **FAQ schema:** the FAQ section's `##` heading must contain `Preguntas frecuentes` (ES) or `よくある質問` (JA) so the FAQPage JSON-LD is emitted (English matches `FAQ` / `Frequently Asked`).
+- **Generated per language automatically:** `<html lang>`, localized header/nav/footer, language switcher `EN | ES | JA` (links to the same slug in each language), `hreflang` alternates (`en`, `es`, `ja`, `x-default`) + `canonical`, `og:locale`, JSON-LD `inLanguage`, localized category names/descriptions, home search index, date formats and read-time.
+- **Sitemap** lists every EN/ES/JA URL with `xhtml:link` alternates. `ads.txt`, AdSense, the Travelpayouts Drive script and affiliate links (`rel="sponsored nofollow noopener"`) are rendered on every language; the affiliate disclosure line (`.affiliate-disclosure-line`) must be translated in each translated article that has affiliate links.
+- **UI strings** (header, footer, home, category, article meta) live in `UI` in `build.py`; category names/blurbs in `CAT_I18N`; author role/bio in `AUTHOR_I18N`.
+- **If a translation file is missing**, that guide is simply not built in that language (so add the ES/JA files in the same change as a new English guide, before deploying).
+- **Verify:** `python3 build.py --clean && python3 tools/verify_site.py` checks links, images, JSON-LD, hreflang, canonical, language switcher, localized footer links, affiliate `rel` and the multilingual sitemap.
+
+### Adding a new guide in all three languages
+
+1. Write the English post in `content/posts/<slug>.md` as usual (front matter + body).
+2. Create `content/i18n/es/posts/<slug>.md` and `content/i18n/ja/posts/<slug>.md` with the same front matter keys (`title`, `description`, `date`, `updated`, `category`, `slug`, `keywords`, `cover`, `cover_alt`, `cover_caption`) and the translated body. Keep tables, checklist items, `<!--html-->` affiliate boxes and image lines (`![alt](/assets/images/guides/<slug>/01.webp "caption")`) intact; translate only the text.
+3. `python3 build.py --clean && python3 tools/verify_site.py`, then commit, push and deploy `public/` as usual.
 
 ## Add a new guide (the regular publishing loop)
 
