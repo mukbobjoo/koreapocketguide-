@@ -1,5 +1,5 @@
 ---
-title: "韓国コンビニ完全ガイド：初めての人のための7-Eleven・CU・GS25 essentials"
+title: "韓国コンビニ完全ガイド：初めての人のための7-Eleven・CU・GS25 基本ガイド"
 description: "何を買うか、どう払うか、そして意外と知られていない韓国コンビニのサービス——CU・GS25・7-Eleven・emart24を2026年版で確認しました。"
 date: 2026-12-28
 updated: 2026-12-28
