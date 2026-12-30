@@ -63,7 +63,7 @@ Papago is the translation app you'll point at menus and signs. The catch is that
 - Offline, there is **no pronunciation playback and no romanised pronunciation display** — you get the translated text only.
 - **Camera, conversation, web and document translation are online only.** In a basement restaurant, the menu camera may simply not work. Screenshot or type the text instead.
 
-**Test it properly:** after downloading the pack, turn on airplane mode and try one text translation and one voice translation. If both work on the plane, you've solved the basement problem before it happens.
+**Test it properly:** after downloading the pack, turn on airplane mode and try one text translation and one voice translation. If both work on the plane, you've solved the basement problem before it happens. For the full breakdown — the menu camera, push-to-talk in noisy shops, the iPhone default-translator trick and a 4-step Wi-Fi checklist — read the dedicated guide: [Papago in Korea: What Works Offline (and Why Your Menu Camera Fails)](/guides/papago-translation-app-korea/).
 
 ![A hand holding a phone over a bubbling stone pot of soup and side dishes on a wooden table in an old Seoul restaurant](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "A neighbourhood soup shop — the kind where the menu is hangul-only and the basement signal is the real test of your offline pack.")
 
@@ -155,7 +155,7 @@ k.ride is **auto-payment only** and adds a **service fee of about 10%** on domes
 
 ## Local note — the Korean version
 
-If you're a Korean local sending this to a visiting friend or relative, our sister blog keeps a Korean-language, KakaoTalk-ready memo of the same setup: [한국 오는 외국인 친구에게 카톡으로 보내는 필수 앱 세팅 메모](https://koreapocketguide.tistory.com/1). For the next steps, see how [T-money and the Climate Card compare](/guides/tmoney-vs-climate-card/) and how [paying in South Korea works for foreigners](/guides/paying-in-south-korea-foreigner/).
+If you're a Korean local sending this to a visiting friend or relative, our sister blog keeps a Korean-language, KakaoTalk-ready memo of the same setup: [한국 오는 외국인 친구에게 카톡으로 보내는 필수 앱 세팅 메모](https://koreapocketguide.tistory.com/1). The next step in this series is [Papago in Korea: What Works Offline (and Why Your Menu Camera Fails)](/guides/papago-translation-app-korea/). For the next steps, see how [T-money and the Climate Card compare](/guides/tmoney-vs-climate-card/) and how [paying in South Korea works for foreigners](/guides/paying-in-south-korea-foreigner/).
 
 ## Sources and how we checked
 

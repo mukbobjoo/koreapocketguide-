@@ -452,6 +452,19 @@ def render_markdown(md: str):
             out.append("<pre><code>" + html.escape("\n".join(buf)) + "</code></pre>")
             continue
 
+        # Raw HTML passthrough for hand-built components (CTA boxes, disclosure
+        # lines). Lines between <!--html--> and <!--/html--> are emitted as-is.
+        if stripped == "<!--html-->":
+            flush_para()
+            i += 1
+            buf = []
+            while i < n and lines[i].strip() != "<!--/html-->":
+                buf.append(lines[i])
+                i += 1
+            i += 1
+            out.append("\n".join(buf))
+            continue
+
         im = IMG_RE.match(stripped)
         if im:
             flush_para()
