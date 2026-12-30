@@ -654,7 +654,7 @@ body.page-home { background: var(--bg-soft); }
 }
 .gcard-title a { color: var(--ink); text-decoration: none; }
 .gcard-title a:hover { color: var(--coral-dark); }
-.gcard-meta { margin: auto 0 0; font-size: 0.76rem; font-weight: 600; color: var(--muted-2); white-space: nowrap; }
+.gcard-meta { margin: auto 0 0; font-size: 0.76rem; font-weight: 600; line-height: 1.45; color: var(--muted-2); white-space: normal; }
 
 
 /* ---------- Chips (category badges) ---------- */
