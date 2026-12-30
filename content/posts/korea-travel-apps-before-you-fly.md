@@ -65,7 +65,7 @@ Papago is the translation app you'll point at menus and signs. The catch is that
 
 **Test it properly:** after downloading the pack, turn on airplane mode and try one text translation and one voice translation. If both work on the plane, you've solved the basement problem before it happens. For the full breakdown — the menu camera, push-to-talk in noisy shops, the iPhone default-translator trick and a 4-step Wi-Fi checklist — read the dedicated guide: [Papago in Korea: What Works Offline (and Why Your Menu Camera Fails)](/guides/papago-translation-app-korea/).
 
-![A hand holding a phone over a bubbling stone pot of soup and side dishes on a wooden table in an old Seoul restaurant](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "A neighbourhood soup shop — the kind where the menu is hangul-only and the basement signal is the real test of your offline pack.")
+![AI-generated image of pork soup with rice, radish kimchi and chives on a wooden table](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "AI-generated image. Small soup shops may have Korean-only menus, and Papago's menu camera needs a data connection.")
 
 ## 4. Taxis: Kakao T vs. k.ride vs. Uber
 

@@ -65,7 +65,7 @@ Papago es la app de traducción que apuntarás a menús y carteles. La trampa es
 
 **Pruébalo de verdad:** después de descargar el paquete, activa el modo avión y prueba una traducción de texto y una de voz. Si las dos funcionan en el avión, has resuelto el problema del sótano antes de que ocurra. Para el desglose completo —la cámara del menú, el pulsar para hablar en locales ruidosos, el truco de traductor predeterminado del iPhone y una lista de Wi-Fi de 4 pasos— lee la guía dedicada: [Papago en Corea: qué funciona sin conexión (y por qué falla la cámara del menú)](/guides/papago-translation-app-korea/).
 
-![Una mano sosteniendo un móvil sobre una olla de piedra humeante de sopa y acompañamientos en una mesa de madera de un viejo restaurante de Seúl](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "Una casa de sopas de barrio: de esas donde el menú está solo en hangul y la señal del sótano es la verdadera prueba de tu paquete sin conexión.")
+![Imagen generada por IA: sopa de cerdo con arroz, kimchi de rábano y cebollino chino sobre una mesa de madera](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "Imagen generada por IA. Las casas de sopas pequeñas pueden tener el menú solo en coreano, y la cámara del menú de Papago necesita conexión de datos.")
 
 ## 4. Taxis: Kakao T vs. k.ride vs. Uber
 
