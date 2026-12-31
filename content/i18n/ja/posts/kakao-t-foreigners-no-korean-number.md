@@ -142,4 +142,4 @@ k.rideは韓国観光公社が旅行者に勧めているアプリで、英語�
 
 韓国の方が来訪する友人や親戚に送る場合は、姉妹ブログにKakaoTalkでそのまま送れる韓国語版があります：[카카오 T 외국인 카드 안 될 때? 한국 번호 없이 택시 부르는 3가지 방법](https://koreapocketguide.tistory.com/3)。
 
-このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/)、[Papagoオフラインガイド](/guides/papago-translation-app-korea/)、[仁川空港からソウル：AREXか空港バスか](/guides/incheon-airport-to-seoul-arex-vs-bus/) から始めましょう。
+このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/)、[Papagoオフラインガイド](/guides/papago-translation-app-korea/)、[仁川空港からソウル：AREXか空港バスか](/guides/incheon-airport-to-seoul-arex-vs-bus/) から始めましょう。シリーズの次回は [CatchTable Global：韓国の電話番号なしでソウルの人気店を予約する方法](/guides/catchtable-global-korea-restaurant-reservations/) です。

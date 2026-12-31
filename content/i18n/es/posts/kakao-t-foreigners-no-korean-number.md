@@ -142,4 +142,4 @@ No: en Corea no se espera propina y los taxistas no añaden ninguna al taxímetr
 
 Si eres un local coreano y quieres enviarle esto a un amigo o familiar de visita, nuestro blog hermano tiene la versión en coreano lista para KakaoTalk: [카카오 T 외국인 카드 안 될 때? 한국 번호 없이 택시 부르는 3가지 방법](https://koreapocketguide.tistory.com/3).
 
-¿Primera vez con la serie? Empieza por [7 apps de viaje para Corea que conviene configurar antes de volar](/guides/korea-travel-apps-before-you-fly/), la [guía de Papago sin conexión](/guides/papago-translation-app-korea/) y [Aeropuerto de Incheon a Seúl: AREX o autobús del aeropuerto](/guides/incheon-airport-to-seoul-arex-vs-bus/).
+¿Primera vez con la serie? Empieza por [7 apps de viaje para Corea que conviene configurar antes de volar](/guides/korea-travel-apps-before-you-fly/), la [guía de Papago sin conexión](/guides/papago-translation-app-korea/) y [Aeropuerto de Incheon a Seúl: AREX o autobús del aeropuerto](/guides/incheon-airport-to-seoul-arex-vs-bus/). Siguiente en la serie: [CatchTable Global: reserva las mesas más buscadas de Seúl sin número coreano](/guides/catchtable-global-korea-restaurant-reservations/).

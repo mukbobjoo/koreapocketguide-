@@ -143,4 +143,4 @@ No — tipping is not expected in Korea, and taxi drivers don't add a tip to the
 
 If you're a Korean local sending this to a visiting friend or relative, our sister blog has the KakaoTalk-ready Korean version of this guide: [카카오 T 외국인 카드 안 될 때? 한국 번호 없이 택시 부르는 3가지 방법](https://koreapocketguide.tistory.com/3).
 
-New to the series? Start with [7 Korea Travel Apps to Set Up Before You Fly](/guides/korea-travel-apps-before-you-fly/), the [Papago offline guide](/guides/papago-translation-app-korea/), and [Incheon Airport to Seoul: AREX vs airport bus](/guides/incheon-airport-to-seoul-arex-vs-bus/).
+New to the series? Start with [7 Korea Travel Apps to Set Up Before You Fly](/guides/korea-travel-apps-before-you-fly/), the [Papago offline guide](/guides/papago-translation-app-korea/), and [Incheon Airport to Seoul: AREX vs airport bus](/guides/incheon-airport-to-seoul-arex-vs-bus/). Next in the series: [CatchTable Global: Book Seoul's Busiest Tables Without a Korean Number](/guides/catchtable-global-korea-restaurant-reservations/).
