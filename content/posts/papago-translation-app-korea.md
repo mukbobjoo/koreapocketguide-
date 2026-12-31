@@ -126,4 +126,4 @@ Use offline text translation or single-sentence voice translation, then turn the
 
 If you're a Korean local sending this to a visiting friend or relative, our sister blog has the KakaoTalk-ready Korean version of this guide: [파파고 오프라인 번역, 식당 메뉴판 찍을 땐 안 돼요 (외국인 친구 공유용)](https://koreapocketguide.tistory.com/2).
 
-New to the series? Start with [7 Korea Travel Apps to Set Up Before You Fly](/guides/korea-travel-apps-before-you-fly/), and for navigation see [KakaoMap & Naver Map in English](/guides/kakaomap-naver-map-english/).
+New to the series? Start with [7 Korea Travel Apps to Set Up Before You Fly](/guides/korea-travel-apps-before-you-fly/), and for navigation see [KakaoMap & Naver Map in English](/guides/kakaomap-naver-map-english/). Next in the series: [Kakao T Without a Korean Number: Pay to Driver vs k.ride](/guides/kakao-t-foreigners-no-korean-number/).

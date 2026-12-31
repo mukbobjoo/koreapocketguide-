@@ -2,7 +2,7 @@
 title: "About Korea Pocket Guide"
 description: "Korea Pocket Guide is an independent English-language guide to traveling and living in South Korea, written in Seoul by Mukbob Papa and checked against official sources."
 slug: about
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 **Korea Pocket Guide** is an independent English-language website for people visiting, moving to, or simply trying to figure out South Korea. We write practical guides about the things that decide whether a trip feels smooth or stressful: getting from the airport into Seoul, which transit card to buy, how to pay for things, which map app to trust, what to eat at a convenience store, and all the small rules nobody mentions until you break one.
@@ -11,7 +11,7 @@ Our slogan is simple: *Practical English guides for traveling and living in Sout
 
 ## Who writes this site
 
-![A cafe window seat in Seoul with a latte and an open notebook](/assets/images/site/author-avatar.webp "A quiet corner of a Seoul cafe — where most of these guides get written.")
+![Mukbob Papa](/assets/images/site/author-avatar.webp)
 
 Korea Pocket Guide is written by **Mukbob Papa** — a local dad living in Seoul. *Seoul Local · Dad & Guide* is the short version of the job: living here, raising a little one, and writing down the honest, everyday Korea tips I wish every first-time visitor had — from surviving subway transfers to finding the best convenience-store snacks.
 

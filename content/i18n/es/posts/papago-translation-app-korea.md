@@ -125,4 +125,4 @@ Usa la traducción de texto sin conexión o la de voz de una sola frase, luego g
 
 Si eres un local coreano y le envías esto a un amigo o familiar de visita, nuestro blog hermano tiene la versión en coreano lista para KakaoTalk de esta guía: [파파고 오프라인 번역, 식당 메뉴판 찍을 땐 안 돼요 (외국인 친구 공유용)](https://koreapocketguide.tistory.com/2).
 
-¿Es tu primera vez en la serie? Empieza con [7 apps de viaje para Corea que configurar antes de volar](/guides/korea-travel-apps-before-you-fly/), y para la navegación mira [KakaoMap y Naver Map en inglés](/guides/kakaomap-naver-map-english/).
+¿Es tu primera vez en la serie? Empieza con [7 apps de viaje para Corea que configurar antes de volar](/guides/korea-travel-apps-before-you-fly/), y para la navegación mira [KakaoMap y Naver Map en inglés](/guides/kakaomap-naver-map-english/). Siguiente en la serie: [Kakao T sin número coreano: Pay to Driver o k.ride](/guides/kakao-t-foreigners-no-korean-number/).

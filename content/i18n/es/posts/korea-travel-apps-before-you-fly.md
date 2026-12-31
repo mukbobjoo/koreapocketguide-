@@ -74,7 +74,7 @@ Kakao T es la que usan los seoulitas. Cuando te registras con un número extranj
 
 ### k.ride: cuando el SMS no llega
 
-k.ride es la app de taxis orientada a visitantes promovida por la Organización de Turismo de Corea. Es la alternativa que usar **si falla la verificación por SMS de Kakao T**. Es **solo pago automático** —no puedes pagar al conductor directamente— y añade un **cargo por servicio de aproximadamente el 10%** en solicitudes nacionales (puede variar según la demanda y la región). Tampoco permite pedir taxis generales: solo **cuatro clases: Blue, Deluxe (모범), Venti y Black**. Además de tarjetas, acepta **PayPal, Alipay+ y WeChat Pay**.
+k.ride es la app de taxis orientada a visitantes promovida por la Organización de Turismo de Corea. Es la alternativa que usar **si falla la verificación por SMS de Kakao T**. Es **solo pago automático** —no puedes pagar al conductor directamente— y añade un **cargo por servicio de aproximadamente el 10%** en solicitudes nacionales (puede variar según la demanda y la región). Tampoco permite pedir taxis generales: solo **cuatro clases: Blue, Deluxe (모범), Venti y Black**. Además de tarjetas, acepta **PayPal, Alipay+ y WeChat Pay**. Para el paso a paso completo —registro con un número extranjero, la alternativa Pay to Driver y la tabla de tarifas de 2026— consulta [Kakao T sin número coreano](/guides/kakao-t-foreigners-no-korean-number/).
 
 ### Uber: la opción más fácil si ya tienes cuenta
 

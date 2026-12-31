@@ -125,4 +125,4 @@ Papagoは韓国語重視の選択肢です。韓国の主要な検索ポータ�
 
 韓国の方が、来訪する友人や親戚にこのガイドを送る場合は、姉妹ブログにKakaoTalkでそのまま送れる韓国語版があります：[파파고 오프라인 번역, 식당 메뉴판 찍을 땐 안 돼요 (외국인 친구 공유용)](https://koreapocketguide.tistory.com/2)。
 
-このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/) から始めましょう。地図については [KakaoMapとNaver Mapを英語で使う](/guides/kakaomap-naver-map-english/) をご覧ください。
+このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/) から始めましょう。地図については [KakaoMapとNaver Mapを英語で使う](/guides/kakaomap-naver-map-english/) をご覧ください。シリーズの次回は [韓国の番号なしでKakao T：Pay to Driverとk.rideの使い分け](/guides/kakao-t-foreigners-no-korean-number/) です。
