@@ -9,6 +9,7 @@ keywords: "Korean convenience store, CU GS25 7-Eleven guide, Korea convenience s
 cover: /assets/images/guides/korean-convenience-store-guide/cover.webp
 cover_alt: "A GS25 convenience store lit up at night in Wonju, South Korea"
 cover_caption: "A Korean convenience store is a kitchen, a post office and a corner shop all at once. (GS25 in Wonju)"
+sources: "GS25 · CU · 7-Eleven · emart24 · T-money · VISITKOREA · Korea Customs Service"
 ---
 
 It's 11 p.m. on a Tuesday, I've just got home with a sleeping baby, the fridge is empty and every restaurant kitchen in the neighborhood is closing. Where do I go? The same place nearly every Seoul local goes: the fluorescent-lit convenience store two minutes from our front door. It's where locals grab breakfast, top up a transit card, heat a late-night dinner, take out a few hundred thousand won, send a parcel and pick up a district trash bag — often all under one roof.
@@ -66,8 +67,7 @@ These are the classics, with typical Seoul shelf prices checked in late 2026. Pr
 
 My advice if you only have one meal: a tuna-mayo triangle kimbap, a Shin Ramyun cup and a banana milk. It costs under ₩5,000 and covers all the convenience store bases.
 
-![A tuna-mayo triangle kimbap, a steaming cup of instant ramyeon and a barrel-shaped banana milk on a warm wooden table beside a window](/assets/images/guides/korean-convenience-store-guide/01.webp "The under-₩5,000 first-timer's meal: triangle kimbap, cup ramyeon and a banana milk.")
-
+![Shelves full of instant ramyeon packets in a ramyeon convenience store in Hongdae, Seoul](/assets/images/guides/korean-convenience-store-guide/01.webp "A ramyeon convenience store in Hongdae, Seoul: whole walls of instant noodles to choose from.")
 ## How to read the deals: 1+1 and 2+1
 
 Korean convenience stores run constant promotions, and they are one of the best bargains in the country for snacks and drinks. Small tags on the shelf tell you the deal:
@@ -104,8 +104,7 @@ Every chain has its own budget coffee brand: Café25 at GS25, get coffee at CU, 
 
 At night, some branches switch to an unstaffed hybrid model: the lights stay on and the door is locked, so you need a Korean-issued credit card or a membership code to get in. In those hours, alcohol and tobacco are not sold. If the door doesn't open for you after 10 p.m., look for the next lit-up store — there will be one nearby.
 
-![A steaming cup of ramyeon with chopsticks on a wooden window counter at night, city lights blurred outside](/assets/images/guides/korean-convenience-store-guide/02.webp "A late-night cup of ramyeon at the window counter — the part of a Korean convenience store no guidebook photo quite captures.")
-
+![Glass doors open onto the shelves of a GS25 convenience store in Seoul](/assets/images/guides/korean-convenience-store-guide/02.webp "Inside the door of a GS25 in Seoul (photographed in 2015).")
 Alcohol sales require proof that you are 19 or older. Your passport is the safest ID to carry. Drinking outdoors is legal and common, but drinking on public transport is not.
 
 ![A corner GS25 convenience store lit up at night in Wonju, South Korea](/assets/images/guides/korean-convenience-store-guide/03.webp "A neighborhood store glowing on a quiet street after dark — if the door won't open for you after 10 p.m., the next lit-up one is rarely far.")
@@ -147,11 +146,3 @@ The major chains generally accept foreign Visa and Mastercard. If tapping fails,
 ### Are Korean convenience stores open 24 hours?
 
 Most are, but not all — about one in five close overnight or switch to an unstaffed hybrid mode. In unstaffed mode you may need a card to enter, and alcohol and tobacco are not sold.
-
-## Sources and how we checked
-
-- Chain store counts and overnight-closure rates: 2025 figures reported for GS25, CU, 7-Eleven and emart24 (checked December 2026)
-- T-money foreigner guide and convenience store refund limits (checked 2026); VISITKOREA payment and T-money guidance
-- Shelf prices checked in Seoul convenience stores, November–December 2026; instant tax refund rules from Korea Customs Service and KTO
-
-Prices and promotions change frequently and vary by branch. We checked these details in December 2026 — check the shelf label and the register for the current price.

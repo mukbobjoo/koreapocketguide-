@@ -31,8 +31,7 @@ Google Maps no es inútil en Corea. Resuelve lo básico y luego se queda corto j
 
 Para el transporte público, Google te mostrará qué línea de metro tomar y con qué frecuencia pasan los trenes. Pero fíjate bien en el tramo a pie de la ruta: es una línea punteada sin indicaciones paso a paso. Si intentas encontrar un restaurante en un callejón de Seongsu-dong, esa línea punteada no te va a salvar.
 
-![Un estrecho callejón de Seúl en Seongsu-dong, flanqueado por cafeterías de ladrillo rojo, plantas en macetas y una bicicleta apoyada bajo una luz nublada y suave](/assets/images/guides/kakaomap-naver-map-english/01.webp "Los callejones de Seongsu-dong son encantadores para perderse, y exactamente donde una línea punteada de Google Maps deja de ser suficiente.")
-
+![Un callejón estrecho flanqueado de pequeños restaurantes en Ikseon-dong, Seúl](/assets/images/guides/kakaomap-naver-map-english/01.webp "Callejones como este en Ikseon-dong son donde las indicaciones exactas a pie importan.")
 ## Por qué Google Maps no funciona aquí, y qué cambió en 2026
 
 Corea del Sur restringe la exportación de datos cartográficos precisos (mapas a escala 1:5.000), una herencia de la política de seguridad que viene de los años cincuenta. Google lleva mucho tiempo diciendo que no puede construir una navegación completa con los datos menos precisos que se le permiten usar, así que nunca activó las indicaciones a pie y en coche aquí. Las apps propias de Corea, creadas con datos cartográficos nacionales, no tienen esa limitación.
@@ -84,8 +83,7 @@ Este es el flujo que funciona para la mayoría de los visitantes (y el que sigo 
 5. **Síguelo en el mapa.** El GPS a pie de las dos apps es preciso. Si una ruta te dice que cruces la carretera por un paso subterráneo, tómatelo en serio: las avenidas principales de Corea pueden ser muy anchas y difíciles de cruzar por otro lado.
 6. **Mantén KakaoMap como respaldo.** Si Naver sugiere algo raro, comprobarlo en Kakao lleva diez segundos.
 
-![La marquesina de una salida del metro de Seúl en una acera de la ciudad una tarde nublada, con gente subiendo las escaleras desde la estación](/assets/images/guides/kakaomap-naver-map-english/02.webp "Saber tu número de salida antes de dejar la estación te ahorra diez minutos a pie: la mayoría de las indicaciones de Seúl en internet están escritas por salida.")
-
+![Carteles superiores que indican las salidas 1 a 9 dentro de la estación de Seúl](/assets/images/guides/kakaomap-naver-map-english/02.webp "Los números de salida en los carteles de la estación de Seúl. Comprueba el tuyo antes de caminar.")
 ## Cinco hábitos que facilitan los mapas coreanos
 
 - **Busca en coreano cuando falle el inglés.** Copia y pega el nombre coreano de una reseña, una foto del menú o la confirmación de tu reserva. Incluso una sola palabra en coreano acota las cosas rápidamente.
@@ -125,12 +123,3 @@ Sí. Google Maps muestra rutas de metro y autobús con frecuencias y sirve para 
 ### ¿Cómo encuentro una dirección coreana en el mapa?
 
 Copia la dirección completa del correo de confirmación de tu reserva —se verá algo como «123, Teheran-ro, Gangnam-gu, Seoul»— y pégala en Naver Map. Guarda una captura de la dirección en coreano: es lo más fiable para darle a un taxista.
-
-## Fuentes y cómo lo comprobamos
-
-- Tabla de cobertura de Google Maps Platform (consultada en diciembre de 2026)
-- Cobertura de Korea Herald y TechCrunch sobre la aprobación condicional del 27 de febrero de 2026 para exportar datos cartográficos a 1:5.000; prensa coreana sobre la confirmación del comité del 13 de noviembre de 2026
-- Páginas de ayuda y ficha de App Store de Naver Map; ficha de App Store de KakaoMap y la guía de idioma de Kakao DevTalk
-- Guía de apps de la Organización de Turismo de Corea (VisitKorea) para visitantes extranjeros
-
-Las tarifas, funciones y ajustes de las apps cambian. Esta guía se comprobó en diciembre de 2026; si algo se ve distinto al abrir la app, las páginas de ayuda de la propia app tienen la última palabra.

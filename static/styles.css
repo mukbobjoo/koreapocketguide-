@@ -923,12 +923,13 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
   border-left: 2px solid var(--sky);
 }
 
-/* Wikimedia Commons photo credit line (batch-1 real photos, 2026-12-31) */
+/* Wikimedia Commons photo credit line (real photos, 2026-12-31): small muted
+   light grey, ~12px, so it stays subtle and legible under every photo. */
 .photo-credit {
   display: block;
   margin-top: 4px;
-  font-size: 0.72rem;
-  line-height: 1.45;
+  font-size: 0.75rem;
+  line-height: 1.5;
   color: var(--muted-2);
 }
 .photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
@@ -957,7 +958,7 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
   padding: 36px 12px 9px;
   background: linear-gradient(to top, rgba(15, 23, 42, 0.84) 0%, rgba(15, 23, 42, 0.6) 46%, rgba(15, 23, 42, 0) 100%);
   color: rgba(255, 255, 255, 0.95);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   line-height: 1.4;
   text-shadow: 0 1px 2px rgba(15, 23, 42, 0.6);
   pointer-events: none;
@@ -965,6 +966,34 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
 .hero-credit .photo-credit { margin-top: 0; font-size: inherit; line-height: inherit; color: inherit; }
 .hero-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; pointer-events: auto; }
 .hero-credit a:hover { color: #fff; }
+
+/* Collapsible plain-text source attribution at the very bottom of every guide
+   body (Pachat #101 + #52788): closed it shows only the tiny muted word
+   "Sources" (ES "Fuentes", JA "出典"); clicking expands the org list (no links). */
+.guide-sources {
+  margin: 36px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: var(--muted-2);
+}
+.guide-sources summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  color: var(--muted-2);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  user-select: none;
+}
+.guide-sources summary::-webkit-details-marker { display: none; }
+.guide-sources summary::after { content: " \25B8"; font-size: 0.9em; text-decoration: none; }
+.guide-sources[open] summary::after { content: " \25BE"; }
+.guide-sources summary:hover,
+.guide-sources summary:focus-visible { color: var(--muted); }
+.guide-sources p { margin: 6px 0 0; color: var(--muted-2); font-size: inherit; line-height: inherit; }
 
 .article-grid {
   display: grid;
@@ -1393,7 +1422,7 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
   .hero-search .search-icon { left: 14px; }
   .hero-search input { font-size: 0.9rem; }
   .hero-grid { gap: 12px; aspect-ratio: 1.02 / 1; }
-  .hero-credit { padding: 26px 9px 7px; font-size: 0.62rem; line-height: 1.35; }
+  .hero-credit { padding: 26px 9px 7px; font-size: 0.66rem; line-height: 1.35; }
   .tile-body { padding: 8px 11px 10px; }
   .tile-title { font-size: 0.85rem; }
   .tile-badges { top: 8px; left: 8px; right: 8px; gap: 4px; }

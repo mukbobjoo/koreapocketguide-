@@ -7,8 +7,8 @@ category: money-tax
 slug: paying-in-south-korea-foreigner
 keywords: "pagar en Corea, WOWPASS 2026, devolución de impuestos Corea, tarjeta de crédito extranjera Corea, ATM Corea tarjeta extranjera"
 cover: /assets/images/guides/paying-in-south-korea-foreigner/cover.webp
-cover_alt: "Una mano pasando una tarjeta de color terracota por un pequeño datáfono de cafetería en una barra de madera junto a un café con leche"
-cover_caption: "Pasar la tarjeta en el mostrador de una cafetería: funciona casi en todas partes de Corea, solo que no en el torniquete del metro."
+cover_alt: "Máquinas expendedoras de billetes y de recarga de tarjetas de transporte bajo un mapa del metro"
+cover_caption: "Máquinas de billetes y recarga de tarjetas de transporte en la estación de Gwangmyeong."
 ---
 
 Lo primero que le digo a cualquier amigo antes de que vuele a Seúl es esto: trae tu tarjeta de crédito de siempre, porque funcionará casi en todas partes —cafeterías, tiendas de conveniencia, taxis, incluso para una botella de agua de ₩1,100—. Lo segundo que les digo es que lleven también algo de efectivo, porque hay unos cuantos lugares donde esa tarjeta sencillamente no funcionará. Corea es uno de los países más fáciles del mundo para gastar dinero, y uno de los más confusos durante la primera hora. Así funciona de verdad el dinero aquí en 2026.
@@ -100,8 +100,7 @@ El IVA en Corea es del 10%, y los visitantes pueden reclamar la mayor parte en b
 3. **Compras más grandes:** guarda el recibo de devolución y los bienes sin abrir. En el aeropuerto, ve al mostrador o quiosco de devolución de impuestos con tu pasaporte, el recibo y los bienes. En la Terminal 1 de Incheon, la aduana está en la 3.ª planta cerca de los mostradores E y J y el mostrador de devolución está cerca de la puerta 28; en la Terminal 2, los mostradores están cerca de las puertas 225, 249 y 274. Los mostradores con personal funcionan de 07:00 a 22:00 y los quioscos las 24 horas; los mostradores pagan en won, dólares estadounidenses, yuanes o yenes, mientras que los quioscos pagan en won, Alipay o WeChat Pay.
 4. **Dale tiempo.** Las colas crecen antes de las franjas de salida de vuelos, y la aduana puede necesitar ver los bienes antes de que factures las maletas.
 
-![Una sala de salidas de aeropuerto moderna y luminosa con luz cálida de mañana, con una viajera sosteniendo un pasaporte y una bolsa de compras junto a un quiosco de autoservicio](/assets/images/guides/paying-in-south-korea-foreigner/02.webp "Deja un poco de margen antes de tu vuelo para los quioscos de devolución de impuestos del aeropuerto.")
-
+![Interior de la Terminal 2 del Aeropuerto Internacional de Incheon](/assets/images/guides/paying-in-south-korea-foreigner/02.webp "Terminal 2 del Aeropuerto Internacional de Incheon. Deja algo de tiempo antes de tu vuelo para la devolución de impuestos.")
 Servicios como comidas, cortes de pelo y masajes no son elegibles, y los artículos libres de impuestos nunca llevaron impuesto. Los bienes abiertos o usados pueden ser rechazados: el resguardo que recibes es la cantidad que cuenta.
 
 ## Propinas, cargos por servicio e impuestos
@@ -137,11 +136,3 @@ Depende de la comisión por transacción en el extranjero de tu tarjeta. El tipo
 ### ¿Se deja propina en Corea?
 
 No. La propina no es costumbre. Algunos hoteles y restaurantes de lujo añaden un 10% de cargo por servicio; revisa el menú.
-
-## Fuentes y cómo lo comprobamos
-
-- Guías de pago y devolución de impuestos de VISITKOREA (Organización de Turismo de Corea); páginas de pagos del Gobierno Metropolitano de Seúl / Visit Seoul
-- Orientación sobre devolución de impuestos del Servicio de Aduanas de Corea; Decreto Presidencial 35947 (en vigor desde el 2 de enero de 2026); información de los mostradores de devolución del Aeropuerto de Incheon
-- FAQ oficial de WOWPASS, tabla de tipos de cambio (comprobada el 23 de noviembre de 2026) e información de los quioscos
-
-Las normas, comisiones y límites de devolución cambian. Comprobamos estos detalles en diciembre de 2026; confirma con fuentes oficiales antes de fiarte de una cifra para una compra grande.

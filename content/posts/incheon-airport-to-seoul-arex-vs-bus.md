@@ -7,8 +7,9 @@ category: transport-maps
 slug: incheon-airport-to-seoul-arex-vs-bus
 keywords: "Incheon airport to Seoul, AREX Express fare 2026, airport limousine bus fare, AREX all-stop, Incheon airport taxi"
 cover: /assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp
-cover_alt: "An airport express train waiting at the platform at Incheon Airport with a traveler and suitcase boarding"
-cover_caption: "First stop after the jet bridge: the airport train waiting at Incheon, morning sun pouring through the platform windows."
+cover_alt: "AREX platform at Hongik University Station with a sign toward Incheon International Airport"
+cover_caption: "The AREX platform toward Incheon International Airport at Hongik University Station."
+sources: "AREX · Airport Limousine · Incheon Airport · Seoul Metropolitan Government"
 ---
 
 The doors slide open, the jet lag hits, and every sign at Incheon International Airport seems to ask the same question: train, bus or taxi? I've stood on that arrivals floor with a suitcase in each hand, staring at the AREX sign and the bus boards at the same time. What I've learned is that the choice depends less on price than on where you're staying and when you land — and on one detail most visitors miss: the airport train has two services that share the same tracks but almost nothing else.
@@ -99,8 +100,6 @@ The trains stop before midnight, but night buses keep going. They leave Terminal
 
 Night buses are popular and can fill up on Friday and holiday nights, so have a taxi plan as backup.
 
-![An airport limousine bus on a lit Seoul street at night, warm headlights reflecting on damp pavement](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/02.webp "After the last train, the night buses (N6000, N6002, N6701, N6703) keep Seoul connected until morning.")
-
 ## Taxi and late-night arrivals
 
 Taxis cost more but they take you exactly where you're going, door to door. If you land with a family or a group, or after the trains have stopped, this is often the calmest end to a long travel day.
@@ -111,8 +110,7 @@ Taxis cost more but they take you exactly where you're going, door to door. If y
 - **International Taxi:** a Seoul-designated service with English, Chinese or Japanese-speaking drivers, charging a flat fare by Seoul district — ₩70,000 (Gangseo) to ₩95,000 (Songpa and Gangdong) for a standard car, tolls included. Stands at **T1 bay 4C and T2 bay 3C**; book at least 48 hours ahead.
 - **Regular taxi stands:** T1 5C, 6C and 6D; T2 7C. Deluxe and jumbo taxis: T1 7C/8C, T2 7D. There is **no out-of-city surcharge** from the airport to Seoul — if a driver quotes a fixed price far above the meter plus tolls, insist on the meter.
 
-![Seoul Station's old brick and glass building at dusk with orange taxis waiting in the rank outside](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/03.webp "Seoul Station at dusk, where the last trains arrive and the taxi rank takes over.")
-
+![A wide transfer passage inside Seoul Station](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/03.webp "A transfer passage at Seoul Station.")
 ## Step by step: what to do after you land
 
 This is the little routine I follow every time I land, and it has never let me down:
@@ -156,13 +154,3 @@ Only for getting off at Incheon Airport T1 or T2 if you boarded inside Seoul. Yo
 ### What is the last train from Incheon Airport to Seoul?
 
 The last all-stop train leaves Terminal 1 at 23:38 and Terminal 2 at 23:32. The last Express leaves at 22:48 from T1 and 22:40 from T2. After that, take a night bus or a taxi.
-
-## Sources
-
-- [AREX – Express Train](https://www.airportrailroad.com/train/express/introduce)
-- [AREX – All-Stop Train Fares](https://www.airportrailroad.com/train/normal/fare)
-- [Airport Limousine – Fares](https://airportlimousine.co.kr/en/sub/sub02_01.php)
-- [Incheon Airport – Taxi Guide](https://www.airport.kr/ap_en/1514/subview.do)
-- [Seoul Metropolitan Government – Taxi](https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/)
-
-Checked December 2026. Prices and rules can change.

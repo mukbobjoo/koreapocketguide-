@@ -334,12 +334,31 @@ def main():
         "/assets/images/guides/korean-convenience-store-guide/03.webp",
         "/assets/images/guides/papago-translation-app-korea/02.webp",
         "/assets/images/guides/paying-in-south-korea-foreigner/01.webp",
+        # round 2 (Pachat #106): remaining AI images replaced with real photos
+        "/assets/images/guides/papago-translation-app-korea/cover.webp",
+        "/assets/images/guides/korea-travel-apps-before-you-fly/03.webp",
+        "/assets/images/guides/korean-convenience-store-guide/01.webp",
+        "/assets/images/guides/korean-convenience-store-guide/02.webp",
+        "/assets/images/guides/tmoney-vs-climate-card/cover.webp",
+        "/assets/images/guides/tmoney-vs-climate-card/01.webp",
+        "/assets/images/guides/tmoney-vs-climate-card/02.webp",
+        "/assets/images/guides/paying-in-south-korea-foreigner/cover.webp",
+        "/assets/images/guides/paying-in-south-korea-foreigner/02.webp",
+        "/assets/images/guides/kakaomap-naver-map-english/01.webp",
+        "/assets/images/guides/kakaomap-naver-map-english/02.webp",
+        "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp",
+        "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/03.webp",
+    ]
+    deleted_images = [
+        "/assets/images/guides/papago-translation-app-korea/01.webp",
+        "/assets/images/guides/korea-travel-apps-before-you-fly/01.webp",
+        "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/02.webp",
     ]
     credit_re = re.compile(
         r'<span class="photo-credit">(?:Photo|Foto|写真): [^<]+? / '
         r'<a href="https://commons\.wikimedia\.org/[^"]+" target="_blank" rel="noopener">Wikimedia Commons</a> '
         r'\(<a href="https://creativecommons\.org/[^"]+" target="_blank" rel="noopener license">'
-        r'(?:CC BY-SA 4\.0|CC BY-SA 2\.0|CC BY 4\.0|CC0)</a>\)(?:, [^<]+)?</span>'
+        r'(?:CC BY-SA 4\.0|CC BY-SA 3\.0|CC BY-SA 2\.0|CC BY 4\.0|CC BY 2\.0|CC0)</a>\)(?:, [^<]+)?</span>'
     )
     for f in html_files:
         s = f.read_text(encoding="utf-8")
@@ -384,50 +403,61 @@ def main():
         if f"{path}?v={h}" not in all_html:
             errors.append(f"{path}: HTML does not reference current content hash ?v={h}")
 
-    # AREX guide Sources section (EN/ES/JA): new heading, a TOC entry with the
-    # matching anchor, one linked "name – page title" per line and the closing
-    # "Checked December 2026. Prices and rules can change." sentence.
-    sources_expect = {
-        "": {"heading": "Sources", "sentence": "Checked December 2026. Prices and rules can change.", "links": 5,
-             "old": "Sources and how we checked"},
-        "es": {"heading": "Fuentes", "sentence": "Comprobado en diciembre de 2026. Los precios y las normas pueden cambiar.", "links": 5,
-               "old": "Fuentes y cómo lo comprobamos"},
-        "ja": {"heading": "出典", "sentence": "2026年12月確認。料金やルールは変わる場合があります。", "links": 5,
-               "old": "出典と確認方法"},
-    }
-    for prefix, exp in sources_expect.items():
-        sp = PUB / ((prefix + "/") if prefix else "") / "guides" / "incheon-airport-to-seoul-arex-vs-bus" / "index.html"
-        rel2 = sp.relative_to(PUB)
-        s2 = sp.read_text(encoding="utf-8")
-        mh = re.search(r'<h2 id="([^"]+)">' + re.escape(exp["heading"]) + r'</h2>', s2)
-        if not mh:
-            errors.append(f"{rel2}: Sources heading '{exp['heading']}' missing")
-            continue
-        hid = mh.group(1)
-        if f'href="#{hid}">{exp["heading"]}</a>' not in s2:
-            errors.append(f"{rel2}: TOC link for '{exp['heading']}' missing or anchor mismatch (#{hid})")
-        if exp["old"] in s2:
-            errors.append(f"{rel2}: old Sources heading '{exp['old']}' is still present")
-        block = s2[mh.end():]
-        for cut in ("<h2", "</article>"):
-            pos = block.find(cut)
-            if pos != -1:
-                block = block[:pos]
-        ul = re.search(r'<ul>(.*?)</ul>', block, re.S)
-        if not ul:
-            errors.append(f"{rel2}: Sources list missing")
-        else:
-            items = re.findall(r'<li>(.*?)</li>', ul.group(1), re.S)
-            if len(items) < exp["links"]:
-                errors.append(f"{rel2}: Sources list has {len(items)} links, expected >= {exp['links']}")
-            for it in items:
-                if not re.fullmatch(r'<a href="https://[^"]+" target="_blank" rel="noopener">[^<]+</a>', it):
-                    errors.append(f"{rel2}: Sources line is not a single linked name – page title: {it[:90]!r}")
-            for need_host in ("airportrailroad.com", "airportlimousine.co.kr", "airport.kr", "english.seoul.go.kr"):
-                if need_host not in ul.group(1):
-                    errors.append(f"{rel2}: Sources list missing link to {need_host}")
-        if exp["sentence"] not in block:
-            errors.append(f"{rel2}: Sources closing sentence missing ({exp['sentence']!r})")
+    # Guide bottom attribution (Pachat #101 + #52788): every guide page in every
+    # language ends its body with ONE collapsible plain-text block
+    #   <details class="guide-sources"><summary>Sources</summary><p>Org A · Org B</p></details>
+    # (ES "Fuentes", JA "出典"), closed by default, no links; the old Sources
+    # heading/list, its TOC item and prose descriptions are gone.
+    guide_slugs = (
+        "kakaomap-naver-map-english", "korea-travel-apps-before-you-fly",
+        "korean-convenience-store-guide", "papago-translation-app-korea",
+        "paying-in-south-korea-foreigner", "tmoney-vs-climate-card",
+        "incheon-airport-to-seoul-arex-vs-bus",
+    )
+    sources_labels = {"": "Sources", "es": "Fuentes", "ja": "出典"}
+    old_prose = ("Sources and how we checked", "Fuentes y cómo lo comprobamos", "出典と確認方法",
+                 "Prices and rules can change", "pueden cambiar", "変わる場合があります")
+    for prefix, label in sources_labels.items():
+        for slug in guide_slugs:
+            gp = PUB / ((prefix + "/") if prefix else "") / "guides" / slug / "index.html"
+            relg = gp.relative_to(PUB)
+            sg = gp.read_text(encoding="utf-8")
+            if re.search(r'<h2[^>]*>(?:Sources|Fuentes|出典)', sg):
+                errors.append(f"{relg}: old Sources heading still present")
+            if re.search(r'href="#[^"]*">(?:Sources|Fuentes|出典)</a>', sg):
+                errors.append(f"{relg}: TOC still links to a Sources section")
+            for phrase in old_prose:
+                if phrase in sg:
+                    errors.append(f"{relg}: old Sources prose still present ({phrase!r})")
+            found = re.findall(
+                r'<details class="guide-sources"><summary>([^<]*)</summary><p>([^<]*)</p></details>', sg)
+            if len(found) != 1:
+                errors.append(f"{relg}: expected exactly 1 collapsible guide-sources block, found {len(found)}")
+                continue
+            summary, orgs = found[0]
+            if summary != label:
+                errors.append(f"{relg}: guide-sources summary is {summary!r}, expected {label!r}")
+            if "<a " in orgs or "http" in orgs or not orgs.strip():
+                errors.append(f"{relg}: guide-sources list must be plain text without links: {orgs[:100]!r}")
+            if " · " not in orgs:
+                errors.append(f"{relg}: guide-sources organizations not separated by ' · ': {orgs[:80]!r}")
+            if orgs.strip() != orgs:
+                errors.append(f"{relg}: guide-sources list has stray whitespace: {orgs[:80]!r}")
+            ms = re.search(r'<details class="guide-sources">.*?</details>', sg, re.S)
+            ib = sg.find('class="author-box', ms.end())
+            divstart = sg.rfind("<div", ms.end(), ib) if ib != -1 else -1
+            if ib == -1 or divstart == -1 or sg[ms.end():divstart].strip():
+                errors.append(f"{relg}: guide-sources is not at the bottom of the guide body before the author box")
+
+    # no AI-generated image disclosures remain and the 3 removed photos are gone
+    for banned in ("AI-generated", "Imagen generada por IA", "AI生成画像"):
+        if banned in all_html:
+            errors.append(f"AI disclosure still present in HTML: {banned!r}")
+    for gone in deleted_images:
+        if gone in all_html:
+            errors.append(f"deleted image still referenced in HTML: {gone}")
+        if (PUB / "assets" / gone[len("/assets/"):]).exists():
+            errors.append(f"deleted image file still present: {gone}")
 
     # CSS hooks
     css = (PUB / "assets/styles.css").read_text(encoding="utf-8")
@@ -436,7 +466,7 @@ def main():
         ".cta-btn--ghost", ".cta-note", ".pick-grid", ".pick-card", ".pick-name", ".pick-desc",
         ".pick-link", ".affiliate-disclosure-line", ".author-box", ".callout", ".table-wrap",
         ".checklist", ".prose-figure", ".chip", ".lang-switch",
-        ".photo-credit", ".hero-credit", ".hero-tile-link",
+        ".photo-credit", ".hero-credit", ".hero-tile-link", ".guide-sources",
     ]:
         if cls not in css:
             errors.append(f"styles.css missing {cls}")

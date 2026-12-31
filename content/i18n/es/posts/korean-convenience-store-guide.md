@@ -66,8 +66,7 @@ Estos son los clásicos, con precios típicos de estantería en Seúl comprobado
 
 Mi consejo si solo tienes una comida: un kimbap triangular de atún con mayonesa, un vaso de Shin Ramyun y una leche de plátano. Cuesta menos de ₩5,000 y cubre todas las bases de la tienda de conveniencia.
 
-![Un kimbap triangular de atún y mayonesa, un vaso humeante de ramyeon instantáneo y una leche de plátano con forma de barril sobre una mesa de madera cálida junto a una ventana](/assets/images/guides/korean-convenience-store-guide/01.webp "La comida de primerizo por menos de ₩5,000: kimbap triangular, ramyeon de vaso y leche de plátano.")
-
+![Estanterías llenas de paquetes de ramyeon instantáneo en una tienda de conveniencia de ramyeon en Hongdae, Seúl](/assets/images/guides/korean-convenience-store-guide/01.webp "Una tienda de conveniencia de ramyeon en Hongdae, Seúl: paredes enteras de fideos instantáneos entre los que elegir.")
 ## Cómo leer las ofertas: 1+1 y 2+1
 
 Las tiendas de conveniencia coreanas hacen promociones constantes, y son una de las mejores gangas del país en aperitivos y bebidas. Unas etiquetas pequeñas en el estante te indican la oferta:
@@ -104,8 +103,7 @@ Cada cadena tiene su marca de café económico: Café25 en GS25, get coffee en C
 
 Por la noche, algunas sucursales pasan a un modelo híbrido sin personal: las luces siguen encendidas y la puerta está cerrada con llave, así que necesitas una tarjeta de crédito emitida en Corea o un código de socio para entrar. En esas horas no se vende alcohol ni tabaco. Si la puerta no se te abre después de las 22:00, busca la siguiente tienda iluminada: seguro que hay una cerca.
 
-![Un vaso humeante de ramyeon con palillos en un mostrador de ventana de madera por la noche, con las luces de la ciudad desenfocadas fuera](/assets/images/guides/korean-convenience-store-guide/02.webp "Un vaso de ramyeon a medianoche en el mostrador de la ventana: la parte de una tienda de conveniencia coreana que ninguna foto de guía capta del todo.")
-
+![Puertas de cristal abiertas a las estanterías de una tienda de conveniencia GS25 en Seúl](/assets/images/guides/korean-convenience-store-guide/02.webp "Tras la puerta de un GS25 en Seúl (fotografiado en 2015).")
 La venta de alcohol exige prueba de que tienes 19 años o más. Tu pasaporte es el documento de identidad más seguro para llevar. Beber al aire libre es legal y habitual, pero beber en el transporte público no lo es.
 
 ![Una tienda de conveniencia GS25 de esquina iluminada de noche en Wonju, Corea del Sur](/assets/images/guides/korean-convenience-store-guide/03.webp "Una tienda de barrio brillando en una calle tranquila al caer la noche: si la puerta no se abre después de las 22:00, la siguiente iluminada rara vez está lejos.")
@@ -147,11 +145,3 @@ Las grandes cadenas aceptan por lo general Visa y Mastercard extranjeras. Si fal
 ### ¿Las tiendas de conveniencia coreanas abren 24 horas?
 
 La mayoría sí, pero no todas: aproximadamente una de cada cinco cierra por la noche o pasa a un modo híbrido sin personal. En modo sin personal puede que necesites una tarjeta para entrar, y no se vende alcohol ni tabaco.
-
-## Fuentes y cómo lo comprobamos
-
-- Número de tiendas por cadena y tasas de cierre nocturno: cifras de 2025 reportadas para GS25, CU, 7-Eleven y emart24 (comprobadas en diciembre de 2026)
-- Guía para extranjeros de T-money y límites de reembolso en tiendas de conveniencia (comprobados en 2026); orientación de VISITKOREA sobre pagos y T-money
-- Precios de estantería comprobados en tiendas de conveniencia de Seúl, noviembre–diciembre de 2026; normas de devolución inmediata de impuestos del Servicio de Aduanas de Corea y de KTO
-
-Los precios y las promociones cambian con frecuencia y varían según la sucursal. Comprobamos estos detalles en diciembre de 2026: mira la etiqueta del estante y la caja para el precio actual.

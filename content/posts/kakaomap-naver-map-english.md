@@ -9,6 +9,7 @@ keywords: "KakaoMap English, Naver Map English, Google Maps Korea, Korea map app
 cover: /assets/images/guides/kakaomap-naver-map-english/cover.webp
 cover_alt: "Street-name sign for Bukchon-ro 11da-gil in Korean, English, Chinese and Japanese"
 cover_caption: "Seoul street signs carry romanised names, handy when you search a map app."
+sources: "Google Maps · Naver · Kakao · Korea Tourism Organization"
 ---
 
 I still remember the first time a visiting friend called me from a corner in Hongdae, slightly defeated. She had opened Google Maps, typed in the restaurant, and got a dotted walk from the station that ended at the mouth of an alley and went no further. "Why won't it just tell me where to go?" she asked. It had nothing to do with her phone. Anyone who lands in Seoul and opens Google Maps hits the same wall: walking routes show as "outside our coverage area." In December 2026, Google Maps still does not offer turn-by-turn walking or driving directions in South Korea. Two homegrown apps do, and both speak English.
@@ -31,8 +32,7 @@ Google Maps is not useless in Korea. It handles the basics and then stops short 
 
 For transit, Google will show you which subway line to take and how often trains run. But look closely at the walking leg of the route: it is a dotted line with no turn-by-turn guidance. If you are trying to find a restaurant in a side alley in Seongsu-dong, that dotted line will not save you.
 
-![A narrow Seoul neighborhood alley in Seongsu-dong lined with low red-brick cafes, potted plants and a leaning bicycle in soft overcast daylight](/assets/images/guides/kakaomap-naver-map-english/01.webp "The side alleys of Seongsu-dong are lovely to wander — and exactly where a dotted line on Google Maps stops being enough.")
-
+![A narrow alley lined with small restaurants in Ikseon-dong, Seoul](/assets/images/guides/kakaomap-naver-map-english/01.webp "Side alleys like this one in Ikseon-dong are where exact walking directions matter.")
 ## Why Google Maps doesn't work here — and what changed in 2026
 
 South Korea restricts the export of precise map data (maps at 1:5,000 scale), a legacy of security policy dating back to the 1950s. Google has long said it cannot build full navigation on the coarser data it is allowed to use, so it never switched on walking and driving directions here. Korea's own apps, built on domestic map data, have no such limit.
@@ -84,8 +84,7 @@ Here is the workflow that works for most visitors (and the one I walk friends th
 5. **Follow yourself on the map.** Walking GPS in both apps is accurate. If a route tells you to cross a road at an underpass, take it seriously — Korean main roads can be wide and difficult to cross elsewhere.
 6. **Keep KakaoMap as a backup.** If Naver suggests something odd, checking Kakao takes ten seconds.
 
-![A Seoul subway station exit canopy on a city sidewalk on an overcast afternoon, people walking up the stairs out of the station](/assets/images/guides/kakaomap-naver-map-english/02.webp "Knowing your exit number before you leave the station saves a ten-minute walk — most Seoul directions online are written by exit.")
-
+![Overhead signs pointing to exits 1 to 9 inside Seoul Station](/assets/images/guides/kakaomap-naver-map-english/02.webp "Exit numbers on the overhead signs at Seoul Station. Check yours before you walk.")
 ## Five habits that make Korean maps easier
 
 - **Search in Korean when English fails.** Copy and paste the Korean name from a review, a menu photo or your booking confirmation. Even one Korean word narrows things down quickly.
@@ -125,12 +124,3 @@ Yes. Google Maps shows subway and bus routes with frequencies and is fine for pl
 ### How do I find a Korean address on the map?
 
 Copy the full address from your booking confirmation — it will look something like "123, Teheran-ro, Gangnam-gu, Seoul" — and paste it into Naver Map. Keep a screenshot of the Korean address: it is the most reliable thing to hand a taxi driver.
-
-## Sources and how we checked
-
-- Google Maps Platform coverage table (accessed December 2026)
-- Korea Herald and TechCrunch reporting on the February 27, 2026 conditional approval of 1:5,000 map data export; Korean press reporting on the November 13, 2026 committee confirmation
-- Naver Map help pages and App Store listing; KakaoMap App Store listing and Kakao DevTalk language guidance
-- Korea Tourism Organization (VisitKorea) app guide for foreign visitors
-
-Fares, features and app settings change. This guide was checked in December 2026; if something looks different when you open the app, the app's own help pages are the final word.

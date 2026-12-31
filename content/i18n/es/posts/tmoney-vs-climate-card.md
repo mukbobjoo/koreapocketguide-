@@ -7,8 +7,8 @@ category: transport-maps
 slug: tmoney-vs-climate-card
 keywords: "T-money o Climate Card, tarifa metro Seúl 2026, pase turístico Climate Card, tarjeta transporte Seúl, reembolso T-money"
 cover: /assets/images/guides/tmoney-vs-climate-card/cover.webp
-cover_alt: "Una mano pasando una tarjeta de transporte de color terracota por un lector de torniquete del metro de Seúl"
-cover_caption: "Pasar la tarjeta en un torniquete del metro de Seúl: un pequeño hábito que decide cuánto de tu presupuesto se va en moverte."
+cover_alt: "Vestíbulo de la estación de la Universidad Hongik en Seúl con torniquetes"
+cover_caption: "El vestíbulo de la estación de la Universidad Hongik, en Seúl."
 ---
 
 Antes de mudarme a Seúl, daba por hecho que el metro funcionaba como en cualquier otra gran ciudad: compras una tarjeta, la recargas y subes. Tardé un mes entero —y unos cuantos depósitos tirados— en darme cuenta de que Seúl ofrece dos formas muy distintas de pagar. Una es la **tarjeta T-money** de pago por uso, que funciona en toda Corea, y la otra es el **pase de corta duración del Climate Card**, que te da viajes ilimitados en Seúl de uno a siete días. Cuál te ahorra dinero depende casi por completo de cuántas veces al día piensas montar, y de a dónde vas.
@@ -32,8 +32,7 @@ Dos reglas sorprenden a los visitantes. **Los transbordos son gratis** si vuelve
 
 Un hábito que conviene aprender de inmediato: **pasa la tarjeta al salir del metro o del autobús.** Desde el 7 de marzo de 2026, si no la pasas en tu estación de destino, te cobran otra vez la tarifa base en la siguiente entrada, y si no pasas la tarjeta en la puerta trasera del autobús pierdes el descuento de transbordo. Yo lo aprendí por las malas, una tarde lluviosa con un transbordo de autobús que nunca llegó a hacerse.
 
-![Un tren del metro de Seúl llegando a un andén exterior con pasajeros esperando tras la línea de seguridad](/assets/images/guides/tmoney-vs-climate-card/01.webp "Un tren entrando en un andén de Seúl: la mayoría de los viajes duran minutos, pero las reglas de transbordo deciden lo que cuestan.")
-
+![Un tren de la Línea 2 del metro de Seúl en un viaducto elevado cerca de la estación de Gangbyeon](/assets/images/guides/tmoney-vs-climate-card/01.webp "Un tren de la Línea 2 cerca de la estación de Gangbyeon.")
 ## Cómo funcionan los pases de corta duración del Climate Card
 
 El pase de corta duración del Climate Card te da viajes ilimitados en autobuses urbanos autorizados en Seúl y en líneas de metro de Seúl durante un número de días determinado. Hay cinco versiones, y no existe pase de 4 ni de 6 días.
@@ -77,8 +76,7 @@ T-money es la tarjeta de transporte todoterreno de Corea. La pasas en autobuses,
 - **Recarga:** **solo efectivo** en tiendas de conveniencia y máquinas de estación, en pasos de ₩1,000 desde ₩1,000 hasta ₩90,000 por recarga, con un saldo máximo de ₩500,000. No puedes cargarla con tarjeta de crédito extranjera en el mostrador.
 - **Cobertura en todo el país:** metros y autobuses de toda Corea, la mayoría de los taxis y compras en tiendas de conveniencia. Consérvala si piensas visitar Busan, Gyeongju, Gangwon o cualquier lugar fuera de Seúl.
 
-![Un pequeño expositor con tarjetas de transporte en blanco de varios colores en el mostrador de una tienda de conveniencia coreana junto a la caja, con las manos de un cajero detrás](/assets/images/guides/tmoney-vs-climate-card/02.webp "Coger una tarjeta en el mostrador de la tienda de conveniencia: solo efectivo, y el precio de la tarjeta nunca se devuelve.")
-
+![El escaparate de un GS25 de noche con un cartel de venta y recarga de tarjetas de transporte](/assets/images/guides/tmoney-vs-climate-card/02.webp "Busca el cartel de tarjetas de transporte (교통카드): este GS25 de Wonju vende y recarga tarjetas.")
 ## Las cuentas del punto de equilibrio: cuál te ahorra dinero
 
 Así sale en un viaje realista, suponiendo que cada viaje es un trayecto en metro dentro de Seúl con la tarifa base de ₩1,550.
@@ -149,11 +147,3 @@ Si haces unos tres viajes al día, el Climate Card de 5 días a ₩15,000 vence 
 ### ¿Puedo usar el Climate Card en autobuses fuera de Seúl?
 
 Puedes usar autobuses autorizados en Seúl aunque crucen a Gyeonggi-do. Los autobuses autorizados en Gyeonggi o Incheon, los rojos y los del aeropuerto no están cubiertos, y las estaciones de metro fuera de Seúl no están cubiertas desde el 1 de octubre de 2026.
-
-## Fuentes y cómo lo comprobamos
-
-- Gobierno Metropolitano de Seúl, aviso del pase de corta duración del Climate Card y tarifas de metro y autobús (comprobado en diciembre de 2026)
-- Guía para extranjeros de T-money (pay.tmoney.co.kr) y límites de reembolso (comprobados en 2026)
-- Términos del Climate Card de TMoney Card & Pay; tarifas del AREX (comprobadas en diciembre de 2026)
-
-Las tarifas y la cobertura cambian varias veces al año. Comprobamos estas cifras en diciembre de 2026; confirma en los enlaces oficiales de arriba antes de comprar.

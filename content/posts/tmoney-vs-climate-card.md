@@ -7,8 +7,9 @@ category: transport-maps
 slug: tmoney-vs-climate-card
 keywords: "T-money vs Climate Card, Seoul subway fare 2026, Climate Card tourist pass, Seoul transit card, T-money refund"
 cover: /assets/images/guides/tmoney-vs-climate-card/cover.webp
-cover_alt: "A hand tapping a plain terracotta transit card on a Seoul subway turnstile reader"
-cover_caption: "Tapping in at a Seoul subway gate — one small habit that decides how much of your budget goes to getting around."
+cover_alt: "Concourse of Hongik University Station in Seoul with fare gates"
+cover_caption: "The concourse at Hongik University Station, Seoul."
+sources: "Seoul Metropolitan Government · T-money · AREX"
 ---
 
 Before I moved to Seoul, I assumed the subway worked like any other big city: buy a card, load it up, get on. It took me a solid month — and a few wasted deposits — to realise that Seoul actually offers two very different ways to pay. One is the pay-as-you-go **T-money card** that works everywhere in Korea, and the other is the **Climate Card short-term pass** that gives you unlimited rides in Seoul for one to seven days. Which one saves you money depends almost entirely on how many times a day you plan to ride — and where you're going.
@@ -32,8 +33,7 @@ Two rules surprise visitors. **Transfers are free** if you tap on again within 3
 
 One habit to learn immediately: **tap out when you leave the subway or a bus.** Since March 7, 2026, failing to tap out at your destination station means the base fare is charged again on your next entry, and skipping the rear-door tap on a bus cancels your transfer discount. I learned this one the expensive way, on a rainy evening with a bus transfer that quietly never happened.
 
-![A Seoul subway train arriving at an above-ground platform with commuters waiting behind the safety line](/assets/images/guides/tmoney-vs-climate-card/01.webp "A train sliding into a Seoul platform — most rides take minutes, but the transfer rules decide what they cost.")
-
+![A Seoul Subway Line 2 train on an elevated track near Gangbyeon Station](/assets/images/guides/tmoney-vs-climate-card/01.webp "A Line 2 train near Gangbyeon Station.")
 ## How the Climate Card short-term passes work
 
 The Climate Card short-term pass gives you unlimited rides on Seoul-licensed city buses and Seoul subway lines for a set number of days. There are five versions, and no 4-day or 6-day pass.
@@ -77,8 +77,7 @@ T-money is Korea's all-purpose transit card. You tap it on buses, subways and ma
 - **Top-up:** **cash only** at convenience stores and station machines, in ₩1,000 steps from ₩1,000 to ₩90,000 per top-up, with a balance ceiling of ₩500,000. You cannot load it with a foreign credit card at the counter.
 - **Coverage nationwide:** subways and buses across Korea, most taxis, and convenience store purchases. Keep it if you plan to visit Busan, Gyeongju, Gangwon or anywhere outside Seoul.
 
-![A small rack of colorful blank transit cards at a Korean convenience store counter beside the register, with a cashier's hands behind](/assets/images/guides/tmoney-vs-climate-card/02.webp "Picking up a card at the convenience store counter — cash only, and the card price is never refunded.")
-
+![A GS25 storefront at night with a transit card sales and top-up sign](/assets/images/guides/tmoney-vs-climate-card/02.webp "Look for the transit card (교통카드) sign: this GS25 in Wonju sells and tops up cards.")
 ## The break-even math: which one saves you money
 
 Here is how it plays out on a realistic trip, assuming each ride is a subway trip within Seoul at the ₩1,550 base fare.
@@ -149,11 +148,3 @@ If you ride about three times a day, the 5-day Climate Card at ₩15,000 beats T
 ### Can I use the Climate Card on buses outside Seoul?
 
 You can ride Seoul-licensed buses even when they cross into Gyeonggi-do. Gyeonggi- or Incheon-licensed buses, red buses and airport buses are not covered, and subway stations outside Seoul have not been covered since October 1, 2026.
-
-## Sources and how we checked
-
-- Seoul Metropolitan Government, Climate Card short-term pass notice and subway/bus fares (checked December 2026)
-- T-money foreigner guide (pay.tmoney.co.kr) and refund limits (checked 2026)
-- TMoney Card & Pay Climate Card terms; AREX fares (checked December 2026)
-
-Fares and coverage change several times a year. We checked these figures in December 2026 — confirm with the official links above before you buy.

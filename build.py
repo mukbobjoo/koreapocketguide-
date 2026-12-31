@@ -132,6 +132,99 @@ PHOTO_CREDITS = {
         "source": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_4.jpg",
         "notes": ["cropped"],
     },
+    # Round 2 (2026-12-31, Pachat #106): remaining AI images replaced with real
+    # Wikimedia Commons photographs (13 photos, kpg-real-final.md).
+    "/assets/images/guides/papago-translation-app-korea/cover.webp": {
+        "author": "Arumdaum",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Gugil_Ttaro_gukbap.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/korea-travel-apps-before-you-fly/03.webp": {
+        "author": "LittleT889",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%EC%86%8C%EB%A8%B8%EB%A6%AC%EA%B5%AD%EB%B0%A5.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/korean-convenience-store-guide/01.webp": {
+        "author": "lazy fri13th",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:24_hours_Ramyeon_Ramen_convenience_store_(South_Korea).jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/korean-convenience-store-guide/02.webp": {
+        "author": "최광모",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20150209%ED%8E%B8%EC%9D%98%EC%A0%90288.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/tmoney-vs-climate-card/cover.webp": {
+        "author": "MNXANL",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:202403_Concourse_of_Hongik_University_Station.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/tmoney-vs-climate-card/01.webp": {
+        "author": "Takeshi Aida from Hong Kong, Hong Kong",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Seoul_Metro_2000_(4th-gen),_Line_2,_Gangbyeon_(20250817).jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/tmoney-vs-climate-card/02.webp": {
+        "author": "MatthieuRicard",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2020-03-13_19.25.30_%EA%B0%95%EC%9B%90%EB%8F%84_%EC%9B%90%EC%A3%BC%EC%8B%9C_%EB%82%A8%EC%9B%90%EB%A1%9C527%EB%B2%88%EA%B8%B8.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/paying-in-south-korea-foreigner/cover.webp": {
+        "author": "Asacyan",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gwangmyeong_01.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/paying-in-south-korea-foreigner/02.webp": {
+        "author": "Choikwangmo25",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2025-10-14_17.17.07_Incheon_International_Airport.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/kakaomap-naver-map-english/01.webp": {
+        "author": "S h y numis",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ikseon-dong_%EC%9D%B5%EC%84%A0%EB%8F%99_October_1_2020_10.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/kakaomap-naver-map-english/02.webp": {
+        "author": "Striker9498",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:20250108_%EC%84%9C%EC%9A%B8%EC%97%AD.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp": {
+        "author": "MNXANL",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:202403_AREX_Outbound_Platform_of_Hongik_University_Station.jpg",
+        "notes": ["cropped"],
+    },
+    "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/03.webp": {
+        "author": "Striker9498",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:20241230_GTX-A_%EC%84%9C%EC%9A%B8%EC%97%AD_%ED%99%98%EC%8A%B9%ED%86%B5%EB%A1%9C2.jpg",
+        "notes": ["cropped"],
+    },
 }
 
 CATEGORIES = [
@@ -144,7 +237,7 @@ CATEGORIES = [
             "and how to navigate with Naver Map and KakaoMap in English."
         ),
         "image": "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp",
-        "image_alt": "An airport express train waiting at the platform at Incheon Airport",
+        "image_alt": "AREX platform at Hongik University Station with a sign toward Incheon International Airport",
     },
     {
         "slug": "money-tax",
@@ -155,7 +248,7 @@ CATEGORIES = [
             "and how to claim your VAT refund before you fly home."
         ),
         "image": "/assets/images/guides/paying-in-south-korea-foreigner/cover.webp",
-        "image_alt": "A hand tapping a card on a cafe payment terminal beside a cup of coffee",
+        "image_alt": "Ticket and transit card top-up machines under a subway map",
     },
     {
         "slug": "apps-connectivity",
@@ -212,13 +305,13 @@ CAT_I18N = {
             "name": "Transporte y mapas",
             "blurb": "Traslados desde el aeropuerto, b\u00e1sicos de metro y autob\u00fas, tarjetas de transporte y las apps de mapas que s\u00ed funcionan en Corea.",
             "desc": "C\u00f3mo ir del aeropuerto a Se\u00fal, qu\u00e9 tarjeta de transporte te conviene seg\u00fan tu viaje y c\u00f3mo moverte con Naver Map y KakaoMap en ingl\u00e9s.",
-            "image_alt": "Un tren expr\u00e9s del aeropuerto esperando en el and\u00e9n del Aeropuerto de Incheon",
+            "image_alt": "Un and\u00e9n del AREX en la estaci\u00f3n de la Universidad Hongik con un cartel hacia el Aeropuerto Internacional de Incheon",
         },
         "money-tax": {
             "name": "Dinero e impuestos",
             "blurb": "Tarjetas, efectivo, tarjetas prepago, cajeros, devoluci\u00f3n de impuestos y las reglas de dinero que los visitantes aprenden a las malas.",
             "desc": "Pagar en Corea sin sorpresas: tarjetas extranjeras, efectivo, WOWPASS, cajeros, propinas y c\u00f3mo reclamar tu reembolso de IVA antes de volar a casa.",
-            "image_alt": "Una mano pasando una tarjeta por un peque\u00f1o dat\u00f3fono de cafeter\u00eda junto a un caf\u00e9 con leche",
+            "image_alt": "M\u00e1quinas expendedoras de billetes y de recarga de tarjetas de transporte bajo un mapa del metro",
         },
         "apps-connectivity": {
             "name": "Apps y conectividad",
@@ -238,13 +331,13 @@ CAT_I18N = {
             "name": "\u4ea4\u901a\u30fb\u5730\u56f3",
             "blurb": "\u7a7a\u6e2f\u304b\u3089\u306e\u30a2\u30af\u30bb\u30b9\u3001\u5730\u4e0b\u9244\u30fb\u30d0\u30b9\u306e\u57fa\u672c\u3001\u4ea4\u901a\u30ab\u30fc\u30c9\u3001\u305d\u3057\u3066\u97d3\u56fd\u3067\u672c\u5f53\u306b\u4f7f\u3048\u308b\u5730\u56f3\u30a2\u30d7\u30ea\u3002",
             "desc": "\u7a7a\u6e2f\u304b\u3089\u30bd\u30a6\u30eb\u3078\u306e\u884c\u304d\u65b9\u3001\u65c5\u884c\u30b9\u30bf\u30a4\u30eb\u5225\u306b\u304a\u5f97\u306a\u4ea4\u901a\u30ab\u30fc\u30c9\u3001Naver Map\u3068KakaoMap\u3092\u82f1\u8a9e\u3067\u4f7f\u3046\u30b3\u30c4\u3002",
-            "image_alt": "\u4ec1\u5ddd\u7a7a\u6e2f\u306e\u30db\u30fc\u30e0\u306b\u505c\u8eca\u4e2d\u306e\u7a7a\u6e2f\u7279\u6025\u5217\u8eca",
+            "image_alt": "仁川国際空港方面の案内が出た弘大入口駅のAREXホーム",
         },
         "money-tax": {
             "name": "\u304a\u91d1\u30fb\u7a0e\u91d1",
             "blurb": "カード、現金、プリペイドカード、ATM、税金還付——旅行者がつまずきがちなお金のルール。",
             "desc": "\u97d3\u56fd\u3067\u9a5a\u304b\u305a\u306b\u652f\u6255\u3046\u305f\u3081\u306b\uff1a\u6d77\u5916\u30ab\u30fc\u30c9\u3001\u73fe\u91d1\u3001WOWPASS\u3001ATM\u3001\u30c1\u30c3\u30d7\u3001\u305d\u3057\u3066\u5e30\u56fd\u524d\u306b\u53d7\u3051\u53d6\u308b\u4ed8\u52a0\u4fa1\u5024\u7a0e\u306e\u9084\u4ed8\u65b9\u6cd5\u3002",
-            "image_alt": "\u30b3\u30fc\u30d2\u30fc\u306e\u96a3\u3067\u30ab\u30d5\u30a7\u306e\u652f\u6255\u3044\u7aef\u672b\u306b\u30ab\u30fc\u30c9\u3092\u304b\u3056\u3059\u624b",
+            "image_alt": "地下鉄路線図の下に並ぶ、きっぷ販売機と交通カードのチャージ機",
         },
         "apps-connectivity": {
             "name": "\u30a2\u30d7\u30ea\u30fb\u901a\u4fe1",
@@ -357,8 +450,9 @@ UI = {
         "credit_photo": "Photo:",
         "credit_notes": {"cropped": "cropped", "plate": "licence plate blurred"},
         "credit_source": "Wikimedia Commons",
+        "sources_label": "Sources",
         "tile_kakao_alt": "Street-name sign for Bukchon-ro 11da-gil in Korean, English, Chinese and Japanese",
-        "tile_tmoney_alt": "A hand tapping a transit card on a Seoul subway turnstile reader",
+        "tile_tmoney_alt": "Concourse of Hongik University Station in Seoul with fare gates",
         "tile_daily_alt": "A GS25 convenience store lit up at night in Wonju, South Korea",
         "hero_tags": [
             ("Airport to Seoul", "/guides/incheon-airport-to-seoul-arex-vs-bus/"),
@@ -444,8 +538,9 @@ UI = {
         "credit_photo": "Foto:",
         "credit_notes": {"cropped": "recortada", "plate": "matr\u00edcula difuminada"},
         "credit_source": "Wikimedia Commons",
+        "sources_label": "Fuentes",
         "tile_kakao_alt": "Placa con el nombre de la calle Bukchon-ro 11da-gil en coreano, ingl\u00e9s, chino y japon\u00e9s",
-        "tile_tmoney_alt": "Una mano pasando una tarjeta de transporte por un lector de torniquete del metro de Se\u00fal",
+        "tile_tmoney_alt": "Vest\u00edbulo de la estaci\u00f3n de la Universidad Hongik en Se\u00fal con torniquetes",
         "tile_daily_alt": "Una tienda de conveniencia GS25 iluminada de noche en Wonju, Corea del Sur",
         "hero_tags": [
             ("Aeropuerto a Se\u00fal", "/guides/incheon-airport-to-seoul-arex-vs-bus/"),
@@ -531,8 +626,9 @@ UI = {
         "credit_photo": "写真:",
         "credit_notes": {"cropped": "トリミング済み", "plate": "ナンバープレート加工あり"},
         "credit_source": "Wikimedia Commons",
+        "sources_label": "出典",
         "tile_kakao_alt": "韓国語・英語・中国語・日本語で書かれた北村路11ダギルの道路名表示板",
-        "tile_tmoney_alt": "\u30bd\u30a6\u30eb\u306e\u5730\u4e0b\u9244\u6539\u672d\u306e\u8aad\u307f\u53d6\u308a\u90e8\u306b\u4ea4\u901a\u30ab\u30fc\u30c9\u3092\u304b\u3056\u3059\u624b",
+        "tile_tmoney_alt": "改札が並ぶソウル・弘大入口駅（ホンデイック）のコンコース",
         "tile_daily_alt": "夜に明るく灯る韓国・原州（ウォンジュ）のGS25コンビニ",
         "hero_tags": [
             ("\u7a7a\u6e2f\u304b\u3089\u30bd\u30a6\u30eb\u3078", "/guides/incheon-airport-to-seoul-arex-vs-bus/"),
@@ -1074,7 +1170,7 @@ def render_markdown(md: str, lang: str = "en"):
 # --------------------------------------------------------------------------
 # Content loading
 # --------------------------------------------------------------------------
-I18N_OVERRIDE_KEYS = ("title", "description", "keywords", "cover_alt", "cover_caption", "date", "updated")
+I18N_OVERRIDE_KEYS = ("title", "description", "keywords", "cover_alt", "cover_caption", "date", "updated", "sources")
 
 
 def _translation_path(lang: str, kind: str, slug: str) -> Path:
@@ -1126,6 +1222,7 @@ def load_posts(lang: str = "en"):
             "cover": str(src_meta.get("cover") or ""),
             "cover_alt": str(src_meta.get("cover_alt") or src_meta["title"]),
             "cover_caption": str(src_meta.get("cover_caption") or ""),
+            "sources": str(src_meta.get("sources", "")).strip(),
             "body": views,
             "headings": headings,
             "words": words,
@@ -2029,6 +2126,16 @@ def build_post(p, posts, lang="en"):
     if len(h2_positions) >= 2:
         pos = h2_positions[1]
         body_html = body_html[:pos] + f"\n{IN_ARTICLE_ADSENSE_SLOT}\n" + body_html[pos:]
+
+    # Collapsible plain-text attribution at the very bottom of the guide body
+    # (Pachat #101 + #52788): closed by default it shows only the tiny word
+    # "Sources" (ES "Fuentes", JA "出典"); clicking reveals the org list, no links.
+    if p.get("sources"):
+        src_label = UI[lang]["sources_label"]
+        body_html = body_html.rstrip() + (
+            f'\n<details class="guide-sources"><summary>{esc(src_label)}</summary>'
+            f'<p>{esc(p["sources"])}</p></details>'
+        )
 
     qas = extract_faq(p["body"])
     faq_ld = faq_schema(qas) if qas else None

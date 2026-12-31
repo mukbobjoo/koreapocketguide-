@@ -7,8 +7,8 @@ category: transport-maps
 slug: incheon-airport-to-seoul-arex-vs-bus
 keywords: "Aeropuerto de Incheon a Seúl, tarifa AREX Express 2026, tarifa autobús limusina aeropuerto, AREX con paradas, taxi Aeropuerto de Incheon"
 cover: /assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/cover.webp
-cover_alt: "Un tren exprés del aeropuerto esperando en el andén del Aeropuerto de Incheon con una viajera y su maleta subiendo"
-cover_caption: "Primera parada tras el pasillo del avión: el tren del aeropuerto esperando en Incheon, con el sol de la mañana entrando por las ventanas del andén."
+cover_alt: "Andén del AREX en la estación de la Universidad Hongik con un cartel hacia el Aeropuerto Internacional de Incheon"
+cover_caption: "El andén del AREX hacia el Aeropuerto Internacional de Incheon en la estación de la Universidad Hongik."
 ---
 
 Las puertas se abren, el jet lag te golpea y cada cartel del Aeropuerto Internacional de Incheon parece hacer la misma pregunta: ¿tren, autobús o taxi? Me he parado en esa planta de llegadas con una maleta en cada mano, mirando a la vez el cartel del AREX y los paneles de autobuses. Lo que he aprendido es que la elección depende menos del precio que de dónde te alojas y a qué hora aterrizas, y de un detalle que casi todos los visitantes se pierden: el tren del aeropuerto tiene dos servicios que comparten las mismas vías pero casi nada más.
@@ -99,8 +99,6 @@ Los trenes paran antes de medianoche, pero los autobuses nocturnos siguen. Salen
 
 Los autobuses nocturnos son populares y se pueden llenar las noches de viernes y festivos, así que ten un plan de taxi como respaldo.
 
-![Un autobús limusina del aeropuerto en una calle iluminada de Seúl de noche, con faros cálidos reflejándose en el pavimento húmedo](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/02.webp "Cuando pasa el último tren, los autobuses nocturnos (N6000, N6002, N6701, N6703) mantienen Seúl conectada hasta la mañana.")
-
 ## Taxi y llegadas de madrugada
 
 Los taxis cuestan más pero te llevan exactamente a donde vas, puerta a puerta. Si aterrizas con familia o en grupo, o después de que paren los trenes, suele ser el final más tranquilo de un largo día de viaje.
@@ -111,8 +109,7 @@ Los taxis cuestan más pero te llevan exactamente a donde vas, puerta a puerta. 
 - **International Taxi:** un servicio designado por la ciudad de Seúl con conductores que hablan inglés, chino o japonés, con tarifa plana por distrito de Seúl: de ₩70,000 (Gangseo) a ₩95,000 (Songpa y Gangdong) en coche estándar, peajes incluidos. Paradas en **T1 bahía 4C y T2 bahía 3C**; reserve con al menos 48 horas de antelación.
 - **Paradas de taxi normales:** T1 5C, 6C y 6D; T2 7C. Taxis de lujo y jumbo: T1 7C/8C, T2 7D. **No hay recargo por salir de la ciudad** del aeropuerto a Seúl: si un conductor te da un precio fijo muy por encima del taxímetro más los peajes, insiste en el taxímetro.
 
-![El antiguo edificio de ladrillo y cristal de la Estación de Seúl al atardecer, con taxis naranjas esperando en la parada de fuera](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/03.webp "La Estación de Seúl al atardecer, donde llegan los últimos trenes y toma el relevo la parada de taxis.")
-
+![Un amplio pasillo de transbordo dentro de la estación de Seúl](/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/03.webp "Un pasillo de transbordo en la estación de Seúl.")
 ## Paso a paso: qué hacer después de aterrizar
 
 Esta es la pequeña rutina que sigo cada vez que aterrizo, y nunca me ha fallado:
@@ -156,13 +153,3 @@ Solo para bajarte en la T1 o la T2 del Aeropuerto de Incheon si subiste dentro d
 ### ¿Cuál es el último tren del Aeropuerto de Incheon a Seúl?
 
 El último tren con paradas sale de la Terminal 1 a las 23:38 y de la Terminal 2 a las 23:32. El último Express sale a las 22:48 de la T1 y a las 22:40 de la T2. Después de eso, toma un autobús nocturno o un taxi.
-
-## Fuentes
-
-- [AREX – Tren Express](https://www.airportrailroad.com/train/express/introduce)
-- [AREX – Tarifas del tren All-Stop](https://www.airportrailroad.com/train/normal/fare)
-- [Airport Limousine – Tarifas](https://airportlimousine.co.kr/en/sub/sub02_01.php)
-- [Incheon Airport – Guía de taxi](https://www.airport.kr/ap_en/1514/subview.do)
-- [Gobierno Metropolitano de Seúl – Taxi](https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/)
-
-Comprobado en diciembre de 2026. Los precios y las normas pueden cambiar.

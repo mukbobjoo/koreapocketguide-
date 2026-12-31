@@ -9,6 +9,7 @@ keywords: "Korea travel apps, Korea apps without Korean number, Naver Map passpo
 cover: /assets/images/guides/korea-travel-apps-before-you-fly/cover.webp
 cover_alt: "Travelers checking the departure board at Incheon Airport Terminal 2"
 cover_caption: "Departures at Incheon Airport Terminal 2. Set up your apps before you fly, not at the airport."
+sources: "Naver · Kakao · Korea Tourism Organization · CatchTable · Korail · Uber"
 ---
 
 Every December, the same message lands in my KakaoTalk. A friend of a friend is coming to Seoul next month and wants to know which apps to install. Last week it was my cousin: "I land at Incheon on Friday night — do I actually need all these apps, or just Naver Map?"
@@ -46,8 +47,6 @@ You can search places and get directions **without an account** — that alone c
 - **One passport, one account.**
 - The support scope is **reservations, ordering, payments and similar features inside Naver Map (gradually expanding)**. It does not turn your account into a Korean mobile identity. For plain map searching and directions you didn't need it in the first place, so only go through it if you want to book something inside the app.
 
-![An open passport with faded stamps held beside a phone showing a map on a wooden cafe table next to an iced Americano](/assets/images/guides/korea-travel-apps-before-you-fly/01.webp "Passport ready beside the map app — the name and birthday on your Naver account have to match the passport page exactly.")
-
 **A practical tip from using it every day:** Naver Map's English road-name search is the weakest part. When a restaurant found on Google or Instagram won't appear, **paste the Korean name instead** — even one line of hangul narrows results fast. Keep a screenshot of your hotel's Korean address from the booking confirmation; it is still the easiest thing to show a taxi driver.
 
 ## 2. KakaoMap — the second opinion
@@ -65,8 +64,7 @@ Papago is the translation app you'll point at menus and signs. The catch is that
 
 **Test it properly:** after downloading the pack, turn on airplane mode and try one text translation and one voice translation. If both work on the plane, you've solved the basement problem before it happens. For the full breakdown — the menu camera, push-to-talk in noisy shops, the iPhone default-translator trick and a 4-step Wi-Fi checklist — read the dedicated guide: [Papago in Korea: What Works Offline (and Why Your Menu Camera Fails)](/guides/papago-translation-app-korea/).
 
-![AI-generated image of pork soup with rice, radish kimchi and chives on a wooden table](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "AI-generated image. Small soup shops may have Korean-only menus, and Papago's menu camera needs a data connection.")
-
+![A bowl of beef-head gukbap with rice and side dishes on a restaurant table](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "A bowl of somori (beef-head) gukbap with rice and side dishes.")
 ## 4. Taxis: Kakao T vs. k.ride vs. Uber
 
 This is where most people mix things up, because the three apps look the same but handle **payment** completely differently.
@@ -156,15 +154,3 @@ k.ride is **auto-payment only** and adds a **service fee of about 10%** on domes
 ## Local note — the Korean version
 
 If you're a Korean local sending this to a visiting friend or relative, our sister blog keeps a Korean-language, KakaoTalk-ready memo of the same setup: [한국 오는 외국인 친구에게 카톡으로 보내는 필수 앱 세팅 메모](https://koreapocketguide.tistory.com/1). The next step in this series is [Papago in Korea: What Works Offline (and Why Your Menu Camera Fails)](/guides/papago-translation-app-korea/). For the next steps, see how [T-money and the Climate Card compare](/guides/tmoney-vs-climate-card/) and how [paying in South Korea works for foreigners](/guides/paying-in-south-korea-foreigner/).
-
-## Sources and how we checked
-
-- Naver press release and Naver Map help on the June 4, 2026 passport verification for foreign-issued passports (requirements, one passport per account, scope)
-- Kakao Mobility / Kakao T help on overseas-number sign-up (country code, omit the leading 0) and "Pay to Driver"
-- k.ride (Korea Tourism Organization visitor taxi app) terms and help: auto-payment, ~10% service fee, four taxi classes, supported wallets
-- CatchTable Global App Store listing (WADcorp, "CATCHTABLE: Book Restaurants") and deposit/waiting guidance
-- Papago help: offline pack requirements (4GB RAM, four languages, ~495MB), Android 14+ separate voice pack, online-only camera/conversation features
-- Korail announcement of the KORAIL+ launch (August 3, 2026) and the October 1, 2026 booking window change (07:00 KST, two months ahead); korail.com/global non-member booking guidance
-- Uber help on using an existing account in Korea and in-person payment
-
-App requirements, fees and booking rules change. This guide was checked in December 2026 — if something looks different when you open the app, the app's own help pages are the final word.

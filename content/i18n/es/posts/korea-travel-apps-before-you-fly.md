@@ -46,8 +46,6 @@ Puedes buscar lugares y obtener indicaciones **sin cuenta**; eso solo ya cubre a
 - **Un pasaporte, una cuenta.**
 - El alcance de la ayuda es **reservas, pedidos, pagos y funciones similares dentro de Naver Map (en ampliación gradual)**. No convierte tu cuenta en una identidad móvil coreana. Para buscar en el mapa y obtener indicaciones no lo necesitabas desde el principio, así que solo hazlo si quieres reservar algo dentro de la app.
 
-![Un pasaporte abierto con sellos descoloridos sostenido junto a un móvil que muestra un mapa sobre una mesa de madera de cafetería al lado de un americano helado](/assets/images/guides/korea-travel-apps-before-you-fly/01.webp "Pasaporte listo junto a la app de mapas: el nombre y el cumpleaños de tu cuenta de Naver tienen que coincidir exactamente con la página del pasaporte.")
-
 **Un consejo práctico de usarlo todos los días:** la búsqueda por nombre de calle en inglés de Naver Map es su punto más débil. Cuando un restaurante encontrado en Google o Instagram no aparece, **pega el nombre en coreano**: incluso una línea de hangul acota los resultados muy rápido. Guarda una captura de la dirección en coreano de tu hotel desde la confirmación de la reserva; sigue siendo lo más fácil de mostrar a un taxista.
 
 ## 2. KakaoMap: la segunda opinión
@@ -65,8 +63,7 @@ Papago es la app de traducción que apuntarás a menús y carteles. La trampa es
 
 **Pruébalo de verdad:** después de descargar el paquete, activa el modo avión y prueba una traducción de texto y una de voz. Si las dos funcionan en el avión, has resuelto el problema del sótano antes de que ocurra. Para el desglose completo —la cámara del menú, el pulsar para hablar en locales ruidosos, el truco de traductor predeterminado del iPhone y una lista de Wi-Fi de 4 pasos— lee la guía dedicada: [Papago en Corea: qué funciona sin conexión (y por qué falla la cámara del menú)](/guides/papago-translation-app-korea/).
 
-![Imagen generada por IA: sopa de cerdo con arroz, kimchi de rábano y cebollino chino sobre una mesa de madera](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "Imagen generada por IA. Las casas de sopas pequeñas pueden tener el menú solo en coreano, y la cámara del menú de Papago necesita conexión de datos.")
-
+![Un cuenco de gukbap de cabeza de res con arroz y guarniciones sobre una mesa de restaurante](/assets/images/guides/korea-travel-apps-before-you-fly/03.webp "Un cuenco de somori (cabeza de res) gukbap con arroz y guarniciones.")
 ## 4. Taxis: Kakao T vs. k.ride vs. Uber
 
 Aquí es donde mucha gente se lía, porque las tres apps se parecen pero gestionan el **pago** de forma totalmente distinta.
@@ -156,15 +153,3 @@ k.ride es **solo pago automático** y añade un **cargo por servicio de aproxima
 ## Nota local: la versión en coreano
 
 Si eres un local coreano y le envías esto a un amigo o familiar de visita, nuestro blog hermano tiene la versión en coreano y lista para KakaoTalk de esta misma configuración: [한국 오는 외국인 친구에게 카톡으로 보내는 필수 앱 세팅 메모](https://koreapocketguide.tistory.com/1). El siguiente paso de esta serie es [Papago en Corea: qué funciona sin conexión (y por qué falla la cámara del menú)](/guides/papago-translation-app-korea/). Para los siguientes pasos, mira cómo se comparan [T-money y el Climate Card](/guides/tmoney-vs-climate-card/) y cómo funciona [pagar en Corea del Sur para extranjeros](/guides/paying-in-south-korea-foreigner/).
-
-## Fuentes y cómo lo comprobamos
-
-- Nota de prensa de Naver y ayuda de Naver Map sobre la verificación con pasaporte extranjero del 4 de junio de 2026 (requisitos, un pasaporte por cuenta, alcance)
-- Ayuda de Kakao Mobility / Kakao T sobre el registro con número extranjero (código de país, omitir el 0 inicial) y «Pay to Driver»
-- Términos y ayuda de k.ride (app de taxis para visitantes de la Organización de Turismo de Corea): pago automático, cargo por servicio de ~10%, cuatro clases de taxi, monederos compatibles
-- Ficha de App Store de CatchTable Global (WADcorp, «CATCHTABLE: Book Restaurants») y guía sobre depósitos y listas de espera
-- Ayuda de Papago: requisitos del paquete sin conexión (4 GB de RAM, cuatro idiomas, ~495 MB), paquete de voz aparte de Android 14+, funciones de cámara y conversación solo en línea
-- Anuncio de Korail del lanzamiento de KORAIL+ (3 de agosto de 2026) y del cambio de ventana de reserva del 1 de octubre de 2026 (07:00 KST, dos meses antes); guía de reservas de no socios en korail.com/global
-- Ayuda de Uber sobre usar una cuenta existente en Corea y el pago en persona
-
-Los requisitos de las apps, los cargos y las reglas de reserva cambian. Esta guía se comprobó en diciembre de 2026; si algo se ve distinto al abrir la app, las páginas de ayuda de la propia app tienen la última palabra.

@@ -7,8 +7,9 @@ category: money-tax
 slug: paying-in-south-korea-foreigner
 keywords: "paying in Korea, WOWPASS 2026, Korea tax refund, foreign credit card Korea, ATM Korea foreign card"
 cover: /assets/images/guides/paying-in-south-korea-foreigner/cover.webp
-cover_alt: "A hand tapping a terracotta card on a small cafe payment terminal on a wooden counter beside a latte"
-cover_caption: "A card tap at a café counter — it works almost everywhere in Korea, just not at the subway gate."
+cover_alt: "Ticket and transit card top-up machines under a subway map"
+cover_caption: "Ticket and transit card top-up machines at Gwangmyeong Station."
+sources: "VISITKOREA · Seoul Metropolitan Government · Korea Customs Service · Incheon Airport · WOWPASS"
 ---
 
 The first thing I tell any friend before they fly to Seoul is this: bring your normal credit card, because it will work almost everywhere — cafés, convenience stores, taxis, even for a ₩1,100 bottle of water. The second thing I tell them is to also carry a little cash, because there are a few places where that card will quietly not work at all. Korea is one of the easiest countries in the world to spend money in, and one of the most confusing for the first hour. Here is how money actually works here in 2026.
@@ -100,8 +101,7 @@ Korea's VAT is 10%, and visitors can claim most of it back on goods taken out of
 3. **Larger purchases:** keep the refund receipt and the unopened goods. At the airport, go to the tax refund counter or kiosk with your passport, receipt and goods. At Incheon Terminal 1, customs is on the 3rd floor near counters E and J and the refund counter is near Gate 28; at Terminal 2, the counters are near Gates 225, 249 and 274. Staffed counters run 07:00–22:00 and kiosks 24 hours; staffed counters pay won, US dollars, yuan or yen, while kiosks pay won, Alipay or WeChat Pay.
 4. **Leave time for it.** Queues grow before departure banks, and customs may need to see the goods before you check your bags.
 
-![A bright modern airport departure hall in warm morning light with a traveler holding a passport and shopping bag standing near a self-service kiosk](/assets/images/guides/paying-in-south-korea-foreigner/02.webp "Leave a little time before your flight for the tax-refund kiosks at the airport.")
-
+![Inside Incheon International Airport Terminal 2](/assets/images/guides/paying-in-south-korea-foreigner/02.webp "Incheon International Airport Terminal 2. Leave a little time before your flight for tax refunds.")
 Services such as meals, haircuts and massages are not eligible, and duty-free items never carried tax. Opened or used goods can be refused — the slip you receive is the authoritative amount.
 
 ## Tipping, service charges and taxes
@@ -137,11 +137,3 @@ It depends on your card's foreign transaction fee. WOWPASS's rate was about 1.6%
 ### Do you tip in Korea?
 
 No. Tipping is not customary. Some upscale hotels and restaurants add a 10% service charge; check the menu.
-
-## Sources and how we checked
-
-- VISITKOREA (Korea Tourism Organization) payment and tax refund guides; Seoul Metropolitan Government / Visit Seoul payment pages
-- Korea Customs Service tax refund guidance; Presidential Decree 35947 (in force January 2, 2026); Incheon Airport refund counter information
-- WOWPASS official FAQ, exchange-rate table (checked November 23, 2026) and kiosk information
-
-Rules, fees and refund limits change. We checked these details in December 2026 — confirm with official sources before relying on a figure for a large purchase.

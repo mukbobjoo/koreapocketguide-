@@ -7,8 +7,8 @@ category: apps-connectivity
 slug: papago-translation-app-korea
 keywords: "Papago sin conexión, Papago Corea, traducción con cámara Papago, cámara menú Papago, paquete sin conexión Papago 495MB, push-to-talk Papago, Papago iOS 18.4 app de traducción predeterminada, eSIM Corea solo datos, Papago vs Google Translate Corea"
 cover: /assets/images/guides/papago-translation-app-korea/cover.webp
-cover_alt: "Manos sosteniendo un móvil sobre un cuenco humeante de gukbap y platillos, fotografiando la mesa con la cámara"
-cover_caption: "Una mesa de gukbap en Seúl: el menú suele estar solo en hangul, y la cámara del móvil es como la mayoría de los visitantes lo lee."
+cover_alt: "Una bandeja con un cuenco de ttaro gukbap, arroz y tres guarniciones"
+cover_caption: "Ttaro gukbap (sopa y arroz servidos por separado) en un restaurante de gukbap de Corea."
 ---
 
 ¿Descargaste el paquete sin conexión de Papago y creíste que ya estabas listo para cualquier restaurante de callejón en Seúl? Aquí está la trampa de la que los locales siempre avisan a sus amigos: **los modos de cámara y conversación siguen necesitando datos móviles.**
@@ -61,8 +61,6 @@ Si los datos se han caído, la pantalla 1:1 no se abrirá. Cambia a la traducci�
 ### 3. Traducir sin abrir la app: el traductor predeterminado del iPhone
 
 En un iPhone con **iOS 18.4 o posterior**, puedes hacer de Papago la app de traducción predeterminada del sistema: **Ajustes → Apps → Apps predeterminadas → Traducción → Papago**. Después de eso, selecciona texto en KakaoTalk, Safari o Mensajes y toca Traducir: sin foto y sin cambiar de app.
-
-![Un joven viajero con chaqueta gris y auriculares de diadema sentado en la ventana de una cafetería soleada, leyendo una traducción en su móvil junto a una taza de té](/assets/images/guides/papago-translation-app-korea/01.webp "Las ventanas de las cafeterías son el mejor lugar para usar los modos en línea: datos encendidos, ruido bajo.")
 
 ## Antes de volar: la configuración Wi-Fi de 4 pasos
 
@@ -128,12 +126,3 @@ Usa la traducción de texto sin conexión o la de voz de una sola frase, luego g
 Si eres un local coreano y le envías esto a un amigo o familiar de visita, nuestro blog hermano tiene la versión en coreano lista para KakaoTalk de esta guía: [파파고 오프라인 번역, 식당 메뉴판 찍을 땐 안 돼요 (외국인 친구 공유용)](https://koreapocketguide.tistory.com/2).
 
 ¿Es tu primera vez en la serie? Empieza con [7 apps de viaje para Corea que configurar antes de volar](/guides/korea-travel-apps-before-you-fly/), y para la navegación mira [KakaoMap y Naver Map en inglés](/guides/kakaomap-naver-map-english/).
-
-## Fuentes y cómo lo comprobamos
-
-- Ayuda de Naver Papago, «How do you use Offline Translation?» (help.naver.com, servicio 16448): traducción de texto y voz sin conexión; cuatro idiomas (coreano, inglés, japonés, chino simplificado); 4 GB de RAM en Android e iOS; la traducción de voz en Android necesita Android 14 o posterior y un paquete aparte solo de voz; la lista de funciones no disponibles sin conexión (conversación, imagen, web, documento, escritura a mano, reproducción/visualización de pronunciación, diccionario, ajustes de cortesía y glosario)
-- Ayuda de Naver Papago, configuración de la traducción sin conexión: descarga del paquete de idioma (unos 495 MB según la página de ayuda) y la insignia oscura 오프라인 (Offline) que aparece en modo avión
-- Límites de Papago web (papago.naver.com): traducción de texto hasta 3,000 caracteres sin iniciar sesión; la traducción de imágenes requiere iniciar sesión, hasta 30 imágenes al mes (se reinicia el día 1, KST), archivos de hasta 20 MB
-- Apple, iOS 18.4: elegir una app de traducción predeterminada (Ajustes → Apps → Apps predeterminadas → Traducción)
-
-Los requisitos de las apps, los tamaños de los paquetes y los límites cambian. Esta guía se comprobó en diciembre de 2026: si algo se ve distinto al abrir la app, las páginas de ayuda de Papago tienen la última palabra.

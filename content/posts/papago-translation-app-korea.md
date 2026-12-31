@@ -7,8 +7,9 @@ category: apps-connectivity
 slug: papago-translation-app-korea
 keywords: "Papago offline, Papago Korea, Papago camera translation, Papago menu camera, Papago offline pack 495MB, Papago push-to-talk, Papago iOS 18.4 default translation app, Korea eSIM data only, Papago vs Google Translate Korea"
 cover: /assets/images/guides/papago-translation-app-korea/cover.webp
-cover_alt: "Hands holding a phone over a steaming bowl of gukbap and side dishes, photographing the table with the camera"
-cover_caption: "A gukbap table in Seoul — the menu is often hangul-only, and the phone camera is how most visitors read it."
+cover_alt: "A tray with a bowl of ttaro gukbap, rice and three side dishes"
+cover_caption: "Ttaro gukbap (soup and rice served separately) at a gukbap restaurant in Korea."
+sources: "Naver Papago · Apple"
 ---
 
 Downloaded Papago's offline pack and thought you were set for every alley restaurant in Seoul? Here's the catch locals always warn friends about: **camera and conversation modes still need mobile data.**
@@ -61,8 +62,6 @@ If the data has dropped out, the 1:1 screen won't open. Switch to single-sentenc
 ### 3. Translate without opening the app — iPhone default translator
 
 On an iPhone running **iOS 18.4 or later**, you can make Papago the system's default translation app: **Settings → Apps → Default Apps → Translation → Papago**. After that, select text in KakaoTalk, Safari or Messages and tap Translate — no photo, no app switching.
-
-![A young traveler in a grey jacket and over-ear headphones sitting at a sunlit cafe window, reading a translation on his phone next to a mug of tea](/assets/images/guides/papago-translation-app-korea/01.webp "Cafe windows are the easiest place to use the online modes — data on, noise down.")
 
 ## Before you fly: the 4-step Wi-Fi setup
 
@@ -128,12 +127,3 @@ Use offline text translation or single-sentence voice translation, then turn the
 If you're a Korean local sending this to a visiting friend or relative, our sister blog has the KakaoTalk-ready Korean version of this guide: [파파고 오프라인 번역, 식당 메뉴판 찍을 땐 안 돼요 (외국인 친구 공유용)](https://koreapocketguide.tistory.com/2).
 
 New to the series? Start with [7 Korea Travel Apps to Set Up Before You Fly](/guides/korea-travel-apps-before-you-fly/), and for navigation see [KakaoMap & Naver Map in English](/guides/kakaomap-naver-map-english/).
-
-## Sources and how we checked
-
-- Naver Papago Help, "How do you use Offline Translation?" (help.naver.com, service 16448): offline text and voice translation; four languages (Korean, English, Japanese, Simplified Chinese); 4GB RAM on Android and iOS; Android voice translation needs Android 14+ and an additional voice-only pack; the list of features unavailable offline (conversation, image, website, document, handwriting, pronunciation playback/display, dictionary, honorifics and glossary settings)
-- Naver Papago Help, offline translation setup: language pack download (about 495MB on the help page) and the dark 오프라인 (Offline) badge shown in airplane mode
-- Papago web (papago.naver.com) limits: text translation up to 3,000 characters without login; image translation requires login, up to 30 images per month (resets on the 1st, KST), files up to 20MB
-- Apple, iOS 18.4: choosing a default translation app (Settings → Apps → Default Apps → Translation)
-
-App requirements, pack sizes and limits change. This guide was checked in December 2026 — if something looks different when you open the app, Papago's own help pages are the final word.
