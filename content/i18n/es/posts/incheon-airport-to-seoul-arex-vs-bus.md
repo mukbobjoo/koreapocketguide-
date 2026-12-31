@@ -157,11 +157,12 @@ Solo para bajarte en la T1 o la T2 del Aeropuerto de Incheon si subiste dentro d
 
 El último tren con paradas sale de la Terminal 1 a las 23:38 y de la Terminal 2 a las 23:32. El último Express sale a las 22:48 de la T1 y a las 22:40 de la T2. Después de eso, toma un autobús nocturno o un taxi.
 
-## Fuentes y cómo lo comprobamos
+## Fuentes
 
-- Tarifas oficiales, horarios y condiciones del billete Express del AREX (airportrailroad.com, comprobado en diciembre de 2026)
-- Guías oficiales de autobuses y taxis del Aeropuerto Internacional de Incheon (airport.kr, comprobadas en diciembre de 2026)
-- Guía de tarifas de Airport Limousine Co. (comprobada en diciembre de 2026)
-- Tarifas de taxi del Gobierno Metropolitano de Seúl y tarifas planas de International Taxi (comprobadas en diciembre de 2026)
+- [AREX – Tren Express](https://www.airportrailroad.com/train/express/introduce)
+- [AREX – Tarifas del tren All-Stop](https://www.airportrailroad.com/train/normal/fare)
+- [Airport Limousine – Tarifas](https://airportlimousine.co.kr/en/sub/sub02_01.php)
+- [Incheon Airport – Guía de taxi](https://www.airport.kr/ap_en/1514/subview.do)
+- [Gobierno Metropolitano de Seúl – Taxi](https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/)
 
-Las tarifas, los horarios y los números de parada cambian con la temporada. Comprobamos estas cifras en diciembre de 2026: revisa la página del operador el día que vueles.
+Comprobado en diciembre de 2026. Los precios y las normas pueden cambiar.

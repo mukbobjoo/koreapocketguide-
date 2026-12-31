@@ -157,11 +157,12 @@ Only for getting off at Incheon Airport T1 or T2 if you boarded inside Seoul. Yo
 
 The last all-stop train leaves Terminal 1 at 23:38 and Terminal 2 at 23:32. The last Express leaves at 22:48 from T1 and 22:40 from T2. After that, take a night bus or a taxi.
 
-## Sources and how we checked
+## Sources
 
-- AREX official fares, timetable and Express ticket terms (airportrailroad.com, checked December 2026)
-- Incheon International Airport official bus and taxi guides (airport.kr, checked December 2026)
-- Airport Limousine Co. fare guide (checked December 2026)
-- Seoul Metropolitan Government taxi fares and International Taxi flat fares (checked December 2026)
+- [AREX – Express Train](https://www.airportrailroad.com/train/express/introduce)
+- [AREX – All-Stop Train Fares](https://www.airportrailroad.com/train/normal/fare)
+- [Airport Limousine – Fares](https://airportlimousine.co.kr/en/sub/sub02_01.php)
+- [Incheon Airport – Taxi Guide](https://www.airport.kr/ap_en/1514/subview.do)
+- [Seoul Metropolitan Government – Taxi](https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/)
 
-Fares, timetables and stop numbers change with the season. We checked these figures in December 2026 — check the operator's page on the day you fly.
+Checked December 2026. Prices and rules can change.

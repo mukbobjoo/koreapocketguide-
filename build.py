@@ -355,7 +355,7 @@ UI = {
         "hero_alt": HERO_IMAGE_ALT,
         "hero_caption": HERO_CAPTION,
         "credit_photo": "Photo:",
-        "credit_notes": {"cropped": "cropped and resized", "plate": "licence plate blurred"},
+        "credit_notes": {"cropped": "cropped", "plate": "licence plate blurred"},
         "credit_source": "Wikimedia Commons",
         "tile_kakao_alt": "Street-name sign for Bukchon-ro 11da-gil in Korean, English, Chinese and Japanese",
         "tile_tmoney_alt": "A hand tapping a transit card on a Seoul subway turnstile reader",
@@ -442,7 +442,7 @@ UI = {
         "hero_alt": "Casas hanok a lo largo de Bukchon-ro 11-gil en Se\u00fal con la luz de primera hora de la ma\u00f1ana",
         "hero_caption": "Luz de primera hora de la ma\u00f1ana en Bukchon-ro 11-gil, un callej\u00f3n de hanok en Se\u00fal.",
         "credit_photo": "Foto:",
-        "credit_notes": {"cropped": "recortada y redimensionada", "plate": "matr\u00edcula difuminada"},
+        "credit_notes": {"cropped": "recortada", "plate": "matr\u00edcula difuminada"},
         "credit_source": "Wikimedia Commons",
         "tile_kakao_alt": "Placa con el nombre de la calle Bukchon-ro 11da-gil en coreano, ingl\u00e9s, chino y japon\u00e9s",
         "tile_tmoney_alt": "Una mano pasando una tarjeta de transporte por un lector de torniquete del metro de Se\u00fal",
@@ -529,8 +529,8 @@ UI = {
         "hero_alt": "早朝の光に照らされたソウル・北村路11ギル沿いの韓屋",
         "hero_caption": "早朝の光が差すソウルの北村路11ギル。韓屋が並ぶ路地です。",
         "credit_photo": "写真:",
-        "credit_notes": {"cropped": "トリミング・リサイズあり", "plate": "ナンバープレート加工あり"},
-        "credit_source": "ウィキメディア・コモンズ",
+        "credit_notes": {"cropped": "トリミング済み", "plate": "ナンバープレート加工あり"},
+        "credit_source": "Wikimedia Commons",
         "tile_kakao_alt": "韓国語・英語・中国語・日本語で書かれた北村路11ダギルの道路名表示板",
         "tile_tmoney_alt": "\u30bd\u30a6\u30eb\u306e\u5730\u4e0b\u9244\u6539\u672d\u306e\u8aad\u307f\u53d6\u308a\u90e8\u306b\u4ea4\u901a\u30ab\u30fc\u30c9\u3092\u304b\u3056\u3059\u624b",
         "tile_daily_alt": "夜に明るく灯る韓国・原州（ウォンジュ）のGS25コンビニ",
@@ -758,9 +758,11 @@ def dim_attrs(src: str) -> str:
 
 
 def credit_html(src: str, lang: str = "en") -> str:
-    """Attribution line for a credited photo: author, license link, modification
-    note and source link. Rendered inside the figure's figcaption (and under the
-    homepage hero / category banner) so it stays with the photo."""
+    """Attribution line for a credited photo in the standard form
+    `Photo: <author> / Wikimedia Commons (<licence>), <modifications>`:
+    the source name links to the Commons file page and the licence label links
+    to the Creative Commons deed. Rendered inside the figure's figcaption, the
+    category banner and (overlaid bottom-left) the homepage hero photo card."""
     c = PHOTO_CREDITS.get(src)
     if not c:
         return ""
@@ -768,10 +770,10 @@ def credit_html(src: str, lang: str = "en") -> str:
     notes = [t["credit_notes"][n] for n in c.get("notes", ()) if n in t["credit_notes"]]
     tail = ", " + ", ".join(notes) if notes else ""
     return (
-        f'<span class="photo-credit">{esc(t["credit_photo"])} {esc(c["author"])}, '
-        f'<a href="{esc(c["license_url"])}" target="_blank" rel="noopener license">{esc(c["license"])}</a>'
-        f'{esc(tail)} &middot; '
-        f'<a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(t["credit_source"])}</a></span>'
+        f'<span class="photo-credit">{esc(t["credit_photo"])} {esc(c["author"])} / '
+        f'<a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(t["credit_source"])}</a> '
+        f'(<a href="{esc(c["license_url"])}" target="_blank" rel="noopener license">{esc(c["license"])}</a>)'
+        f'{esc(tail)}</span>'
     )
 
 
@@ -1719,12 +1721,27 @@ def build_home(posts, lang="en"):
         loading = "eager" if i < 2 else "lazy"
         badges = "".join(f'<span class="pill {cls}">{esc(label)}</span>' for label, cls in tile["pills"])
         if tile["kind"] == "full":
-            tiles.append(
-                f"""<a class="hero-tile hero-tile--full" href="{tile['href']}">
+            credit = credit_html(tile["image"], lang)
+            if credit:
+                # Credited photo: <a> cannot nest inside <a>, so the card is a
+                # wrapper <div> holding the overlay link plus a sibling credit
+                # line pinned to the bottom-left corner of the photo.
+                tiles.append(
+                    f"""<div class="hero-tile hero-tile--full hero-tile--credited">
+        <a class="hero-tile-link" href="{tile['href']}">
+          <img class="tile-img" src="{esc(img_url(tile['image']))}" alt="{esc(tile['alt'])}"{dim_attrs(tile['image'])} loading="{loading}" decoding="async">
+          <span class="tile-badges">{badges}</span>
+        </a>
+        <p class="hero-credit">{credit}</p>
+      </div>"""
+                )
+            else:
+                tiles.append(
+                    f"""<a class="hero-tile hero-tile--full" href="{tile['href']}">
         <img class="tile-img" src="{esc(img_url(tile['image']))}" alt="{esc(tile['alt'])}"{dim_attrs(tile['image'])} loading="{loading}" decoding="async">
         <span class="tile-badges">{badges}</span>
       </a>"""
-            )
+                )
         else:
             tiles.append(
                 f"""<a class="hero-tile hero-tile--boxed" href="{tile['href']}">
@@ -1800,9 +1817,6 @@ def build_home(posts, lang="en"):
       <div class="hero-grid" role="group" aria-label="{esc(t['hero_grid_label'])}">
       {hero_tiles}
       </div>
-    </div>
-    <div class="wrap hero-credit-row">
-      <p class="hero-credit">{credit_html(HERO_IMAGE, lang)}</p>
     </div>
   </section>
 

@@ -157,11 +157,12 @@ AREX直通列車（직통열차）は、仁川空港からソウル駅までノ�
 
 最終の一般列車は第1ターミナルを23:38、第2ターミナルを23:32に出ます。最終の直通はT1を22:48、T2を22:40に出ます。その後は深夜バスかタクシーをご利用ください。
 
-## 出典と確認方法
+## 出典
 
-- AREX公式の運賃・時刻表・直通チケット規約（airportrailroad.com、2026年12月確認）
-- 仁川国際空港公式のバス・タクシーガイド（airport.kr、2026年12月確認）
-- 空港リムジン社の運賃ガイド（2026年12月確認）
-- ソウル特別市のタクシー運賃とInternational Taxiの定額運賃（2026年12月確認）
+- [AREX – 直通列車](https://www.airportrailroad.com/train/express/introduce)
+- [AREX – 一般列車の運賃](https://www.airportrailroad.com/train/normal/fare)
+- [空港リムジン – 運賃](https://airportlimousine.co.kr/en/sub/sub02_01.php)
+- [仁川空港 – タクシーガイド](https://www.airport.kr/ap_en/1514/subview.do)
+- [ソウル特別市 – タクシー](https://english.seoul.go.kr/policy/transportation/modes-of-transport/taxi/)
 
-運賃、時刻表、乗り場番号は季節によって変わります。当記事の数字は2026年12月に確認しました。フライト当日に運営者のページでご確認ください。
+2026年12月確認。料金やルールは変わる場合があります。

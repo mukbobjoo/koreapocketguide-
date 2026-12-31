@@ -36,6 +36,8 @@ class Parser(HTMLParser):
         self.imgs = []
         self.counts = {}
         self.anchors = []
+        self.anchor_depth = 0
+        self.nested_anchors = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -44,10 +46,17 @@ class Parser(HTMLParser):
             if u:
                 self.refs.append((tag, u))
         if tag == "a":
+            if self.anchor_depth > 0:
+                self.nested_anchors += 1
+            self.anchor_depth += 1
             self.anchors.append(a)
         if tag == "img":
             self.imgs.append(a)
         self.counts[tag] = self.counts.get(tag, 0) + 1
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.anchor_depth > 0:
+            self.anchor_depth -= 1
 
     def handle_startendtag(self, tag, attrs):
         self.handle_starttag(tag, attrs)
@@ -85,6 +94,11 @@ def main():
         is_404 = rel.as_posix() == "404.html"
         p = Parser()
         p.feed(s)
+        if p.nested_anchors:
+            errors.append(f"{rel}: nested <a> inside <a> ({p.nested_anchors})")
+        p.close()
+        if p.anchor_depth:
+            errors.append(f"{rel}: unclosed <a> ({p.anchor_depth})")
 
         # --- links & images ---
         for tag, u in p.refs:
@@ -304,10 +318,12 @@ def main():
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{home.relative_to(PUB)}: bad search index JSON: {e}")
 
-    # credited photos (batch-1 Wikimedia Commons replacements): every figure that
-    # shows one carries the author + license link + source link + modification note,
-    # the homepage hero has its own credit line, and the HTML references the new
-    # file by its content-hash ?v= so the CDN cache is bypassed.
+    # credited photos (batch-1 Wikimedia Commons replacements): every
+    # photo-credit line uses the standard form
+    #   Photo: <author> / Wikimedia Commons (<licence>), <modifications>
+    # with Wikimedia Commons linking to the file page and the licence label
+    # linking to the Creative Commons deed; the homepage hero credit sits inside
+    # the top-left Bukchon photo card (not below the grid) and no <a> nests in <a>.
     credited = [
         "/assets/images/site/hero-seoul.webp",
         "/assets/images/guides/incheon-airport-to-seoul-arex-vs-bus/01.webp",
@@ -319,9 +335,19 @@ def main():
         "/assets/images/guides/papago-translation-app-korea/02.webp",
         "/assets/images/guides/paying-in-south-korea-foreigner/01.webp",
     ]
+    credit_re = re.compile(
+        r'<span class="photo-credit">(?:Photo|Foto|写真): [^<]+? / '
+        r'<a href="https://commons\.wikimedia\.org/[^"]+" target="_blank" rel="noopener">Wikimedia Commons</a> '
+        r'\(<a href="https://creativecommons\.org/[^"]+" target="_blank" rel="noopener license">'
+        r'(?:CC BY-SA 4\.0|CC BY-SA 2\.0|CC BY 4\.0|CC0)</a>\)(?:, [^<]+)?</span>'
+    )
     for f in html_files:
         s = f.read_text(encoding="utf-8")
         rel = f.relative_to(PUB)
+        spans = re.findall(r'<span class="photo-credit">.*?</span>', s, re.S)
+        for span in spans:
+            if not credit_re.fullmatch(span):
+                errors.append(f"{rel}: photo-credit not in standard format: {span[:120]!r}")
         for fig in re.findall(r"<figure\b.*?</figure>", s, re.S):
             if any(path + "?v=" in fig for path in credited):
                 if 'class="photo-credit"' not in fig:
@@ -331,6 +357,24 @@ def main():
         if rel.as_posix() in ("index.html", "es/index.html", "ja/index.html"):
             if 'class="hero-credit"' not in s or "hero-seoul.webp" not in s:
                 errors.append(f"{rel}: missing homepage hero photo credit")
+            if "hero-credit-row" in s:
+                errors.append(f"{rel}: old .hero-credit-row below the hero grid is still present")
+            mcard = re.search(r'<div class="hero-tile hero-tile--full hero-tile--credited">(.*?)</div>', s, re.S)
+            if not mcard:
+                errors.append(f"{rel}: hero photo card wrapper for the credited Bukchon photo is missing")
+            else:
+                card = mcard.group(1)
+                if "hero-seoul.webp" not in card:
+                    errors.append(f"{rel}: credited hero card does not contain hero-seoul.webp")
+                if '<p class="hero-credit">' not in card:
+                    errors.append(f"{rel}: hero credit is not inside the Bukchon photo card")
+                if '<span class="photo-credit">' not in card or "Basile Morin" not in card:
+                    errors.append(f"{rel}: hero credit inside the card lacks the Basile Morin credit")
+                before, _, after = card.partition('<p class="hero-credit">')
+                if before.count("<a ") != 1 or "</a>" not in before:
+                    errors.append(f"{rel}: hero card overlay link structure changed unexpectedly")
+                if after.count("<a ") != 2:
+                    errors.append(f"{rel}: hero credit should link to Wikimedia Commons and the licence (2 links)")
     for path in credited:
         fp = PUB / "assets" / path[len("/assets/"):]
         if not fp.exists():
@@ -340,6 +384,51 @@ def main():
         if f"{path}?v={h}" not in all_html:
             errors.append(f"{path}: HTML does not reference current content hash ?v={h}")
 
+    # AREX guide Sources section (EN/ES/JA): new heading, a TOC entry with the
+    # matching anchor, one linked "name – page title" per line and the closing
+    # "Checked December 2026. Prices and rules can change." sentence.
+    sources_expect = {
+        "": {"heading": "Sources", "sentence": "Checked December 2026. Prices and rules can change.", "links": 5,
+             "old": "Sources and how we checked"},
+        "es": {"heading": "Fuentes", "sentence": "Comprobado en diciembre de 2026. Los precios y las normas pueden cambiar.", "links": 5,
+               "old": "Fuentes y cómo lo comprobamos"},
+        "ja": {"heading": "出典", "sentence": "2026年12月確認。料金やルールは変わる場合があります。", "links": 5,
+               "old": "出典と確認方法"},
+    }
+    for prefix, exp in sources_expect.items():
+        sp = PUB / ((prefix + "/") if prefix else "") / "guides" / "incheon-airport-to-seoul-arex-vs-bus" / "index.html"
+        rel2 = sp.relative_to(PUB)
+        s2 = sp.read_text(encoding="utf-8")
+        mh = re.search(r'<h2 id="([^"]+)">' + re.escape(exp["heading"]) + r'</h2>', s2)
+        if not mh:
+            errors.append(f"{rel2}: Sources heading '{exp['heading']}' missing")
+            continue
+        hid = mh.group(1)
+        if f'href="#{hid}">{exp["heading"]}</a>' not in s2:
+            errors.append(f"{rel2}: TOC link for '{exp['heading']}' missing or anchor mismatch (#{hid})")
+        if exp["old"] in s2:
+            errors.append(f"{rel2}: old Sources heading '{exp['old']}' is still present")
+        block = s2[mh.end():]
+        for cut in ("<h2", "</article>"):
+            pos = block.find(cut)
+            if pos != -1:
+                block = block[:pos]
+        ul = re.search(r'<ul>(.*?)</ul>', block, re.S)
+        if not ul:
+            errors.append(f"{rel2}: Sources list missing")
+        else:
+            items = re.findall(r'<li>(.*?)</li>', ul.group(1), re.S)
+            if len(items) < exp["links"]:
+                errors.append(f"{rel2}: Sources list has {len(items)} links, expected >= {exp['links']}")
+            for it in items:
+                if not re.fullmatch(r'<a href="https://[^"]+" target="_blank" rel="noopener">[^<]+</a>', it):
+                    errors.append(f"{rel2}: Sources line is not a single linked name – page title: {it[:90]!r}")
+            for need_host in ("airportrailroad.com", "airportlimousine.co.kr", "airport.kr", "english.seoul.go.kr"):
+                if need_host not in ul.group(1):
+                    errors.append(f"{rel2}: Sources list missing link to {need_host}")
+        if exp["sentence"] not in block:
+            errors.append(f"{rel2}: Sources closing sentence missing ({exp['sentence']!r})")
+
     # CSS hooks
     css = (PUB / "assets/styles.css").read_text(encoding="utf-8")
     for cls in [
@@ -347,7 +436,7 @@ def main():
         ".cta-btn--ghost", ".cta-note", ".pick-grid", ".pick-card", ".pick-name", ".pick-desc",
         ".pick-link", ".affiliate-disclosure-line", ".author-box", ".callout", ".table-wrap",
         ".checklist", ".prose-figure", ".chip", ".lang-switch",
-        ".photo-credit", ".hero-credit-row", ".hero-credit",
+        ".photo-credit", ".hero-credit", ".hero-tile-link",
     ]:
         if cls not in css:
             errors.append(f"styles.css missing {cls}")

@@ -933,17 +933,38 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
 }
 .photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .photo-credit a:hover { color: var(--sky-dark); }
-.hero-credit-row { display: flex; justify-content: flex-end; margin-top: 10px; }
+/* Homepage hero credit: overlaid bottom-left inside the credited photo card
+   (top-left Bukchon photo). A soft dark scrim keeps the small text legible. */
+.hero-tile-link {
+  position: absolute;
+  inset: 0;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.hero-tile-link:focus-visible {
+  outline: 3px solid var(--sky);
+  outline-offset: -3px;
+  border-radius: var(--radius);
+}
 .hero-credit {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
   margin: 0;
-  max-width: 720px;
-  text-align: right;
+  padding: 36px 12px 9px;
+  background: linear-gradient(to top, rgba(15, 23, 42, 0.84) 0%, rgba(15, 23, 42, 0.6) 46%, rgba(15, 23, 42, 0) 100%);
+  color: rgba(255, 255, 255, 0.95);
   font-size: 0.68rem;
   line-height: 1.4;
-  color: var(--muted-2);
+  text-shadow: 0 1px 2px rgba(15, 23, 42, 0.6);
+  pointer-events: none;
 }
-.hero-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-.hero-credit a:hover { color: var(--sky-dark); }
+.hero-credit .photo-credit { margin-top: 0; font-size: inherit; line-height: inherit; color: inherit; }
+.hero-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; pointer-events: auto; }
+.hero-credit a:hover { color: #fff; }
 
 .article-grid {
   display: grid;
@@ -1372,6 +1393,7 @@ a.chip:hover { color: #fff; background: var(--coral-dark); }
   .hero-search .search-icon { left: 14px; }
   .hero-search input { font-size: 0.9rem; }
   .hero-grid { gap: 12px; aspect-ratio: 1.02 / 1; }
+  .hero-credit { padding: 26px 9px 7px; font-size: 0.62rem; line-height: 1.35; }
   .tile-body { padding: 8px 11px 10px; }
   .tile-title { font-size: 0.85rem; }
   .tile-badges { top: 8px; left: 8px; right: 8px; gap: 4px; }
