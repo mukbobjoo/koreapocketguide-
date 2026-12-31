@@ -19,6 +19,10 @@ Vivo en Seúl con mi mujer y nuestro niño pequeño. Cuando la gente me pide «l
 
 > **La versión de 3 líneas:** ① Deja tu SIM de casa encendida y apaga **solo la itinerancia de datos**: tu eSIM de datos puede funcionar mientras los códigos SMS siguen llegando a tu número de casa. ② La **verificación con pasaporte en Naver Map** necesita el pasaporte físico, tu cara y tu nombre en inglés y fecha de nacimiento exactamente como aparecen impresos. ③ **Registra y prueba tu tarjeta extranjera en casa** en Kakao T, CatchTable Global y KORAIL+ antes de embarcar.
 
+<!--html-->
+<p class="affiliate-disclosure-line">Esta guía contiene enlaces de afiliado de proveedores de eSIM. Si compras a través de uno, podemos ganar una pequeña comisión sin coste adicional para ti. <a href="/affiliate-disclosure/">Cómo funciona</a>.</p>
+<!--/html-->
+
 ## Las 7 apps esenciales (y 2 taxis de respaldo) de un vistazo
 
 | App | Para qué sirve | ¿Número coreano 010? | ¿Tarjeta extranjera? | Cuándo configurarla |
@@ -108,6 +112,32 @@ Esta es la única idea que resuelve el problema del aeropuerto: **qué SIM lleva
 Cuando aterrizas, activas tu eSIM de datos y pones **Datos móviles → tu eSIM**. Tu SIM de casa sigue **encendida**, con **la itinerancia de datos DESACTIVADA**, así que nunca tira de datos caros de roaming, pero sigue conectándose a una red local para recibir textos. Así llegan los códigos SMS a tu número de casa mientras los datos vienen de la eSIM. En iPhone es Ajustes → Datos móviles → tu línea de casa → Itinerancia de datos desactivada; en Android, el mismo interruptor está en los ajustes de SIM.
 
 **Una cosa más sobre las tiendas de apps:** estas apps suelen estar disponibles en las App Store y Google Play del extranjero, pero algunas apps coreanas pueden quedar ocultas según los ajustes de país o región de tu tienda. No cambies la región de tu tienda por eso: primero busca una web oficial en inglés o una app sustituta.
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">Selección de socios · eSIM para Corea</p>
+  <p class="cta-title">¿Necesitas una eSIM de datos para esta configuración?</p>
+  <p class="cta-text">Estas apps funcionan mejor si tienes datos desde que aterrizas. Compara tres proveedores asociados de eSIM solo de datos antes de volar y deja activa tu SIM habitual para recibir los códigos SMS.</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">Configuración sencilla y seguridad integrada: buena opción si solo quieres instalar, pagar y salir.</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Conseguir eSIM Saily →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">La mayor variedad de planes y duraciones: fácil de ajustar a una escapada corta o a una estancia más larga en Corea.</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Comparar planes Airalo →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">Vigencia flexible y opciones ilimitadas: práctico si prefieres no contar gigas (los planes ilimitados tienen límite de velocidad por uso razonable).</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">Ver planes Yesim →</a>
+    </div>
+  </div>
+  <p class="cta-note">Las tres son eSIM solo de datos: ninguno de los planes básicos incluye un número de teléfono coreano 010. Enlaces de afiliado: podemos ganar una comisión sin coste adicional para ti. <a href="/affiliate-disclosure/">Cómo funciona</a>.</p>
+</div>
+<!--/html-->
 
 ## La lista de 15 minutos a prueba de aeropuerto
 

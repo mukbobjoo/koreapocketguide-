@@ -16,6 +16,10 @@ The doors slide open, the jet lag hits, and every sign at Incheon International 
 
 > **The short answer:** For a **reserved seat to Seoul Station**, take the **AREX Express** (₩13,000, 43 minutes from Terminal 1). For **the cheapest ride and stops at Hongdae, Gongdeok or Gimpo Airport**, take the **AREX all-stop train** (₩4,750, 59 minutes to Seoul Station). For a **hotel near a limousine bus stop**, take the **airport bus** (₩17,000). For **groups or late-night arrivals**, use a taxi or a night bus.
 
+<!--html-->
+<p class="affiliate-disclosure-line">This guide contains affiliate links for eSIM providers. If you buy through one, we may earn a small commission at no extra cost to you. <a href="/affiliate-disclosure/">Learn more</a>.</p>
+<!--/html-->
+
 ## AREX Express vs all-stop vs bus: side by side
 
 | Option | Fare (adult) | Time to Seoul Station | Good for | Last departure to Seoul |
@@ -126,6 +130,32 @@ This is the little routine I follow every time I land, and it has never let me d
 - [ ] Note your hotel's nearest subway station or limousine bus stop before you land
 - [ ] Buy a T-money card and load it with cash at an arrivals-hall convenience store
 - [ ] Keep your booking confirmation with the Korean address on your phone
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">Partner picks · Korea eSIM</p>
+  <p class="cta-title">Want data as soon as you land?</p>
+  <p class="cta-text">Checking the last train or your bus stop is easier with data on your phone. Compare three data-only eSIM partners and set one up before your flight.</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">Simple setup and built-in security — a good fit if you just want to install, pay and go.</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Get Saily eSIM →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">The widest choice of plans and durations — easy to match a short city trip or a longer Korea stay.</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Compare Airalo plans →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">Flexible validity and unlimited options — handy if you'd rather not count gigabytes (unlimited plans have a fair-use speed limit).</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">See Yesim plans →</a>
+    </div>
+  </div>
+  <p class="cta-note">All three are data-only eSIMs — none of the basic plans includes a Korean 010 phone number. Affiliate links — we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">How this works</a>.</p>
+</div>
+<!--/html-->
 
 ## Which option should you choose?
 

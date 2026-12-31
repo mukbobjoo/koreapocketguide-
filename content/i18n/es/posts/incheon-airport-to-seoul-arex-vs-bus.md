@@ -15,6 +15,10 @@ Las puertas se abren, el jet lag te golpea y cada cartel del Aeropuerto Internac
 
 > **La respuesta corta:** Para un **asiento reservado hasta la Estación de Seúl**, toma el **AREX Express** (₩13,000, 43 minutos desde la Terminal 1). Para **el trayecto más barato y paradas en Hongdae, Gongdeok o el Aeropuerto de Gimpo**, toma el **tren AREX con todas las paradas** (₩4,750, 59 minutos hasta la Estación de Seúl). Para un **hotel cerca de una parada de autobús limusina**, toma el **autobús del aeropuerto** (₩17,000). Para **grupos o llegadas de madrugada**, usa un taxi o un autobús nocturno.
 
+<!--html-->
+<p class="affiliate-disclosure-line">Esta guía contiene enlaces de afiliado de proveedores de eSIM. Si compras a través de uno, podemos ganar una pequeña comisión sin coste adicional para ti. <a href="/affiliate-disclosure/">Cómo funciona</a>.</p>
+<!--/html-->
+
 ## AREX Express vs con paradas vs autobús: lado a lado
 
 | Opción | Tarifa (adulto) | Tiempo a la Estación de Seúl | Ideal para | Última salida a Seúl |
@@ -125,6 +129,32 @@ Esta es la pequeña rutina que sigo cada vez que aterrizo, y nunca me ha fallado
 - [ ] Anota la estación de metro o la parada de autobús limusina más cercana a tu hotel antes de aterrizar
 - [ ] Compra una tarjeta T-money y cárgala en efectivo en una tienda de conveniencia de la sala de llegadas
 - [ ] Ten la confirmación de tu reserva con la dirección en coreano en el móvil
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">Selección de socios · eSIM para Corea</p>
+  <p class="cta-title">¿Quieres tener datos nada más aterrizar?</p>
+  <p class="cta-text">Consultar el último tren o tu parada de autobús es más fácil con datos en el móvil. Compara tres proveedores asociados de eSIM solo de datos y configura una antes del vuelo.</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">Configuración sencilla y seguridad integrada: buena opción si solo quieres instalar, pagar y salir.</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Conseguir eSIM Saily →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">La mayor variedad de planes y duraciones: fácil de ajustar a una escapada corta o a una estancia más larga en Corea.</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Comparar planes Airalo →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">Vigencia flexible y opciones ilimitadas: práctico si prefieres no contar gigas (los planes ilimitados tienen límite de velocidad por uso razonable).</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">Ver planes Yesim →</a>
+    </div>
+  </div>
+  <p class="cta-note">Las tres son eSIM solo de datos: ninguno de los planes básicos incluye un número de teléfono coreano 010. Enlaces de afiliado: podemos ganar una comisión sin coste adicional para ti. <a href="/affiliate-disclosure/">Cómo funciona</a>.</p>
+</div>
+<!--/html-->
 
 ## ¿Qué opción deberías elegir?
 

@@ -20,6 +20,10 @@ I live in Seoul with my wife and our baby boy. When people ask me for "the app l
 
 > **The 3-line version:** ① Leave your home SIM on and switch off **data roaming only** — your data eSIM can run while SMS codes still arrive on your home number. ② **Passport verification on Naver Map** needs the physical passport, your face, and your English name and date of birth exactly as printed. ③ **Register and test your foreign card at home** on Kakao T, CatchTable Global and KORAIL+ before you board.
 
+<!--html-->
+<p class="affiliate-disclosure-line">This guide contains affiliate links for eSIM providers. If you buy through one, we may earn a small commission at no extra cost to you. <a href="/affiliate-disclosure/">Learn more</a>.</p>
+<!--/html-->
+
 ## The 7 essential apps (and 2 taxi backups) at a glance
 
 | App | What it does | Korean 010 number? | Foreign card? | Set it up |
@@ -109,6 +113,32 @@ Here is the single idea that fixes the airport problem: **which SIM carries your
 When you land, you switch on your data eSIM and set **Mobile Data → your eSIM**. Your home SIM stays **on**, with **data roaming OFF** — so it never pulls expensive roaming data, but it still connects to a local network to receive texts. That's how SMS codes reach your home number while your data comes from the eSIM. On iPhone, that is Settings → Cellular → your home line → Data Roaming Off; on Android, the same switch sits in the SIM settings.
 
 **One more thing about app stores:** these apps are generally available in overseas App Store and Google Play stores, but a few Korean apps can be hidden depending on your store's country or region settings. Don't change your store region over it — check for an official English website or a substitute app first.
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">Partner picks · Korea eSIM</p>
+  <p class="cta-title">Need a data eSIM for this setup?</p>
+  <p class="cta-text">These apps are easier to use if you have mobile data as soon as you land. Compare three data-only eSIM partners before you fly, and keep your home SIM on for SMS codes.</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">Simple setup and built-in security — a good fit if you just want to install, pay and go.</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Get Saily eSIM →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">The widest choice of plans and durations — easy to match a short city trip or a longer Korea stay.</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Compare Airalo plans →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">Flexible validity and unlimited options — handy if you'd rather not count gigabytes (unlimited plans have a fair-use speed limit).</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">See Yesim plans →</a>
+    </div>
+  </div>
+  <p class="cta-note">All three are data-only eSIMs — none of the basic plans includes a Korean 010 phone number. Affiliate links — we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">How this works</a>.</p>
+</div>
+<!--/html-->
 
 ## The 15-minute airport-proof checklist
 

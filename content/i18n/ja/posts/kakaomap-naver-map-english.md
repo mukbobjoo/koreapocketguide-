@@ -15,6 +15,10 @@ cover_caption: "ソウルの道路名表示板にはローマ字表記も。地�
 
 > **結論から言うと：** 出発前に **Naver Map** をメイン、**KakaoMap** を予備としてインストールしましょう。Googleマップは口コミや保存した場所の確認に使うのは構いませんが、徒歩案内には使えません。韓国の2つのアプリはどちらも英語で使え、検索やルート検索にアカウントは必要ありません。
 
+<!--html-->
+<p class="affiliate-disclosure-line">このガイドにはeSIM事業者のアフィリエイトリンクが含まれています。そのうちのどれかから購入すると、追加の費用なしで私たちに少額の手数料が入ることがあります。 <a href="/affiliate-disclosure/">詳しくはこちら</a>.</p>
+<!--/html-->
+
 ## 韓国でGoogleマップにできること・できないこと
 
 韓国でGoogleマップはまったく役に立たないわけではありません。基本はこなしてくれますが、地下鉄を降りてからいちばん必要な部分で止まってしまいます。
@@ -65,6 +69,32 @@ cover_caption: "ソウルの道路名表示板にはローマ字表記も。地�
 - [ ] ホテルの名前と韓国語の住所をスクリーンショットで保存する
 - [ ] 両方のアプリで位置情報の利用を許可する
 - [ ] 自宅のWi-Fiにつながっているうちに、ホテルから近くの駅までのルートを1つ試してみる
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">パートナーおすすめ · 韓国eSIM</p>
+  <p class="cta-title">街歩きで地図を使うにはデータ通信が必要です</p>
+  <p class="cta-text">歩きながら検索や道案内を使えるように、出発前にモバイルデータを準備しましょう。提携するデータ専用eSIM 3社を比較できます。</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">設定がシンプルでセキュリティ機能も内蔵。インストールして支払ってすぐ使いたい人に。</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Saily eSIMを入手 →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">プランと期間の選択肢が最も豊富。短い都市旅行から長めの韓国滞在まで合わせやすい。</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Airaloのプランを比較 →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">有効期間が柔軟で無制限プランもあり。ギガ数を気にせず使いたい人に便利（無制限プランには公正利用の速度制限があります）。</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">Yesimのプランを見る →</a>
+    </div>
+  </div>
+  <p class="cta-note">3つともデータ専用eSIMで、基本プランに韓国の010電話番号は含まれません。アフィリエイトリンク — 読者の追加負担なしで手数料が入ることがあります。 <a href="/affiliate-disclosure/">仕組みはこちら</a>.</p>
+</div>
+<!--/html-->
 
 ## アカウントは必要？
 

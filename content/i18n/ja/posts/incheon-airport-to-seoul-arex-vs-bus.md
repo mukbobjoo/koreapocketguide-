@@ -15,6 +15,10 @@ cover_caption: "仁川国際空港方面へのAREXホーム（弘大入口駅）
 
 > **結論から言うと：** ソウル駅まで **座席指定で行く** なら **AREX直通列車**（₩13,000、第1ターミナルから43分）。**もっとも安く、ホンデ・孔徳（コンドク）・金浦空港で降りる** なら **AREX一般列車**（₩4,750、ソウル駅まで59分）。**リムジンバスの停留所の近くのホテル** なら **空港バス**（₩17,000）。**グループや深夜到着** ならタクシーか深夜バスです。
 
+<!--html-->
+<p class="affiliate-disclosure-line">このガイドにはeSIM事業者のアフィリエイトリンクが含まれています。そのうちのどれかから購入すると、追加の費用なしで私たちに少額の手数料が入ることがあります。 <a href="/affiliate-disclosure/">詳しくはこちら</a>.</p>
+<!--/html-->
+
 ## AREX直通 vs 一般列車 vs バス：ひと目で比較
 
 | 選択肢 | 運賃（大人） | ソウル駅までの時間 | 向いている人 | ソウル行き最終便 |
@@ -125,6 +129,32 @@ AREX直通列車（직통열차）は、仁川空港からソウル駅までノ�
 - [ ] 着く前に、ホテルにいちばん近い地下鉄駅かリムジンバス停を確認しておく
 - [ ] 到着ロビーのコンビニでT-moneyカードを買い、現金でチャージする
 - [ ] 韓国語の住所が書かれた予約確認をスマホに入れておく
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">パートナーおすすめ · 韓国eSIM</p>
+  <p class="cta-title">到着してすぐデータ通信を使いたいですか？</p>
+  <p class="cta-text">終電やバス停の確認は、スマホでデータ通信ができると簡単です。提携するデータ専用eSIM 3社を比較して、出発前に設定しておきましょう。</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">設定がシンプルでセキュリティ機能も内蔵。インストールして支払ってすぐ使いたい人に。</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Saily eSIMを入手 →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">プランと期間の選択肢が最も豊富。短い都市旅行から長めの韓国滞在まで合わせやすい。</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Airaloのプランを比較 →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">有効期間が柔軟で無制限プランもあり。ギガ数を気にせず使いたい人に便利（無制限プランには公正利用の速度制限があります）。</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">Yesimのプランを見る →</a>
+    </div>
+  </div>
+  <p class="cta-note">3つともデータ専用eSIMで、基本プランに韓国の010電話番号は含まれません。アフィリエイトリンク — 読者の追加負担なしで手数料が入ることがあります。 <a href="/affiliate-disclosure/">仕組みはこちら</a>.</p>
+</div>
+<!--/html-->
 
 ## どの選択肢を選ぶべき？
 

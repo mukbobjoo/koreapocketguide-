@@ -19,6 +19,10 @@ cover_caption: "仁川空港第2ターミナルの出発ロビー。アプリは
 
 > **3行まとめ：** ① 自宅のSIMはオンにしたまま、**データローミングだけオフ** にする。データはeSIMで使え、SMSコードは自宅の番号に届きます。② **Naver Mapのパスポート認証** には実物のパスポート、顔、そして登録した英語名と生年月日がパスポートの記載と完全に一致している必要があります。③ **海外カードは自宅で登録・テスト** を。Kakao T、CatchTable Global、KORAIL+を搭乗前に確認しましょう。
 
+<!--html-->
+<p class="affiliate-disclosure-line">このガイドにはeSIM事業者のアフィリエイトリンクが含まれています。そのうちのどれかから購入すると、追加の費用なしで私たちに少額の手数料が入ることがあります。 <a href="/affiliate-disclosure/">詳しくはこちら</a>.</p>
+<!--/html-->
+
 ## 必須アプリ7つ（＋タクシーの予備2つ）ひと目で
 
 | アプリ | 役割 | 韓国の010番号が必要？ | 海外カード | 設定するタイミング |
@@ -108,6 +112,32 @@ KTXやSRTに乗るなら、予約アプリが最近変わりました。**2026�
 着いたらデータeSIMをオンにし、**モバイルデータ → 使用する回線をeSIM** にします。自宅のSIMは **オンのまま**、**データローミングはオフ** にしておきます。そうすれば高額なローミングデータを使わずに済み、テキストを受け取るために現地のネットワークにはつながります。これでSMSコードは自宅の番号に届き、データはeSIMから供給されます。iPhoneなら 設定 → モバイル通信 → 自宅の回線 → データローミングをオフ。Androidでも同じスイッチがSIM設定にあります。
 
 **アプリストアについてもうひとつ：** これらのアプリは海外のApp StoreやGoogle Playでもたいてい入手できますが、ストアの国・地域の設定によっては表示されない韓国のアプリもあります。そのためにストアの地域を変える必要はありません。まず公式の英語サイトや代わりのアプリを探しましょう。
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">パートナーおすすめ · 韓国eSIM</p>
+  <p class="cta-title">この設定に使うデータ用eSIMは準備しましたか？</p>
+  <p class="cta-text">これらのアプリは、到着直後からデータ通信ができると使いやすくなります。出発前に提携するデータ専用eSIM 3社を比較し、SMS認証のために自国のSIMもオンのままにしておきましょう。</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">設定がシンプルでセキュリティ機能も内蔵。インストールして支払ってすぐ使いたい人に。</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Saily eSIMを入手 →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">プランと期間の選択肢が最も豊富。短い都市旅行から長めの韓国滞在まで合わせやすい。</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Airaloのプランを比較 →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">有効期間が柔軟で無制限プランもあり。ギガ数を気にせず使いたい人に便利（無制限プランには公正利用の速度制限があります）。</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">Yesimのプランを見る →</a>
+    </div>
+  </div>
+  <p class="cta-note">3つともデータ専用eSIMで、基本プランに韓国の010電話番号は含まれません。アフィリエイトリンク — 読者の追加負担なしで手数料が入ることがあります。 <a href="/affiliate-disclosure/">仕組みはこちら</a>.</p>
+</div>
+<!--/html-->
 
 ## 15分で終わる、空港でも困らないチェックリスト
 

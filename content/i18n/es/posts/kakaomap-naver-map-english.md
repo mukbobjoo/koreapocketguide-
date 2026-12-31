@@ -15,6 +15,10 @@ Todavía me acuerdo de la primera vez que una amiga de visita me llamó desde un
 
 > **La respuesta corta:** Instala **Naver Map** como app principal y **KakaoMap** como respaldo antes de volar. Usa Google Maps para reseñas y lugares guardados si quieres, pero no para caminar. Las dos apps coreanas funcionan en inglés y no necesitas cuenta para buscar ni para obtener indicaciones.
 
+<!--html-->
+<p class="affiliate-disclosure-line">Esta guía contiene enlaces de afiliado de proveedores de eSIM. Si compras a través de uno, podemos ganar una pequeña comisión sin coste adicional para ti. <a href="/affiliate-disclosure/">Cómo funciona</a>.</p>
+<!--/html-->
+
 ## Qué puede y qué no puede hacer Google Maps en Corea
 
 Google Maps no es inútil en Corea. Resuelve lo básico y luego se queda corto justo en lo que más necesitas al bajar del metro.
@@ -65,6 +69,32 @@ En las dos apps, la primera pantalla que veas probablemente estará en coreano h
 - [ ] Guarda una captura con el nombre y la dirección en coreano de tu hotel
 - [ ] Permite el acceso a la ubicación en las dos apps
 - [ ] Prueba una ruta de tu hotel a una estación cercana mientras aún tengas el Wi-Fi de casa
+
+<!--html-->
+<div class="cta-box">
+  <p class="cta-eyebrow">Selección de socios · eSIM para Corea</p>
+  <p class="cta-title">Los mapas necesitan datos en la calle</p>
+  <p class="cta-text">Para buscar lugares y seguir indicaciones mientras caminas, organiza tus datos móviles antes de viajar. Compara tres proveedores asociados de eSIM solo de datos.</p>
+  <div class="pick-grid">
+    <div class="pick-card">
+      <strong class="pick-name">Saily</strong>
+      <span class="pick-desc">Configuración sencilla y seguridad integrada: buena opción si solo quieres instalar, pagar y salir.</span>
+      <a class="pick-link" href="https://saily.tpk.lv/YXATtJ93" rel="sponsored nofollow noopener" target="_blank">Conseguir eSIM Saily →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Airalo</strong>
+      <span class="pick-desc">La mayor variedad de planes y duraciones: fácil de ajustar a una escapada corta o a una estancia más larga en Corea.</span>
+      <a class="pick-link" href="https://airalo.tpk.lv/lkoSpSga" rel="sponsored nofollow noopener" target="_blank">Comparar planes Airalo →</a>
+    </div>
+    <div class="pick-card">
+      <strong class="pick-name">Yesim</strong>
+      <span class="pick-desc">Vigencia flexible y opciones ilimitadas: práctico si prefieres no contar gigas (los planes ilimitados tienen límite de velocidad por uso razonable).</span>
+      <a class="pick-link" href="https://yesim.tpk.lv/FEffSaYE" rel="sponsored nofollow noopener" target="_blank">Ver planes Yesim →</a>
+    </div>
+  </div>
+  <p class="cta-note">Las tres son eSIM solo de datos: ninguno de los planes básicos incluye un número de teléfono coreano 010. Enlaces de afiliado: podemos ganar una comisión sin coste adicional para ti. <a href="/affiliate-disclosure/">Cómo funciona</a>.</p>
+</div>
+<!--/html-->
 
 ## ¿Necesito una cuenta?
 
