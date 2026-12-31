@@ -138,4 +138,4 @@ Cada restaurante fija su propia política de cancelación, que se muestra justo 
 
 Si eres un local coreano y quieres enviarle esto a un amigo o familiar de visita, nuestro blog hermano tiene la versión en coreano lista para KakaoTalk: [캐치테이블 글로벌, 010 번호 없이 서울 맛집 예약·원격 웨이팅 하는 법](https://koreapocketguide.tistory.com/4).
 
-¿Primera vez con la serie? Empieza por [7 apps de viaje para Corea que conviene configurar antes de volar](/guides/korea-travel-apps-before-you-fly/), la [guía de Papago sin conexión](/guides/papago-translation-app-korea/) y [Kakao T sin número coreano: Pay to Driver o k.ride](/guides/kakao-t-foreigners-no-korean-number/).
+¿Primera vez con la serie? Empieza por [7 apps de viaje para Corea que conviene configurar antes de volar](/guides/korea-travel-apps-before-you-fly/), la [guía de Papago sin conexión](/guides/papago-translation-app-korea/) y [Kakao T sin número coreano: Pay to Driver o k.ride](/guides/kakao-t-foreigners-no-korean-number/). Siguiente en la serie: [eSIM vs tarjeta SIM vs pocket Wi-Fi en Corea: ¿cuál deberías comprar?](/guides/korea-esim-vs-sim-vs-pocket-wifi/).

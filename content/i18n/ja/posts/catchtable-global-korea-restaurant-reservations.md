@@ -138,4 +138,4 @@ CatchTableでお店のページを開くと、画面の下にメインボタン�
 
 韓国の方が来訪する友人や親戚に送る場合は、姉妹ブログにKakaoTalkでそのまま送れる韓国語版があります：[캐치테이블 글로벌, 010 번호 없이 서울 맛집 예약·원격 웨이팅 하는 법](https://koreapocketguide.tistory.com/4)。
 
-このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/)、[Papagoオフラインガイド](/guides/papago-translation-app-korea/)、[韓国の番号なしでKakao T：Pay to Driverとk.rideの使い分け](/guides/kakao-t-foreigners-no-korean-number/) から始めましょう。
+このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/)、[Papagoオフラインガイド](/guides/papago-translation-app-korea/)、[韓国の番号なしでKakao T：Pay to Driverとk.rideの使い分け](/guides/kakao-t-foreigners-no-korean-number/) から始めましょう。シリーズの次回は [韓国のeSIM・SIMカード・ポケットWi-Fi、どれを買うべき？](/guides/korea-esim-vs-sim-vs-pocket-wifi/) です。
