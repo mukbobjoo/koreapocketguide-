@@ -120,7 +120,7 @@ Get Baemin's guest SMS code on your home number while avoiding roaming charges a
 - [ ] Turn on **avoid stairs** in Naver Map when traveling from the airport with luggage.
 - [ ] Check the **last train time** in Subway Korea before heading out late—after last train, switch to [Kakao T or k.ride](/guides/kakao-t-foreigners-no-korean-number/).
 
-**New to the series?** Start at [Step 1: 7 Korea Travel Apps Before You Fly](/guides/korea-travel-apps-before-you-fly/), [Step 2: Papago Offline Guide](/guides/papago-translation-app-korea/), [Step 3: Kakao T & k.ride](/guides/kakao-t-foreigners-no-korean-number/), [Step 4: CatchTable Global](/guides/catchtable-global-korea-restaurant-reservations/), or [Step 5: eSIM vs SIM vs Pocket Wi-Fi](/guides/korea-esim-vs-sim-vs-pocket-wifi/).
+**New to the series?** Start at [Step 1: 7 Korea Travel Apps Before You Fly](/guides/korea-travel-apps-before-you-fly/), [Step 2: Papago Offline Guide](/guides/papago-translation-app-korea/), [Step 3: Kakao T & k.ride](/guides/kakao-t-foreigners-no-korean-number/), [Step 4: CatchTable Global](/guides/catchtable-global-korea-restaurant-reservations/), or [Step 5: eSIM vs SIM vs Pocket Wi-Fi](/guides/korea-esim-vs-sim-vs-pocket-wifi/). Next in the series: [Seongsu-dong Seoul Guide (2027): Pop-Ups, Cafes, Exit 4 Hack & Half-Day Route](/guides/seongsu-dong-seoul-guide-popups-cafes/).
 
 *Local Korean note:* Share our Korean-language companion guide with local friends or hosts at `https://koreapocketguide.tistory.com/6` (goes live after publishing).
 

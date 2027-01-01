@@ -109,7 +109,7 @@ keywords: "Baemin 外国人 2027, 韓国 フードデリバリー 海外カー�
 - [ ] 空港から荷物を持って移動するときは、Naver Mapで**階段を避ける**をオンに。
 - [ ] 遅い時間に出かける前にSubway Koreaで**終電時刻**を確認 — 終電のあとは[Kakao Tかk.ride](/guides/kakao-t-foreigners-no-korean-number/)に切り替え。
 
-**このシリーズが初めてなら、** [出発前に設定したい韓国旅行アプリ7選（韓国の電話番号なしでOK）](/guides/korea-travel-apps-before-you-fly/)、[韓国でPapago：オフラインで使えるもの（とメニューカメラが失敗する理由）](/guides/papago-translation-app-korea/)、[韓国の番号なしでKakao T：Pay to Driverとk.rideの使い分け（2026年）](/guides/kakao-t-foreigners-no-korean-number/)、[CatchTable Global：韓国の電話番号なしでソウルの人気店を予約する方法（2026年）](/guides/catchtable-global-korea-restaurant-reservations/)、[韓国のeSIM・SIMカード・ポケットWi-Fi、どれを買うべき？（2026年12月）](/guides/korea-esim-vs-sim-vs-pocket-wifi/) から始めましょう。
+**このシリーズが初めてなら、** [出発前に設定したい韓国旅行アプリ7選（韓国の電話番号なしでOK）](/guides/korea-travel-apps-before-you-fly/)、[韓国でPapago：オフラインで使えるもの（とメニューカメラが失敗する理由）](/guides/papago-translation-app-korea/)、[韓国の番号なしでKakao T：Pay to Driverとk.rideの使い分け（2026年）](/guides/kakao-t-foreigners-no-korean-number/)、[CatchTable Global：韓国の電話番号なしでソウルの人気店を予約する方法（2026年）](/guides/catchtable-global-korea-restaurant-reservations/)、[韓国のeSIM・SIMカード・ポケットWi-Fi、どれを買うべき？（2026年12月）](/guides/korea-esim-vs-sim-vs-pocket-wifi/) から始めましょう。シリーズの次回は [ソンス洞（聖水洞）ソウルガイド2027：ポップアップ、カフェ、4番出口の裏ワザ＆半日ルート](/guides/seongsu-dong-seoul-guide-popups-cafes/) です。
 
 *韓国語の現地メモ：* 韓国語版の姉妹ガイドを、現地の友人やホストに `https://koreapocketguide.tistory.com/6` で共有してください（公開後に有効になります）。
 
