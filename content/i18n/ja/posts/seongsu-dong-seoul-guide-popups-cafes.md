@@ -91,4 +91,4 @@ Olive Young N Seongsu（10:00〜22:00）、Musinsa Mega Store（11:00〜22:00）
 **Naver Map**（またはKakaoMap）を使いましょう。ポップアップのInstagram投稿にある韓国の道路名住所を直接貼り付けてください。Googleマップはヨンムジャンギルの路地の入り口やポップアップのフロアをよく見落とします。詳しくは[Naver Map＆KakaoMapの英語ガイド](/guides/kakaomap-naver-map-english/)をご覧ください。
 
 ### このシリーズの次はどこ？
-スマホの設定がまだなら、[韓国のフードデリバリー＆地下鉄アプリ](/guides/korea-delivery-apps-baemin-shuttle-subway-app/)や[韓国のeSIM・SIM・ポケットWi-Fi比較](/guides/korea-esim-vs-sim-vs-pocket-wifi/)をチェック。韓国語がよければ、[コリア・ポケット・ガイド](https://koreapocketguide.tistory.com/7)の短い現地メモもどうぞ。
+シリーズの次回は [明洞から乙支路（ウルジロ）徒歩ガイド2027：両替所、夜市、ヒップジロの隠れバー](/guides/myeongdong-euljiro-guide-exchange-hipjiro/) です。スマホの設定がまだなら、[韓国のフードデリバリー＆地下鉄アプリ](/guides/korea-delivery-apps-baemin-shuttle-subway-app/)や[韓国のeSIM・SIM・ポケットWi-Fi比較](/guides/korea-esim-vs-sim-vs-pocket-wifi/)をチェック。韓国語がよければ、[コリア・ポケット・ガイド](https://koreapocketguide.tistory.com/7)の短い現地メモもどうぞ。
