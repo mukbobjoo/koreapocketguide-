@@ -193,4 +193,4 @@ keywords: "韓国 eSIM ポケットWi-Fi 比較, 韓国 SIMカード 観光客, 
 
 訪問中の友人に送るなら、姉妹ブログに空港カウンターの地図とスマホですぐ使えるヒント付きの韓国語版があります：[eSIM·유심·포켓와이파이 뭐가 나을까](https://koreapocketguide.tistory.com/5)。
 
-このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/)、[Papagoオフラインガイド](/guides/papago-translation-app-korea/)、[韓国の番号なしでKakao T：Pay to Driverとk.rideの使い分け](/guides/kakao-t-foreigners-no-korean-number/)、[CatchTable Global：韓国の電話番号なしでソウルの人気店を予約する方法](/guides/catchtable-global-korea-restaurant-reservations/)、[仁川空港からソウル：AREXか空港バスか](/guides/incheon-airport-to-seoul-arex-vs-bus/) から始めましょう。
+このシリーズが初めてなら、[出発前に設定したい韓国旅行アプリ7選](/guides/korea-travel-apps-before-you-fly/)、[Papagoオフラインガイド](/guides/papago-translation-app-korea/)、[韓国の番号なしでKakao T：Pay to Driverとk.rideの使い分け](/guides/kakao-t-foreigners-no-korean-number/)、[CatchTable Global：韓国の電話番号なしでソウルの人気店を予約する方法](/guides/catchtable-global-korea-restaurant-reservations/)、[仁川空港からソウル：AREXか空港バスか](/guides/incheon-airport-to-seoul-arex-vs-bus/) から始めましょう。シリーズの次回は [韓国のフードデリバリー＆地下鉄アプリ完全ガイド（2027年）：Baemin・Shuttle・地下鉄アプリの使い分け](/guides/korea-delivery-apps-baemin-shuttle-subway-app/) です。

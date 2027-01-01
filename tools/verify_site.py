@@ -247,8 +247,8 @@ def main():
             for l in links:
                 if l.get("rel") != "alternate" or not l.get("href"):
                     errors.append(f"sitemap.xml: {loc} malformed xhtml:link")
-        if len(locs) < 3 * (1 + 4 + 10 + 5):
-            errors.append(f"sitemap.xml: expected >= 60 URL entries, got {len(locs)}")
+        if len(locs) < 3 * (1 + 4 + 11 + 5):
+            errors.append(f"sitemap.xml: expected >= 63 URL entries, got {len(locs)}")
         for need in (SITE_URL + "/", SITE_URL + "/es/", SITE_URL + "/ja/",
                      SITE_URL + "/es/guides/papago-translation-app-korea/",
                      SITE_URL + "/ja/guides/korea-travel-apps-before-you-fly/"):
@@ -296,7 +296,7 @@ def main():
                 "korean-convenience-store-guide", "incheon-airport-to-seoul-arex-vs-bus",
                 "korea-travel-apps-before-you-fly", "papago-translation-app-korea",
                 "kakao-t-foreigners-no-korean-number", "catchtable-global-korea-restaurant-reservations",
-                "korea-esim-vs-sim-vs-pocket-wifi")]
+                "korea-esim-vs-sim-vs-pocket-wifi", "korea-delivery-apps-baemin-shuttle-subway-app")]
         ):
             target = PUB / (prefix.lstrip("/") + "/" + slug) / "index.html"
             if not target.exists():
@@ -312,8 +312,8 @@ def main():
         else:
             try:
                 idx = json.loads(m.group(1))
-                if len(idx) != 10:
-                    errors.append(f"{home.relative_to(PUB)}: search index has {len(idx)} entries, expected 10")
+                if len(idx) != 11:
+                    errors.append(f"{home.relative_to(PUB)}: search index has {len(idx)} entries, expected 11")
                 for item in idx:
                     if not item["url"].startswith(LANGS[lang]["prefix"] + "/guides/"):
                         errors.append(f"{home.relative_to(PUB)}: search index URL not localized: {item['url']}")
@@ -418,6 +418,7 @@ def main():
         "kakao-t-foreigners-no-korean-number",
         "catchtable-global-korea-restaurant-reservations",
         "korea-esim-vs-sim-vs-pocket-wifi",
+        "korea-delivery-apps-baemin-shuttle-subway-app",
     )
     sources_labels = {"": "Sources", "es": "Fuentes", "ja": "出典"}
     old_prose = ("Sources and how we checked", "Fuentes y cómo lo comprobamos", "出典と確認方法",
