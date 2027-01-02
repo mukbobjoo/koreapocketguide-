@@ -98,4 +98,4 @@ In Myeongdong, currency booths are **cash-only** and many night-market stalls st
 Yes. Through **January 3, 2027**, Jung-gu runs special year-end crowd management around Noon Square and Myeongdong Theater, so stall counts and walking routes may adjust dynamically. Expect fuller lineups after the holiday rush and arrive before 21:00.
 
 ### Where can I read the Korean local version or the previous guide?
-Check the Korean summary at [코리아 포켓 가이드](https://koreapocketguide.tistory.com/8) (for Korean-speaking friends joining you), or catch up with our [Seongsu-dong Seoul Guide](/guides/seongsu-dong-seoul-guide-popups-cafes/) and [Paying in South Korea as a Foreigner](/guides/paying-in-south-korea-foreigner/).
+Next in the series: [Hannam-dong & Itaewon Guide (2027): Leeum, Halal Alley & Haebangchon Sunset](/guides/hannam-itaewon-haebangchon-guide/). Check the Korean summary at [코리아 포켓 가이드](https://koreapocketguide.tistory.com/8) (for Korean-speaking friends joining you), or catch up with our [Seongsu-dong Seoul Guide](/guides/seongsu-dong-seoul-guide-popups-cafes/) and [Paying in South Korea as a Foreigner](/guides/paying-in-south-korea-foreigner/).

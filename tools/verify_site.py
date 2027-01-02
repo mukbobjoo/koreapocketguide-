@@ -247,8 +247,8 @@ def main():
             for l in links:
                 if l.get("rel") != "alternate" or not l.get("href"):
                     errors.append(f"sitemap.xml: {loc} malformed xhtml:link")
-        if len(locs) < 3 * (1 + 4 + 13 + 5):
-            errors.append(f"sitemap.xml: expected >= 69 URL entries, got {len(locs)}")
+        if len(locs) < 3 * (1 + 4 + 14 + 5):
+            errors.append(f"sitemap.xml: expected >= 72 URL entries, got {len(locs)}")
         for need in (SITE_URL + "/", SITE_URL + "/es/", SITE_URL + "/ja/",
                      SITE_URL + "/es/guides/papago-translation-app-korea/",
                      SITE_URL + "/ja/guides/korea-travel-apps-before-you-fly/"):
@@ -298,7 +298,8 @@ def main():
                 "kakao-t-foreigners-no-korean-number", "catchtable-global-korea-restaurant-reservations",
                 "korea-esim-vs-sim-vs-pocket-wifi", "korea-delivery-apps-baemin-shuttle-subway-app",
                 "seongsu-dong-seoul-guide-popups-cafes",
-                "myeongdong-euljiro-guide-exchange-hipjiro")]
+                "myeongdong-euljiro-guide-exchange-hipjiro",
+                "hannam-itaewon-haebangchon-guide")]
         ):
             target = PUB / (prefix.lstrip("/") + "/" + slug) / "index.html"
             if not target.exists():
@@ -314,8 +315,8 @@ def main():
         else:
             try:
                 idx = json.loads(m.group(1))
-                if len(idx) != 13:
-                    errors.append(f"{home.relative_to(PUB)}: search index has {len(idx)} entries, expected 13")
+                if len(idx) != 14:
+                    errors.append(f"{home.relative_to(PUB)}: search index has {len(idx)} entries, expected 14")
                 for item in idx:
                     if not item["url"].startswith(LANGS[lang]["prefix"] + "/guides/"):
                         errors.append(f"{home.relative_to(PUB)}: search index URL not localized: {item['url']}")
@@ -423,6 +424,7 @@ def main():
         "korea-delivery-apps-baemin-shuttle-subway-app",
         "seongsu-dong-seoul-guide-popups-cafes",
         "myeongdong-euljiro-guide-exchange-hipjiro",
+        "hannam-itaewon-haebangchon-guide",
     )
     sources_labels = {"": "Sources", "es": "Fuentes", "ja": "出典"}
     old_prose = ("Sources and how we checked", "Fuentes y cómo lo comprobamos", "出典と確認方法",

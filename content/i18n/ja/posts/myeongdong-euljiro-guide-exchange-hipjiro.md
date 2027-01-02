@@ -92,4 +92,4 @@ keywords: "明洞 乙支路 ガイド 2027, 明洞 両替所 営業時間, 明�
 はい。**2027年1月3日**までは中区がヌーン・スクエアと明洞芸術劇場周辺で特別な年末混雑対策を行うため、屋台の数や歩行ルートが随時変わる可能性があります。連休の混雑が落ち着けば屋台は増えるので、21:00前に行きましょう。
 
 ### 韓国語の現地版や前回のガイドはどこで読めますか？
-韓国語の要約は[コリア・ポケット・ガイド](https://koreapocketguide.tistory.com/8)で（韓国語が話せる同行者向け）。これまでのガイドは[ソンス洞ソウルガイド](/guides/seongsu-dong-seoul-guide-popups-cafes/)や[外国人として韓国で支払うには](/guides/paying-in-south-korea-foreigner/)でどうぞ。
+シリーズの次回は [漢南洞・梨泰院ガイド2027：リウム美術館、ハラール通り、解放村の夕日](/guides/hannam-itaewon-haebangchon-guide/) です。韓国語の要約は[コリア・ポケット・ガイド](https://koreapocketguide.tistory.com/8)で（韓国語が話せる同行者向け）。これまでのガイドは[ソンス洞ソウルガイド](/guides/seongsu-dong-seoul-guide-popups-cafes/)や[外国人として韓国で支払うには](/guides/paying-in-south-korea-foreigner/)でどうぞ。
