@@ -92,4 +92,5 @@ Non-Muslim visitors are generally welcome **10:30–17:00** in modest attire (no
 
 - Read the Korean companion note (local tips & exits): [한남동·이태원·해방촌 동선 메모](https://koreapocketguide.tistory.com/9)
 - Previous neighborhood guide: [Euljiro & Myeongdong Guide](/guides/myeongdong-euljiro-guide-exchange-hipjiro/)
+- Next neighborhood guide: [Hongdae & Yeonnam-dong Guide (2027)](/guides/hongdae-yeonnam-dong-seoul-guide/)
 - Need help navigating the hills? Set up [KakaoMap & Naver Map in English](/guides/kakaomap-naver-map-english/) first.

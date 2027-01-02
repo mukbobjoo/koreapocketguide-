@@ -86,4 +86,5 @@ A los visitantes no musulmanes normalmente se les recibe **de 10:30 a 17:00** co
 
 - Lee la nota acompañante en coreano (consejos y salidas locales): [한남동·이태원·해방촌 동선 메모](https://koreapocketguide.tistory.com/9)
 - Guía de barrio anterior: [Guía a pie de Myeongdong a Euljiro (2027)](/guides/myeongdong-euljiro-guide-exchange-hipjiro/)
+- Siguiente guía de barrio: [Guía de Hongdae y Yeonnam-dong (2027)](/guides/hongdae-yeonnam-dong-seoul-guide/)
 - ¿Necesitas ayuda para moverte por las cuestas? Configura primero [KakaoMap y Naver Map en inglés](/guides/kakaomap-naver-map-english/).

@@ -86,4 +86,5 @@ keywords: "漢南洞 ガイド 2027, 梨泰院 ガイド, 解放村 夕日, リ�
 
 - 韓国語の付随メモ（現地のコツと出口）：[한남동·이태원·해방촌 동선 메모](https://koreapocketguide.tistory.com/9)
 - 前のエリアガイド：[明洞から乙支路（ウルジロ）徒歩ガイド2027](/guides/myeongdong-euljiro-guide-exchange-hipjiro/)
+- 次のエリアガイド：[弘大・延南洞ガイド2027](/guides/hongdae-yeonnam-dong-seoul-guide/)
 - 坂道のナビが不安なら、先に[英語版KakaoMap・Naver Mapの設定](/guides/kakaomap-naver-map-english/)を。
