@@ -92,6 +92,8 @@ Read the Korean local version of this guide (great for copy-pasting addresses or
 
 Coming from the east side of Seoul? Catch up on our previous neighborhood walk: [Hannam-dong, Itaewon & Haebangchon Guide (2027)](/guides/hannam-itaewon-haebangchon-guide/). Need Naver Map set up in English first? Start with [KakaoMap & Naver Map in English](/guides/kakaomap-naver-map-english/).
 
+Heading to the coast next? Our next guide plans two days in Busan on the new ₩54,400 KTX fare: [Busan 2-Day Guide (2027)](/guides/busan-2-day-itinerary-ktx-blueline-pass/).
+
 ## FAQ
 
 ### What time does Hongdae busking end?

@@ -87,6 +87,8 @@ Lee la versión local en coreano de esta guía (ideal para copiar y pegar direcc
 
 ¿Vienes del este de Seúl? Recupera nuestro paseo anterior de barrio: [Guía de Hannam-dong, Itaewon y Haebangchon (2027)](/guides/hannam-itaewon-haebangchon-guide/). ¿Necesitas configurar Naver Map en inglés primero? Empieza por [KakaoMap y Naver Map en inglés](/guides/kakaomap-naver-map-english/).
 
+¿Sales hacia la costa? Nuestra siguiente guía planea dos días en Busan con la nueva tarifa KTX de ₩54,400: [Guía de 2 días por Busan (2027)](/guides/busan-2-day-itinerary-ktx-blueline-pass/).
+
 ## Preguntas frecuentes
 
 ### ¿A qué hora termina el busking de Hongdae?

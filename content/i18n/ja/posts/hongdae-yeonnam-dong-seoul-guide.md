@@ -87,6 +87,8 @@ keywords: "弘大 ガイド 2027, 延南洞 ガイド, 弘大入口駅 出口, �
 
 ソウルの東側から来た？前回の街歩きガイドもどうぞ：[漢南洞・梨泰院・解放村ガイド（2027）](/guides/hannam-itaewon-haebangchon-guide/)。先にNaver Mapを英語で設定したいなら、[英語版KakaoMap・Naver Mapの設定](/guides/kakaomap-naver-map-english/)から始めましょう。
 
+次は海へ。新しいKTX運賃₩54,400で回る2日間のプランは、次のガイドにまとめています：[釜山1泊2日ガイド2027](/guides/busan-2-day-itinerary-ktx-blueline-pass/)。
+
 ## よくある質問
 
 ### 弘大のバスキングは何時に終わりますか？
